@@ -1,0 +1,191 @@
+{
+  "id": "g1-playground",
+  "title": "廣場溜滑梯",
+  "grade": 1,
+  "curriculumSource": "健Fa-I-2（與家人及朋友和諧相處的方式）、健Ba-I-1（遊戲場所與上下學情境的安全須知）：健康與體育領域課綱 MD；生D-I-3（聆聽與回應的表現）：十二年國教國小課綱_Markdown版/02_一年級專屬領域(第一學習階段)/01_生活課程_課程綱要(國小一二年級專屬).md。Ryan 2026-12-01：做可以體驗的遊樂設施，NPC 霸佔不給玩、玩家教他輪流後開放。延續好朋友樹的輪流與鞦韆安全（螺旋複習：換成溜滑梯、換成霸佔的人）。",
+  "intro": {
+    "speaker": "公園伯伯",
+    "avatar": "👴",
+    "lines": [
+      "樹屋旁邊新蓋了一座溜滑梯！大家都好想玩。",
+      "可是小傑一直站在上面，不讓別人上去……你去跟他說說看好嗎？"
+    ]
+  },
+  "doneToast": "🎉 溜滑梯開放了！大家輪流玩！",
+  "doneLine": "溜滑梯大家輪流玩，好熱鬧！想玩的時候就過來吧～",
+  "steps": [
+    {
+      "id": "play-hog",
+      "type": "pic-choice",
+      "npc": "小傑",
+      "avatar": "👦",
+      "codes": [
+        "健Fa-I-2",
+        "生D-I-3"
+      ],
+      "puzzleLabel": "教小傑輪流",
+      "prompt": "我是小傑！這座溜滑梯是我的，我要一直玩，誰都不准上來！",
+      "options": [
+        {
+          "id": "turns",
+          "label": "我們排隊輪流，每人溜一次再換人，你也能一直玩到",
+          "correct": true
+        },
+        {
+          "id": "push",
+          "label": "把小傑推下來",
+          "correct": false
+        },
+        {
+          "id": "leave",
+          "label": "那我不玩了，回家",
+          "correct": false
+        }
+      ],
+      "demoHint": "公園伯伯說：推人很危險，走掉也沒有解決。想一個大家都能玩到、小傑也能玩到的辦法吧！再點點看。",
+      "successLine": "小傑想了想：「好吧……輪流的話，我等一下也還能溜！」他從梯子上走下來了。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "小傑想玩阿福手上的球，可是阿福還在玩。小傑可以怎麼做？",
+          "options": [
+            {
+              "id": "a",
+              "label": "問阿福：「你玩完可以借我嗎？」",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "直接把球搶走",
+              "correct": false,
+              "oops": "球被搶來搶去，最後滾進水溝，兩個人都玩不到！"
+            },
+            {
+              "id": "c",
+              "label": "在旁邊大哭大叫",
+              "correct": false
+            }
+          ],
+          "demoHint": "公園伯伯說：想玩別人的東西，先用說的問問看。再點點看！",
+          "successLine": "阿福說：「好啊，我再踢三下就給你！」好好問，大家都開心。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "弟弟不小心把小傑的沙堡踩壞了。小傑可以怎麼說？",
+          "options": [
+            {
+              "id": "a",
+              "label": "「沒關係，我們一起再蓋一個！」",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "「你走開，以後不跟你玩！」",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "也去把弟弟的玩具踩壞",
+              "correct": false,
+              "oops": "兩個人踩來踩去，最後滿身都是沙，像兩個沙包！"
+            }
+          ],
+          "demoHint": "公園伯伯說：弟弟不是故意的。說出心裡的話，再一起想辦法吧！再點點看。",
+          "successLine": "兄弟倆一起蓋了更大的沙堡！好好相處，玩起來更開心。"
+        }
+      ]
+    },
+    {
+      "id": "play-queue",
+      "type": "pic-choice",
+      "npc": "小傑",
+      "avatar": "👦",
+      "codes": [
+        "健Ba-I-1"
+      ],
+      "puzzleLabel": "排隊溜滑梯",
+      "prompt": "哇，好多小朋友都跑來了！大家要怎麼排隊，溜滑梯才安全？",
+      "options": [
+        {
+          "id": "line",
+          "label": "在梯子下面一個接一個排好，前一個溜到底再上去",
+          "correct": true
+        },
+        {
+          "id": "crowd",
+          "label": "大家一起擠上梯子",
+          "correct": false
+        },
+        {
+          "id": "climb",
+          "label": "從滑道下面爬上去插隊",
+          "correct": false
+        }
+      ],
+      "demoHint": "公園伯伯說：擠在梯子上會跌倒，從滑道爬上去會被溜下來的人撞到。要一個接一個排好喔！再點點看。",
+      "successLine": "對！排好隊、等前一個人溜到底、離開滑道下面，下一個再溜。跟盪鞦韆一樣，安全最重要！",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "溜到滑梯最下面以後，要怎麼做？",
+          "options": [
+            {
+              "id": "a",
+              "label": "馬上站起來，離開滑道下面",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "坐在滑道下面休息",
+              "correct": false,
+              "oops": "下一個小朋友溜下來，咚！兩個人撞成一團～"
+            },
+            {
+              "id": "c",
+              "label": "從滑道往上爬回去",
+              "correct": false
+            }
+          ],
+          "demoHint": "公園伯伯說：後面還有人要溜下來，溜到底要趕快離開喔。再點點看！",
+          "successLine": "對！溜到底就離開，下一個人才能安全地溜下來。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "上學要過馬路，怎麼走最安全？",
+          "options": [
+            {
+              "id": "a",
+              "label": "走斑馬線，綠燈亮了再走",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "看到車子少就跑過去",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "邊走邊低頭玩玩具",
+              "correct": false,
+              "oops": "玩具玩得[˙ㄉㄜ]太專心，差點撞上電線桿！"
+            }
+          ],
+          "demoHint": "公園伯伯說：過馬路要走斑馬線、看紅綠燈，左右看清楚。再點點看！",
+          "successLine": "對！走斑馬線、等綠燈，上下學都平平安安。"
+        }
+      ]
+    },
+    {
+      "id": "play-slide",
+      "type": "slide",
+      "npc": "小傑",
+      "avatar": "👦",
+      "codes": [
+        "健Fa-I-2"
+      ],
+      "puzzleLabel": "溜一次",
+      "prompt": "輪到你了！我在下面排隊等你。按「爬上去溜！」，從梯子爬上去，坐好再溜下來喔！",
+      "successLine": "咻——！好好玩！你溜完了，換小傑溜。以後走到溜滑梯旁邊，隨時都可以來玩喔！"
+    }
+  ]
+}

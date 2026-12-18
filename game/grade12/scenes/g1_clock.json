@@ -1,0 +1,412 @@
+{
+  "id": "g1-clock",
+  "title": "鐘塔與早睡早起村",
+  "grade": 1,
+  "curriculumSource": "數N-1-6：十二年國教國小課綱_Markdown版/01_一五六年級共同領域(第一及第三學習階段)/02_數學領域_課程綱要.md（日常時間用語、簡單時刻報讀「整點」與「半點」，時刻須以鐘面教學）；生E-I-2：十二年國教國小課綱_Markdown版/02_一年級專屬領域(第一學習階段)/01_生活課程_課程綱要(國小一二年級專屬).md（了解日常作息規範，如上學、用餐等，並願意遵守）",
+  "intro": {
+    "speaker": "石滬阿公",
+    "avatar": "👴",
+    "lines": [
+      "不好了！村子中間的鐘塔停住了，指針卡在 3 點不會動。",
+      "今天早上大家都睡過頭，菜宅阿嬤忘了澆菜，小鷗也不知道什麼時候吃午餐。",
+      "你會看時鐘嗎？我們一起把鐘塔修好，讓大家早睡早起！"
+    ]
+  },
+  "doneToast": "🎉 鐘塔修好了！",
+  "doneLine": "鐘塔每天都準時敲響，大家早睡早起，精神好！謝謝你！",
+  "steps": [
+    {
+      "id": "clock-wake",
+      "type": "clock-set",
+      "npc": "石滬阿公",
+      "avatar": "👴",
+      "codes": [
+        "數N-1-6",
+        "生E-I-2"
+      ],
+      "puzzleLabel": "撥到起床時間",
+      "targetHour": 7,
+      "targetHalf": false,
+      "startHour": 3,
+      "prompt": "明天早上大家要 {time}起床！請把鐘塔撥到「{time}」。拖著藍色的長[ㄔㄤˊ]針轉[ㄓㄨㄢˋ]一轉[ㄓㄨㄢˋ]，紅色的短針會跟著走喔！",
+      "demoHint": "整點的時候，長[ㄔㄤˊ]針指著 12，短針指著幾，就是幾點。石滬阿公撥給你看「{time}」，看完換你撥喔！",
+      "successLine": "叮——噹！鐘塔敲響了「{time}」！長[ㄔㄤˊ]針指著 12、短針指著 7，就是早上 7 點。早睡早起，精神好！"
+    },
+    {
+      "id": "noon-words",
+      "type": "pic-choice",
+      "npc": "石滬阿公",
+      "avatar": "👴",
+      "codes": [
+        "數N-1-6"
+      ],
+      "puzzleLabel": "早上、中午、晚上",
+      "prompt": "大家忙了一個早上，肚子[˙ㄗ]餓了。太陽高高掛在頭頂上，要吃午餐囉！這是一天的什麼時候？",
+      "options": [
+        {
+          "id": "morning",
+          "label": "早上",
+          "art": "sunrise",
+          "correct": false
+        },
+        {
+          "id": "noon",
+          "label": "中午",
+          "art": "noon",
+          "correct": true
+        },
+        {
+          "id": "night",
+          "label": "晚上",
+          "art": "moon",
+          "correct": false
+        }
+      ],
+      "demoHint": "石滬阿公指指天空：太陽剛從山邊出來是「早上」，月亮出來是「晚上」；太陽在頭頂正上方、影子最短，就是「中午」喔！再點點看！",
+      "successLine": "答對了！中午太陽在頭頂上，大家一起吃午餐。吃完午餐，就是「下午」囉！"
+    },
+    {
+      "id": "clock-read-half",
+      "type": "clock-read",
+      "npc": "石滬阿公",
+      "avatar": "👴",
+      "codes": [
+        "數N-1-6"
+      ],
+      "puzzleLabel": "看鐘說半點",
+      "targetHalf": true,
+      "prompt": "下午小鷗跑來問：「鐘塔現在是幾點？」看看長[ㄔㄤˊ]針和[ㄏㄢˋ]短針，點出鐘塔上的時間！",
+      "demoHint": "長[ㄔㄤˊ]針指著 6，就是「半點」。短針在 {h} 和[ㄏㄢˋ] {h1} 的中間，剛走過 {h}，所以是「{h} 點半」喔！再點點看！",
+      "successLine": "答對了！是「{time}」！長[ㄔㄤˊ]針指著 6 就是半點，短針會停在兩個數字的中間喔！"
+    },
+    {
+      "id": "clock-bed",
+      "type": "clock-set",
+      "npc": "石滬阿公",
+      "avatar": "👴",
+      "codes": [
+        "數N-1-6",
+        "生E-I-2"
+      ],
+      "puzzleLabel": "撥到睡覺時間",
+      "targetHour": 8,
+      "targetHalf": true,
+      "startHour": 5,
+      "prompt": "天黑了，月亮出來了。小島的大家晚上 {time}要刷牙、上床睡覺[ㄐㄧㄠˋ]。請把鐘塔撥到「{time}」！",
+      "demoHint": "半點的時候，長[ㄔㄤˊ]針指著 6，短針停在兩個數字的中間。石滬阿公撥給你看「{time}」，看完換你撥喔！",
+      "successLine": "叮——噹！「{time}」到了，刷刷牙、上床睡覺[ㄐㄧㄠˋ]！鐘塔修好了，小島的大家都能早睡早起囉！"
+    },
+    {
+      "id": "clock-routine",
+      "type": "order-cards",
+      "npc": "小鷗",
+      "avatar": "👧",
+      "codes": [
+        "國Ba-I-1",
+        "生E-I-1"
+      ],
+      "puzzleLabel": "早上作息排一排",
+      "prompt": "鐘塔修好了！我要排一張早上的作息表。照先後順序，點出早上要做的事！",
+      "cards": [
+        "起床",
+        "刷牙洗臉",
+        "吃早餐",
+        "背[ㄅㄟ]書包出門"
+      ],
+      "cardArts": ["wakeUp", "toothbrush", "breakfast", "schoolbag"],
+      "demoHint": "小鷗想一想：「{prev}」做完以後，第 {next} 件事要做什麼呢？",
+      "successLine": "排好了！{seq}。照著順序做，每天都不慌不忙，這就是好習慣！"
+    },
+    {
+      "id": "clock-sheet",
+      "type": "sentence-build",
+      "npc": "小鷗",
+      "avatar": "👧",
+      "codes": [
+        "國Ab-I-2",
+        "數N-1-6"
+      ],
+      "puzzleLabel": "寫作息表",
+      "prompt": "把作息表寫完整：點詞卡填進空[ㄎㄨㄥˋ]格。",
+      "template": "我每天早上{0}起床，晚上{1}睡覺[ㄐㄧㄠˋ]，睡前要{2}。",
+      "slots": [
+        [
+          "6 點半",
+          "7 點",
+          "7 點半"
+        ],
+        [
+          "8 點",
+          "8 點半",
+          "9 點"
+        ],
+        [
+          "刷牙",
+          "收書包",
+          "洗澡"
+        ]
+      ],
+      "successLine": "「{sentence}」作息表貼在鐘塔下面了，大家都看得[˙ㄉㄜ]到！",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "作息表上有一個空[ㄎㄨㄥˋ]格：「我每天早上七點起＿。」要填哪一個字？",
+          "options": [
+            {
+              "id": "a",
+              "label": "床",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "花",
+              "correct": false,
+              "oops": "起花？小鷗想像自己從床上開出一朵花，笑到滾下床！"
+            },
+            {
+              "id": "c",
+              "label": "水",
+              "correct": false,
+              "oops": "起水？難道要從水裡爬起來嗎？"
+            }
+          ],
+          "demoHint": "小鷗說：早上睜開眼睛，從床上爬起來，就叫「起床」。再點點看！",
+          "successLine": "對！「起床」的「床」。常常用到的字，多讀多用就記住了。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "「晚上九點要睡＿」，空[ㄎㄨㄥˋ]格要放哪一個字？",
+          "options": [
+            {
+              "id": "a",
+              "label": "覺[ㄐㄧㄠˋ]",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "飯",
+              "correct": false,
+              "oops": "睡飯？小鷗躺在一碗白飯上，黏得[˙ㄉㄜ]起不來！"
+            },
+            {
+              "id": "c",
+              "label": "書",
+              "correct": false
+            }
+          ],
+          "demoHint": "小鷗說：晚上躺在床上閉上眼睛，就是「睡覺[ㄐㄧㄠˋ]」。再點點看！",
+          "successLine": "對！「睡覺[ㄐㄧㄠˋ]」。早睡早起，精神好！"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "「＿天早上都要刷牙。」哪一個字放進去，句子才通順？",
+          "options": [
+            {
+              "id": "a",
+              "label": "每",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "海",
+              "correct": false,
+              "oops": "海天早上要刷牙？難道是小魚要刷牙嗎？"
+            },
+            {
+              "id": "c",
+              "label": "梅",
+              "correct": false
+            }
+          ],
+          "demoHint": "小鷗說：天天都要做的事，可以說「每天」。再點點看！",
+          "successLine": "對！「每天」就是天天。會用常用字，句子就通順了。"
+        }
+      ]
+    },
+    {
+      "id": "clock-tone",
+      "type": "pic-choice",
+      "npc": "小鷗",
+      "avatar": "👧",
+      "codes": [
+        "國Aa-I-2"
+      ],
+      "puzzleLabel": "鐘的聲調",
+      "prompt": "我要在作息表上寫「鐘」的注音：ㄓㄨㄥ。要標第幾聲？點「🔊 聽聽看」再選！",
+      "speakText": "鐘，鐘塔的鐘",
+      "options": [
+        {
+          "id": "t1",
+          "label": "ㄓㄨㄥ（一聲，不用標）",
+          "correct": true
+        },
+        {
+          "id": "t3",
+          "label": "ㄓㄨㄥˇ（三聲）",
+          "correct": false
+        },
+        {
+          "id": "t4",
+          "label": "ㄓㄨㄥˋ（四聲）",
+          "correct": false
+        }
+      ],
+      "demoHint": "小鷗慢慢唸：鐘——平平的，聲音不往上也不往下，是第一聲，第一聲不用標符號喔！再選一次。",
+      "successLine": "對！「鐘」是第一聲，平平的，不用標符號。二聲「ˊ」往上、三聲「ˇ」先下再上、四聲「ˋ」往下。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "「早」的注音是 ㄗㄠ，要標第幾聲？點「🔊 聽聽看」再選！",
+          "speakText": "早，早安的早",
+          "autoSpeak": true,
+          "options": [
+            {
+              "id": "a",
+              "label": "ㄗㄠˇ（三聲）",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "ㄗㄠˊ（二聲）",
+              "correct": false,
+              "oops": "ㄗㄠˊ？聽起來好像在問「早？」小鷗忍不住笑了。"
+            },
+            {
+              "id": "c",
+              "label": "ㄗㄠˋ（四聲）",
+              "correct": false
+            }
+          ],
+          "demoHint": "小鷗慢慢唸：早——聲音先往下、再往上，是第三聲「ˇ」喔！再選一次。",
+          "successLine": "對！「早」是第三聲，聲音先往下再往上。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "「睡」的注音是 ㄕㄨㄟ，要標第幾聲？點「🔊 聽聽看」再選！",
+          "speakText": "睡，睡覺的睡",
+          "autoSpeak": true,
+          "options": [
+            {
+              "id": "a",
+              "label": "ㄕㄨㄟˋ（四聲）",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "ㄕㄨㄟˊ（二聲）",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "ㄕㄨㄟ（一聲）",
+              "correct": false,
+              "oops": "ㄕㄨㄟ 平平的，聽起來像「誰」在叫你，害你睡不著！"
+            }
+          ],
+          "demoHint": "小鷗慢慢唸：睡——聲音一下子往下掉，是第四聲「ˋ」喔！再選一次。",
+          "successLine": "對！「睡」是第四聲，聲音往下掉。"
+        }
+      ]
+    },
+    {
+      "id": "clock-wash",
+      "type": "order-cards",
+      "npc": "泡泡姊姊",
+      "avatar": "👩",
+      "codes": [
+        "健Da-I-1"
+      ],
+      "puzzleLabel": "飯前洗手",
+      "prompt": "我是泡泡姊姊！鐘塔旁邊蓋了洗手台，中午鐘響，吃飯前要洗手。照順序點出洗手的步驟！",
+      "cards": [
+        "打開水龍頭沖溼手",
+        "抹肥皂搓一搓",
+        "用水沖乾淨",
+        "把手擦乾"
+      ],
+      "cardArts": ["faucet", "soap", "rinse", "towel"],
+      "demoHint": "泡泡姊姊說：「{prev}」之後，第 {next} 步是什麼呢？",
+      "successLine": "好乾淨！{seq}。吃飯前、上完廁所都要這樣洗手，細菌就跑光光！"
+    },
+    {
+      "id": "clock-teeth",
+      "type": "pic-choice",
+      "npc": "泡泡姊姊",
+      "avatar": "👩",
+      "codes": [
+        "健Da-I-2"
+      ],
+      "puzzleLabel": "照顧牙齒",
+      "prompt": "吃完糖果，要怎麼照顧我們的牙齒？",
+      "options": [
+        {
+          "id": "brush",
+          "label": "刷牙或漱口",
+          "correct": true
+        },
+        {
+          "id": "sleep",
+          "label": "馬上去睡覺[ㄐㄧㄠˋ]",
+          "correct": false
+        },
+        {
+          "id": "more",
+          "label": "再吃一顆糖",
+          "correct": false
+        }
+      ],
+      "demoHint": "泡泡姊姊說：糖留在牙齒上，細菌會把牙齒咬出小洞洞。吃完要把牙齒清乾淨喔！再點點看。",
+      "successLine": "對！牙齒是身體重要的部位，吃完東西刷牙或漱口，牙齒才不會蛀掉。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "吃飯前，手要怎麼洗才乾淨？",
+          "options": [
+            {
+              "id": "a",
+              "label": "用肥皂搓手心、手背和指縫，再用水沖乾淨",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "手放進水裡一秒就拿出來",
+              "correct": false,
+              "oops": "細菌在手上翹腳說：才一秒？我們還沒被沖走呢！"
+            },
+            {
+              "id": "c",
+              "label": "在衣服上擦一擦",
+              "correct": false
+            }
+          ],
+          "demoHint": "泡泡姊姊說：細菌躲在手心、手背和指縫裡，要用肥皂搓一搓，再沖乾淨。再點點看！",
+          "successLine": "對！肥皂搓一搓、水沖乾淨，細菌就不見了。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "眼睛好癢，好想用手揉一揉。怎麼做比較好？",
+          "options": [
+            {
+              "id": "a",
+              "label": "先不要用髒手揉，洗乾淨手或告訴大人",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "用沾滿泥巴的手用力揉",
+              "correct": false,
+              "oops": "眼睛被揉成兩個小紅燈籠，好癢好癢！"
+            },
+            {
+              "id": "c",
+              "label": "一直揉到眼睛紅紅的",
+              "correct": false
+            }
+          ],
+          "demoHint": "泡泡姊姊說：髒手上的細菌會跑進眼睛裡。先洗手，或請大人幫忙看看。再點點看！",
+          "successLine": "對！眼睛是很重要的部位，要用乾淨的手照顧它。"
+        }
+      ]
+    }
+  ]
+}

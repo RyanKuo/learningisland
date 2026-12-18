@@ -1,0 +1,257 @@
+{
+  "note": "樹木照片皆取自 Wikimedia Commons，下載 Commons 縮圖後縮到寬 480 px 以內並重新壓縮為 JPG（modified: resized）。 每種的 photos 陣列列出所有照片（第一張與舊的單張欄位相同，程式不用改也能繼續用）。",
+  "photos": {
+    "pandanus": {
+      "species": "林投 Pandanus odoratissimus（P. odorifer / P. tectorius）",
+      "file": "pandanus.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pandanus_odorifer_(14637587503).jpg",
+      "author": "Dick Culbert",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "modified": "resized and recompressed",
+      "subject": "劍形長葉中間掛著像鳳梨的橘色果實（婆羅洲海岸）",
+      "photos": [
+        {
+          "file": "pandanus.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pandanus_odorifer_(14637587503).jpg",
+          "author": "Dick Culbert",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "pandanus-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pandanus_tectorius_Pacific_Pde_Currumbin_IMGP9024.jpg",
+          "author": "John Robert McPherson",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "hibiscus": {
+      "species": "黃槿 Hibiscus tiliaceus",
+      "file": "hibiscus.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fleur_de_p%C5%ABrau_(hibiscus_tiliaceus).jpg",
+      "author": "Vincenzo defifoot",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized and recompressed",
+      "subject": "黃色花朵、深紅色花心（大溪地）",
+      "photos": [
+        {
+          "file": "hibiscus.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Fleur_de_p%C5%ABrau_(hibiscus_tiliaceus).jpg",
+          "author": "Vincenzo defifoot",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "hibiscus-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Fou_tree_-_sea_hibiscus_(Hibiscus_tiliaceus)_next_to_ring_road_of_Niue.jpg",
+          "author": "Pseudopanax",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "banyan": {
+      "species": "榕樹 Ficus microcarpa",
+      "file": "banyan.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Starr-201019-8455-Ficus_microcarpa-baseyard_area_and_aerial_roots-MISC_HQ_Old_Maui_High_School_Paia-Maui_(50860117281).jpg",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "modified": "resized and recompressed",
+      "subject": "整棵榕樹與一大片垂下來的氣根（夏威夷茂宜島）",
+      "photos": [
+        {
+          "file": "banyan.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Starr-201019-8455-Ficus_microcarpa-baseyard_area_and_aerial_roots-MISC_HQ_Old_Maui_High_School_Paia-Maui_(50860117281).jpg",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "banyan-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ficus_microcarpa_453492847.jpg",
+          "author": "葉子",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "chinaberry": {
+      "species": "苦楝 Melia azedarach",
+      "file": "chinaberry.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Melia_azedarach_%E8%8B%A6%E6%A5%9D_002.jpg",
+      "author": "Shih-Shiuan Kao",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modified": "resized and recompressed",
+      "subject": "淡紫色的小花（台北）",
+      "photos": [
+        {
+          "file": "chinaberry.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Melia_azedarach_%E8%8B%A6%E6%A5%9D_002.jpg",
+          "author": "Shih-Shiuan Kao",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "chinaberry-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Melia_azedarach_fruits.JPG",
+          "author": "B.navez",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "acacia": {
+      "species": "相思樹 Acacia confusa",
+      "file": "acacia.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Acacia_confusa_(Formosa_acacia),_close-up_of_globular_yellow_flower_heads_(SaatPilot).jpg",
+      "author": "Steffen Bauer (www.saatpilot.de)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized and recompressed",
+      "subject": "毛茸茸的金黃色圓球小花與細長鐮刀形的葉",
+      "photos": [
+        {
+          "file": "acacia.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Acacia_confusa_(Formosa_acacia),_close-up_of_globular_yellow_flower_heads_(SaatPilot).jpg",
+          "author": "Steffen Bauer (www.saatpilot.de)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "acacia-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:HK_%E8%A7%80%E5%A1%98_Kwun_Tong_%E6%B5%B7%E6%BF%B1%E9%81%93%E5%85%AC%E5%9C%92_Hoi_Bun_Road_Park_LCSD_Dec-2013_%E5%8F%B0%E7%81%A3%E7%9B%B8%E6%80%9D%E6%A8%B9_Acacia_confusa_leaves_crown_01.JPG",
+          "author": "Aicsookarm",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "sweetgum": {
+      "species": "楓香 Liquidambar formosana",
+      "file": "sweetgum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Chinese_Sweet_Gum_(Liquidambar_formosana)_(21652161393).jpg",
+      "author": "harum.koh",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modified": "resized and recompressed",
+      "subject": "秋天變紅的三裂葉（日本神戶）",
+      "photos": [
+        {
+          "file": "sweetgum.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Chinese_Sweet_Gum_(Liquidambar_formosana)_(21652161393).jpg",
+          "author": "harum.koh",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "sweetgum-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Liquidambar_formosana_01.jpg",
+          "author": "Yoiyoi_kancho",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "camphor": {
+      "species": "樟樹 Cinnamomum camphora",
+      "file": "camphor.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora_in_Golden_Valley_Tree_Park,_May_2022_02.jpg",
+      "author": "Calistemon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed",
+      "subject": "整棵樟樹，又大又圓的樹冠（澳洲西部的公園）",
+      "photos": [
+        {
+          "file": "camphor.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cinnamomum_camphora_in_Golden_Valley_Tree_Park,_May_2022_02.jpg",
+          "author": "Calistemon",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "camphor-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Starr-180406-0772-Cinnamomum_camphora-leaves-DOFAW_Arboretum_Hilo-Hawaii_(41369416431).jpg",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 us",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "pine": {
+      "species": "台灣二葉松 Pinus taiwanensis",
+      "file": "pine.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pinus_taiwanensis_on_east-west_highway_Taiwan.jpg",
+      "author": "Chris Hoare",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "modified": "resized and recompressed",
+      "subject": "中橫公路旁山坡上的一排台灣二葉松",
+      "photos": [
+        {
+          "file": "pine.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pinus_taiwanensis_on_east-west_highway_Taiwan.jpg",
+          "author": "Chris Hoare",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "pine-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pinus_taiwanensis,_Guanwu,_Miaoli,_Taiwan_01.jpg",
+          "author": "leaf0605",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "yushania": {
+      "species": "玉山箭竹 Yushania niitakayamensis",
+      "file": "yushania.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Yushania_niitakayamensis_near_Yuanfeng,_Taiwan.jpg",
+      "author": "石川 Shihchuan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modified": "resized and recompressed",
+      "subject": "鳶峰附近密密的玉山箭竹叢",
+      "photos": [
+        {
+          "file": "yushania.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Yushania_niitakayamensis_near_Yuanfeng,_Taiwan.jpg",
+          "author": "石川 Shihchuan",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "yushania-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Yushania_niitakayamensis_in_Hehuanshan_07-03-2008.JPG",
+          "author": "Latinboy",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    }
+  }
+}

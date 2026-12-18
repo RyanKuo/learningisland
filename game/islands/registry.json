@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "defaultIslandId": "breeze-town",
+  "islands": [
+    {
+      "id": "breeze-town",
+      "name": "微風鎮",
+      "subtitle": "本島・四季生活與靈感起點",
+      "badge": "本島",
+      "dataPath": "./islands/breeze-town/island.json"
+    },
+    {
+      "id": "coral-tide",
+      "name": "珊瑚潮汐島",
+      "subtitle": "擴充外島・潮汐航海與海洋生態",
+      "badge": "擴充島嶼",
+      "dataPath": "./islands/coral-tide/island.json"
+    }
+  ]
+}

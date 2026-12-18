@@ -1,0 +1,438 @@
+{
+  "version": 1,
+  "note": "四年級島的任務（場景）關係：requires 全部完成才解鎖；unlocks 是完成後打開的區域或道具。改這個檔案就能調整順序，舊存檔會依已完成的任務重新計算。驗證：node scripts/validate-quests.mjs",
+  "quests": [
+    {
+      "id": "farm",
+      "kind": "scene",
+      "name": "農場",
+      "sceneFile": "scenes/farm.json",
+      "requires": [],
+      "npcs": [
+        "chief",
+        "farmer",
+        "rancher",
+        "helper"
+      ],
+      "problem": "罐頭只剩 6 罐，補給船又要停航很久。",
+      "knowledge": [
+        "自INa-Ⅱ-7",
+        "社Ab-Ⅱ-1",
+        "自INb-Ⅱ-6",
+        "自INc-Ⅱ-1",
+        "自INc-Ⅱ-2",
+        "自INd-Ⅱ-2",
+        "國Aa-Ⅱ-1",
+        "國Ab-Ⅱ-1",
+        "國Ab-Ⅱ-3",
+        "英Aa-Ⅱ-1",
+        "英Aa-Ⅱ-2",
+        "自INb-Ⅱ-5",
+        "自INe-Ⅱ-10",
+        "自INc-Ⅱ-8",
+        "自INe-Ⅱ-1",
+        "自INd-Ⅱ-3",
+        "自INe-Ⅱ-5",
+        "國Ab-Ⅱ-9",
+        "英Ab-Ⅱ-1",
+        "英Ac-Ⅱ-3",
+        "英D-Ⅱ-1",
+        "數N-4-13",
+        "數R-4-4",
+        "社Aa-Ⅱ-1",
+        "國Be-Ⅱ-1"
+      ],
+      "unlocks": {
+        "items": [
+          "telescope"
+        ]
+      }
+    },
+    {
+      "id": "temple",
+      "kind": "scene",
+      "name": "老街廟口",
+      "sceneFile": "scenes/temple.json",
+      "requires": [
+        "farm"
+      ],
+      "npcs": [
+        "chief",
+        "calligrapher",
+        "keeper",
+        "host"
+      ],
+      "problem": "農曆年快到了，島上的百年老廟屋頂破了洞、紅春聯沒人會寫，大家還想辦島上第一次年節廟會！",
+      "knowledge": [
+        "國Ab-Ⅱ-11",
+        "國Ab-Ⅱ-12",
+        "國Ab-Ⅱ-13",
+        "社Cb-Ⅱ-1",
+        "社Bc-Ⅱ-1",
+        "國Cb-Ⅱ-1",
+        "國Cc-Ⅱ-1",
+        "英C-Ⅱ-2",
+        "國Ca-Ⅱ-1"
+      ],
+      "unlocks": {}
+    },
+    {
+      "id": "market",
+      "kind": "scene",
+      "name": "市集",
+      "sceneFile": "scenes/market.json",
+      "requires": [
+        "farm"
+      ],
+      "npcs": [
+        "chief",
+        "manager",
+        "wholesaler",
+        "grocer",
+        "painter",
+        "banker"
+      ],
+      "problem": "農場的收成越堆越高，大家吃不完開始發黃壞掉了，鄰居也想拿自家的東西來交換。",
+      "knowledge": [
+        "數N-4-1",
+        "社Ad-Ⅱ-1",
+        "數N-4-4",
+        "數N-4-2",
+        "英Ac-Ⅱ-2",
+        "英B-Ⅱ-1",
+        "國Ac-Ⅱ-2",
+        "國Ac-Ⅱ-4",
+        "國Ab-Ⅱ-5",
+        "國Ab-Ⅱ-6",
+        "自INa-Ⅱ-1",
+        "自INa-Ⅱ-2",
+        "自INa-Ⅱ-3",
+        "自INb-Ⅱ-1",
+        "自INf-Ⅱ-2",
+        "自INb-Ⅱ-2",
+        "自INe-Ⅱ-3",
+        "國Ab-Ⅱ-7",
+        "國Ab-Ⅱ-8",
+        "國Ab-Ⅱ-10",
+        "國Ab-Ⅱ-2",
+        "國Be-Ⅱ-1",
+        "國Be-Ⅱ-2",
+        "國Bc-Ⅱ-1",
+        "社Ba-Ⅱ-1",
+        "社Ad-Ⅱ-2",
+        "社Db-Ⅱ-1"
+      ],
+      "unlocks": {}
+    },
+    {
+      "id": "bridge",
+      "kind": "scene",
+      "name": "河流造橋",
+      "sceneFile": "scenes/bridge.json",
+      "requires": [
+        "farm"
+      ],
+      "npcs": [
+        "chief",
+        "surveyor",
+        "engineer",
+        "budgeter",
+        "warden"
+      ],
+      "problem": "颱風過後河水暴漲，通往對岸新社區的舊木橋被沖斷了。對岸的木匠阿榮過不來，大家要去山腳登山口也得繞好大一圈！",
+      "knowledge": [
+        "自INc-Ⅱ-9",
+        "自INd-Ⅱ-5",
+        "社Ca-Ⅱ-1",
+        "自INc-Ⅱ-3",
+        "自INd-Ⅱ-8",
+        "自INd-Ⅱ-9",
+        "數S-4-7",
+        "自INf-Ⅱ-3",
+        "數N-4-3",
+        "數R-4-1",
+        "數R-4-2",
+        "社Dc-Ⅱ-1",
+        "國Ad-Ⅱ-2",
+        "社Ae-Ⅱ-1"
+      ],
+      "unlocks": {
+        "areas": [
+          "east"
+        ]
+      }
+    },
+    {
+      "id": "orchard",
+      "kind": "scene",
+      "name": "果園",
+      "sceneFile": "scenes/orchard.json",
+      "requires": [
+        "bridge"
+      ],
+      "npcs": [
+        "chief",
+        "granny",
+        "divider",
+        "bookkeeper",
+        "vinegar"
+      ],
+      "problem": "農場邊的老果樹第一次結滿果實，大家搶著摘、分得不公平吵起來，氣象還說颱風快來了！",
+      "knowledge": [
+        "自INb-Ⅱ-7",
+        "自INb-Ⅱ-4",
+        "自INa-Ⅱ-6",
+        "自INe-Ⅱ-11",
+        "自INf-Ⅱ-4",
+        "國Ad-Ⅱ-3",
+        "國Bb-Ⅱ-3",
+        "國Bb-Ⅱ-4",
+        "國Bb-Ⅱ-5",
+        "國Bb-Ⅱ-6",
+        "社Da-Ⅱ-1",
+        "社Ab-Ⅱ-2",
+        "數N-4-5",
+        "數N-4-6",
+        "國Bb-Ⅱ-1",
+        "國Bb-Ⅱ-2",
+        "國Ab-Ⅱ-4",
+        "國Ac-Ⅱ-1",
+        "數D-4-1",
+        "英Ab-Ⅱ-4",
+        "英Ac-Ⅱ-3",
+        "自INe-Ⅱ-2",
+        "自INe-Ⅱ-4"
+      ],
+      "unlocks": {}
+    },
+    {
+      "id": "construction",
+      "kind": "scene",
+      "name": "工地造房子",
+      "sceneFile": "scenes/construction.json",
+      "requires": [
+        "market",
+        "bridge"
+      ],
+      "npcs": [
+        "chief",
+        "architect",
+        "foreman",
+        "electrician",
+        "guard"
+      ],
+      "problem": "市集熱鬧起來後，好多新居民想搬來定居，但島上沒有空房子，大家只好先睡在帳篷裡！",
+      "knowledge": [
+        "數N-4-10",
+        "數S-4-1",
+        "數S-4-5",
+        "數S-4-8",
+        "數S-4-6",
+        "英Ab-Ⅱ-2",
+        "英Ac-Ⅱ-3",
+        "社Bc-Ⅱ-2",
+        "社Aa-Ⅱ-2",
+        "數S-4-3",
+        "數R-4-3",
+        "數N-4-11",
+        "自INb-Ⅱ-3",
+        "自INd-Ⅱ-1",
+        "自INa-Ⅱ-5",
+        "國Ac-Ⅱ-3",
+        "國Bc-Ⅱ-2",
+        "國Ad-Ⅱ-1",
+        "英Ac-Ⅱ-1",
+        "自INe-Ⅱ-8",
+        "自INe-Ⅱ-9",
+        "自INa-Ⅱ-8",
+        "自INf-Ⅱ-1",
+        "自INf-Ⅱ-6",
+        "社Ca-Ⅱ-2",
+        "社Ac-Ⅱ-1",
+        "社Ac-Ⅱ-2"
+      ],
+      "unlocks": {}
+    },
+    {
+      "id": "dock",
+      "kind": "scene",
+      "name": "碼頭造船",
+      "sceneFile": "scenes/dock.json",
+      "requires": [
+        "construction",
+        "orchard"
+      ],
+      "npcs": [
+        "chief",
+        "shipwright",
+        "captain",
+        "keeper",
+        "sailor"
+      ],
+      "problem": "市集的農產和果醬越做越受歡迎，大家都想賣到外島、順便換回島上沒有的好物，但碼頭只剩一艘又漏水又生鏽的破漁船！",
+      "knowledge": [
+        "自INd-Ⅱ-4",
+        "自INc-Ⅱ-5",
+        "自INe-Ⅱ-2",
+        "數S-4-2",
+        "國Ca-Ⅱ-1",
+        "數N-4-9",
+        "數N-4-7",
+        "數N-4-8",
+        "自INc-Ⅱ-4",
+        "自INe-Ⅱ-7",
+        "自INc-Ⅱ-10",
+        "自INc-Ⅱ-7",
+        "國Ba-Ⅱ-1",
+        "國Ba-Ⅱ-2",
+        "自INe-Ⅱ-6",
+        "自INe-Ⅱ-5",
+        "自INd-Ⅱ-6",
+        "自INd-Ⅱ-7",
+        "英C-Ⅱ-1",
+        "英C-Ⅱ-2",
+        "英Ab-Ⅱ-3",
+        "社Bb-Ⅱ-1",
+        "社Cc-Ⅱ-1",
+        "社Af-Ⅱ-1",
+        "國Be-Ⅱ-2",
+        "國Cb-Ⅱ-2"
+      ],
+      "unlocks": {
+        "items": [
+          "glass-box"
+        ]
+      }
+    },
+    {
+      "id": "reservoir",
+      "kind": "scene",
+      "name": "蓋水庫",
+      "sceneFile": "scenes/reservoir.json",
+      "requires": [
+        "dock",
+        "bridge"
+      ],
+      "npcs": [
+        "chief",
+        "meteorologist",
+        "hydrologist",
+        "volunteer",
+        "recorder"
+      ],
+      "problem": "連續好幾個月沒有下大雨，農場的菜葉都捲起來了、果園收成變少、市集的菜價也跟著漲。小島急需一座能安心存水、又不傷生態的水庫！",
+      "knowledge": [
+        "數D-4-1",
+        "國Bc-Ⅱ-3",
+        "自INa-Ⅱ-4",
+        "自INc-Ⅱ-6",
+        "自INb-Ⅱ-3",
+        "數N-4-12",
+        "數S-4-4",
+        "自INf-Ⅱ-5",
+        "自INf-Ⅱ-7",
+        "社Ab-Ⅱ-2",
+        "自INg-Ⅱ-1",
+        "自INg-Ⅱ-2",
+        "自INg-Ⅱ-3",
+        "社Da-Ⅱ-2",
+        "國Be-Ⅱ-3",
+        "國Be-Ⅱ-4"
+      ],
+      "unlocks": {}
+    },
+    {
+      "id": "mountain-permit",
+      "kind": "side",
+      "name": "入山任務（山林探索證）",
+      "requires": [
+        "bridge"
+      ],
+      "npcs": [
+        "hiker"
+      ],
+      "problem": "高山海拔高、天氣變化快，要先通過登山客阿岳的入山考驗才能上山。",
+      "knowledge": [
+        "自INc-Ⅱ-8"
+      ],
+      "unlocks": {
+        "areas": [
+          "mountain"
+        ]
+      }
+    },
+    {
+      "id": "east-guide",
+      "kind": "side",
+      "name": "對岸嚮導（木匠阿榮）",
+      "requires": [
+        "bridge"
+      ],
+      "npcs": [
+        "carpenter"
+      ],
+      "problem": "橋通了，對岸的三塊預定地要先蓋哪一個？",
+      "knowledge": [],
+      "unlocks": {},
+      "experienceOnly": true
+    },
+    {
+      "id": "telescope",
+      "kind": "experience",
+      "name": "山腳望遠鏡",
+      "requires": [
+        "farm"
+      ],
+      "npcs": [
+        "chief"
+      ],
+      "problem": "遠遠的山上有什麼？",
+      "knowledge": [],
+      "unlocks": {},
+      "experienceOnly": true
+    },
+    {
+      "id": "fisherman",
+      "kind": "side",
+      "name": "釣魚人阿溪伯",
+      "requires": [],
+      "requiresFlags": [
+        "fishFed>=500"
+      ],
+      "npcs": [
+        "fisherman"
+      ],
+      "problem": "常來餵魚會吸引神祕達人出現。",
+      "knowledge": [],
+      "unlocks": {}
+    },
+    {
+      "id": "eco-events",
+      "kind": "experience",
+      "name": "生態突發事件（黑鳶、黑眉錦蛇、綠藻）",
+      "requires": [
+        "farm"
+      ],
+      "npcs": [],
+      "problem": "農場邊偶爾會發生的生態小事件。",
+      "knowledge": [],
+      "unlocks": {},
+      "experienceOnly": true
+    },
+    {
+      "id": "ocean-watch",
+      "kind": "experience",
+      "name": "海洋觀察（半水上／半水下）",
+      "requires": [
+        "dock"
+      ],
+      "npcs": [],
+      "problem": "從岸上看海面會反光，看不到水裡；完成碼頭造船拿到「玻璃窺魚箱」就能看清海底。",
+      "knowledge": [
+        "自INc-Ⅱ-8"
+      ],
+      "unlocks": {},
+      "experienceOnly": true
+    }
+  ]
+}

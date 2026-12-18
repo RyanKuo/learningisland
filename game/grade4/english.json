@@ -1,0 +1,376 @@
+{
+  "note": "英語聽聽看（學力測驗對齊 階段2）。照閱讀階梯的作法：從聽單字開始，再聽片語和指令，最後聽一問一答。農場落成後，每天有一位鎮民帶一句英文來請你聽（toast 告訴你是誰），找他聊天就會開始；🔊 可以無限次重聽。同一階有 promote.perfectNeeded 題「第一次就答對」才升下一階；不降階、不扣東西。題目用鎮民自己的口吻（中文），英文只放在 say 和選項的 en。say 和 en 裡的英文字都要在課綱附錄五「基本 1,200 字」裡（驗證器比對課綱 MD）。codes 照英語文課綱 MD 原文。",
+  "promote": { "perfectNeeded": 3 },
+  "coinsPerItem": 3,
+  "icons": { "chief": "👴", "farmer": "👨‍🌾", "rancher": "👩‍🌾", "helper": "👧" },
+  "levels": [
+    { "level": 1, "name": "第 1 階・聽單字", "codes": ["英1-Ⅱ-7"] },
+    { "level": 2, "name": "第 2 階・聽片語和指令", "codes": ["英1-Ⅱ-5", "英1-Ⅱ-9"] },
+    { "level": 3, "name": "第 3 階・聽一問一答", "codes": ["英1-Ⅱ-10"] },
+    { "level": 4, "name": "第 4 階・聽短對話", "codes": ["英1-Ⅱ-5", "英1-Ⅱ-10"] },
+    { "level": 5, "name": "第 5 階・聽生活對話", "codes": ["英1-Ⅱ-10", "英B-Ⅱ-1"] }
+  ],
+  "text": {
+    "deliver": "🔤 {who}有一句英文想請你聽聽看！有空去找{who}聊聊吧。",
+    "listen": "🔊 再聽一次",
+    "slow": "🐢 慢慢唸",
+    "noVoice": "這台電腦沒有英文語音，先看看英文怎麼寫：",
+    "wrong": "{who}：「沒關係，再按 🔊 聽一次，仔細聽聽看！」",
+    "finish": "好 ▶",
+    "levelUp": "📈 你的耳朵越來越靈了！之後鎮民會說長一點的英文給你聽。",
+    "diary": "{who}說了一句英文「{say}」，我聽懂了！",
+    "levelNow": "英語聽聽看・{name}"
+  },
+  "notes": {
+    "note": "觀念筆記本：答錯過一次、後來答對，就和鎮民把這種「聽法」記下來；之後同一種題目第一次就答對，筆記標「已掌握」。",
+    "word": {
+      "title": "聽英文單字的方法",
+      "codes": [
+        { "code": "英1-Ⅱ-7", "text": "能聽懂課堂中所學的字詞。" },
+        { "code": "英Ac-Ⅱ-3", "text": "第二學習階段所學字詞。" }
+      ],
+      "bullets": [
+        "先想想這個主題（動物、顏色、食物……）學過哪些英文字",
+        "聽到開頭的音先猜一猜，再把整個字聽完確認",
+        "把字和圖連在一起記，下次一聽到就會想到那張圖"
+      ]
+    },
+    "sound": {
+      "title": "分辨聽起來很像的字",
+      "codes": [
+        { "code": "英1-Ⅱ-2", "text": "能聽辨英語的子音、母音及其基本的組合。" },
+        { "code": "英Ab-Ⅱ-1", "text": "子音、母音及其組合。" }
+      ],
+      "bullets": [
+        "pen 和 pin 只差中間的母音；cat 和 cap 只差最後一個子音",
+        "先找出幾個選項哪裡不一樣，再專心聽那一個音",
+        "聽不清楚就多按幾次 🔊，或用 🐢 慢慢唸"
+      ]
+    },
+    "phrase": {
+      "title": "聽片語和指令",
+      "codes": [
+        { "code": "英1-Ⅱ-5", "text": "能聽辨課堂中所學的片語、句子及其重音。" },
+        { "code": "英Ac-Ⅱ-2", "text": "簡易的生活用語。" }
+      ],
+      "bullets": [
+        "指令常常一開頭就是動作，例如 Open（打開）、Put（放）、Feed（餵）",
+        "注意聽數量和名詞：three eggs 是三顆蛋，名詞後面加 s 表示不只一個",
+        "聽位置的字：on 在上面、under 在下面、in 在裡面"
+      ]
+    },
+    "qa": {
+      "title": "聽一問一答",
+      "codes": [
+        { "code": "英1-Ⅱ-10", "text": "能聽懂簡易句型的句子。" },
+        { "code": "英B-Ⅱ-1", "text": "第二學習階段所學字詞及句型的生活溝通。" }
+      ],
+      "bullets": [
+        "先聽問句的開頭：What time 問時間、How's the weather 問天氣、How many 問數量",
+        "答案在回答的那一句，例如 It's rainy.、Fifteen apples.",
+        "fifteen 和 fifty 很像：fifteen 重音在後面，fifty 重音在前面"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "e1-rancher-goat",
+      "level": 1,
+      "type": "word",
+      "who": "rancher",
+      "say": "goat",
+      "ask": "美雲姨：「我唸一隻牧場動物的英文名字，你聽聽看，是哪一隻呀？」",
+      "options": [{ "pic": "🐐" }, { "pic": "🐄" }, { "pic": "🦆" }],
+      "answer": 0,
+      "explain": "goat 是山羊；cow 是牛，duck 是鴨子。",
+      "codes": ["英1-Ⅱ-7", "英Ac-Ⅱ-3"],
+      "knowledge": ["英Ac-Ⅱ-3"]
+    },
+    {
+      "id": "e1-farmer-egg",
+      "level": 1,
+      "type": "word",
+      "who": "farmer",
+      "say": "egg",
+      "ask": "阿土伯：「雞舍今天撿到的東西，英文我會講喔！你聽，是哪一樣？」",
+      "options": [{ "pic": "🥚" }, { "pic": "🍞" }, { "pic": "🍌" }],
+      "answer": 0,
+      "explain": "egg 是蛋；bread 是麵包，banana 是香蕉。",
+      "codes": ["英1-Ⅱ-7", "英Ac-Ⅱ-3"],
+      "knowledge": ["英Ac-Ⅱ-3"]
+    },
+    {
+      "id": "e1-helper-pen",
+      "level": 1,
+      "type": "sound",
+      "who": "helper",
+      "say": "pen",
+      "ask": "小葵：「這兩個字好像喔！你仔細聽，我要找的是哪一個？」",
+      "options": [{ "pic": "🖊️", "en": "pen" }, { "pic": "📌", "en": "pin" }, { "pic": "🐷", "en": "pig" }],
+      "answer": 0,
+      "explain": "pen 是筆；pin 是圖釘，中間的母音不一樣。pig 是豬。",
+      "codes": ["英1-Ⅱ-2", "英Ab-Ⅱ-1"],
+      "knowledge": ["英Ab-Ⅱ-1"]
+    },
+    {
+      "id": "e1-chief-cap",
+      "level": 1,
+      "type": "sound",
+      "who": "chief",
+      "say": "cap",
+      "ask": "福伯：「我出海都戴著它遮太陽。你聽我唸，是哪一個？」",
+      "options": [{ "pic": "🧢", "en": "cap" }, { "pic": "🐱", "en": "cat" }, { "pic": "🚗", "en": "car" }],
+      "answer": 0,
+      "explain": "cap 是帽子；cat 是貓，最後一個音不一樣。car 是汽車。",
+      "codes": ["英1-Ⅱ-2", "英Ab-Ⅱ-1"],
+      "knowledge": ["英Ab-Ⅱ-1"]
+    },
+    {
+      "id": "e1-rancher-brown",
+      "level": 1,
+      "type": "word",
+      "who": "rancher",
+      "say": "brown",
+      "ask": "美雲姨：「牧場的木頭柵欄要上顏色了。你聽聽看，我說的是哪個顏色？」",
+      "options": [{ "swatch": "#8b5a2b" }, { "swatch": "#2f7fd6" }, { "swatch": "#f2c230" }],
+      "answer": 0,
+      "explain": "brown 是咖啡色；blue 是藍色，yellow 是黃色。",
+      "codes": ["英1-Ⅱ-7", "英Ac-Ⅱ-3"],
+      "knowledge": ["英Ac-Ⅱ-3"]
+    },
+    {
+      "id": "e2-farmer-three-eggs",
+      "level": 2,
+      "type": "phrase",
+      "who": "farmer",
+      "say": "three eggs",
+      "ask": "阿土伯：「我要拿蛋去市集。你聽，我要拿幾顆？」",
+      "options": [{ "pic": "🥚🥚🥚" }, { "pic": "🥚🥚" }, { "pic": "🍎🍎🍎" }],
+      "answer": 0,
+      "explain": "three eggs 是三顆蛋：three 是 3，egg 加上 s 表示不只一顆。",
+      "codes": ["英1-Ⅱ-5", "英Ac-Ⅱ-3"],
+      "knowledge": ["英Ac-Ⅱ-3"]
+    },
+    {
+      "id": "e2-farmer-under",
+      "level": 2,
+      "type": "phrase",
+      "who": "farmer",
+      "say": "Put it under the desk.",
+      "ask": "阿土伯：「這個工具箱，我用英文說要放哪裡，你幫我放好！」",
+      "options": [{ "pic": "🧰", "zh": "放在桌子下面" }, { "pic": "🧰", "zh": "放在桌子上面" }, { "pic": "🧰", "zh": "放在門的旁邊" }],
+      "answer": 0,
+      "explain": "under the desk 是在桌子下面；on the desk 才是在桌子上面。",
+      "codes": ["英1-Ⅱ-5", "英Ac-Ⅱ-2"],
+      "knowledge": ["英Ac-Ⅱ-2"]
+    },
+    {
+      "id": "e2-helper-happy",
+      "level": 2,
+      "type": "phrase",
+      "who": "helper",
+      "say": "I'm happy today.",
+      "ask": "小葵：「我用英文說我今天的心情，你猜猜看是哪一個表情？」",
+      "options": [{ "pic": "😊" }, { "pic": "😢" }, { "pic": "😠" }],
+      "answer": 0,
+      "explain": "happy 是開心；sad 是難過，angry 是生氣。",
+      "codes": ["英1-Ⅱ-9", "英Ac-Ⅱ-2"],
+      "knowledge": ["英Ac-Ⅱ-2"]
+    },
+    {
+      "id": "e2-chief-door",
+      "level": 2,
+      "type": "phrase",
+      "who": "chief",
+      "say": "Open the door, please.",
+      "ask": "福伯：「我兩手都抱著東西，用英文請你幫個忙，要做什麼呢？」",
+      "options": [{ "pic": "🚪", "zh": "把門打開" }, { "pic": "💡", "zh": "把燈打開" }, { "pic": "📦", "zh": "把箱子搬走" }],
+      "answer": 0,
+      "explain": "Open the door 是把門打開；please 是「請」，請人幫忙時說。",
+      "codes": ["英1-Ⅱ-9", "英Ac-Ⅱ-2"],
+      "knowledge": ["英Ac-Ⅱ-2"]
+    },
+    {
+      "id": "e2-rancher-feed",
+      "level": 2,
+      "type": "phrase",
+      "who": "rancher",
+      "say": "Feed the ducks.",
+      "ask": "美雲姨：「我現在走不開，用英文拜託你去做一件事，是什麼？」",
+      "options": [{ "pic": "🦆", "zh": "去餵鴨子" }, { "pic": "🐔", "zh": "去餵雞" }, { "pic": "🐄", "zh": "去幫牛洗澡" }],
+      "answer": 0,
+      "explain": "Feed the ducks 是去餵鴨子；feed 是餵，ducks 是不只一隻鴨子。",
+      "codes": ["英1-Ⅱ-9", "英Ac-Ⅱ-2"],
+      "knowledge": ["英Ac-Ⅱ-2"]
+    },
+    {
+      "id": "e3-chief-weather",
+      "level": 3,
+      "type": "qa",
+      "who": "chief",
+      "say": "How's the weather today? It's rainy.",
+      "ask": "福伯：「我問天氣、自己再回答，你聽聽看，今天是什麼天氣？」",
+      "options": [{ "pic": "🌧️" }, { "pic": "☀️" }, { "pic": "⛄" }],
+      "answer": 0,
+      "explain": "It's rainy. 是下雨天；sunny 是晴天，snowy 是下雪。",
+      "codes": ["英1-Ⅱ-10", "英B-Ⅱ-1"],
+      "knowledge": ["英B-Ⅱ-1"]
+    },
+    {
+      "id": "e3-chief-time",
+      "level": 3,
+      "type": "qa",
+      "who": "chief",
+      "say": "What time is it? It's seven thirty.",
+      "ask": "福伯：「我問現在幾點，再自己回答。你聽，是幾點？」",
+      "options": [{ "pic": "🕢", "zh": "七點半" }, { "pic": "🕖", "zh": "七點" }, { "pic": "🕥", "zh": "十點半" }],
+      "answer": 0,
+      "explain": "seven thirty 是七點三十分，也就是七點半。",
+      "codes": ["英1-Ⅱ-10", "英B-Ⅱ-1"],
+      "knowledge": ["英B-Ⅱ-1"]
+    },
+    {
+      "id": "e3-helper-noodles",
+      "level": 3,
+      "type": "qa",
+      "who": "helper",
+      "say": "What do you want? I want noodles.",
+      "ask": "小葵：「我在練習點餐！你聽，我最後點了什麼？」",
+      "options": [{ "pic": "🍜" }, { "pic": "🍞" }, { "pic": "🍔" }],
+      "answer": 0,
+      "explain": "I want noodles. 是我要麵；bread 是麵包，hamburger 是漢堡。",
+      "codes": ["英1-Ⅱ-10", "英B-Ⅱ-1"],
+      "knowledge": ["英B-Ⅱ-1"]
+    },
+    {
+      "id": "e3-farmer-fifteen",
+      "level": 3,
+      "type": "qa",
+      "who": "farmer",
+      "say": "How many apples? Fifteen apples.",
+      "ask": "阿土伯：「我數蘋果用英文數，你聽，一共有幾顆？」",
+      "options": [{ "pic": "🍎", "zh": "15 顆" }, { "pic": "🍎", "zh": "50 顆" }, { "pic": "🍎", "zh": "5 顆" }],
+      "answer": 0,
+      "explain": "fifteen 是 15，重音在後面；fifty 是 50，重音在前面。",
+      "codes": ["英1-Ⅱ-10", "英1-Ⅱ-2"],
+      "knowledge": ["英B-Ⅱ-1"]
+    },
+    {
+      "id": "e3-rancher-color",
+      "level": 3,
+      "type": "qa",
+      "who": "rancher",
+      "say": "What color is the bag? It's pink.",
+      "ask": "美雲姨：「我問袋子是什麼顏色，再自己回答。你聽，是哪一個？」",
+      "options": [{ "swatch": "#f49ac1" }, { "swatch": "#d93a3a" }, { "swatch": "#8a4fc8" }],
+      "answer": 0,
+      "explain": "It's pink. 是粉紅色；red 是紅色，purple 是紫色。",
+      "codes": ["英1-Ⅱ-10", "英B-Ⅱ-1"],
+      "knowledge": ["英B-Ⅱ-1"]
+    },
+    {
+      "id": "e4-helper-location",
+      "level": 4,
+      "type": "qa",
+      "who": "helper",
+      "say": "Is the cat on the chair? No, it is not. It is under the desk.",
+      "ask": "小葵：「我先問小貓是不是在椅子上，再自己回答。你聽聽看，小貓到底在哪裡？」",
+      "options": [{ "pic": "🐈", "zh": "書桌下面" }, { "pic": "🐈", "zh": "椅子上面" }, { "pic": "🐈", "zh": "椅子下面" }],
+      "answer": 0,
+      "explain": "No, it is not. 表示不在椅子上；under the desk 是在書桌下面。",
+      "codes": ["英1-Ⅱ-5", "英1-Ⅱ-10"],
+      "knowledge": ["英Ac-Ⅱ-2"]
+    },
+    {
+      "id": "e4-farmer-help-cup",
+      "level": 4,
+      "type": "qa",
+      "who": "farmer",
+      "say": "Where is my cap? Is it in the bag? No. It is on the bed.",
+      "ask": "阿土伯：「我找不到帽子，先猜在袋子裡，後來才找到。你聽，帽子在哪裡？」",
+      "options": [{ "pic": "🧢", "zh": "床上" }, { "pic": "🧢", "zh": "袋子裡" }, { "pic": "🧢", "zh": "床下面" }],
+      "answer": 0,
+      "explain": "Is it in the bag? No. 表示不在袋子裡；on the bed 是在床上。",
+      "codes": ["英1-Ⅱ-5", "英1-Ⅱ-10"],
+      "knowledge": ["英Ac-Ⅱ-2"]
+    },
+    {
+      "id": "e4-chief-day",
+      "level": 4,
+      "type": "qa",
+      "who": "chief",
+      "say": "What day is it? It is Monday. We go to the farm after lunch.",
+      "ask": "福伯：「我先問今天星期幾，再說午餐後要去哪裡。你聽到了嗎？」",
+      "options": [{ "pic": "🌱", "zh": "星期一，午餐後去農場" }, { "pic": "🌱", "zh": "星期日，午餐後去農場" }, { "pic": "🏫", "zh": "星期一，午餐後去學校" }],
+      "answer": 0,
+      "explain": "對話先說 Monday（星期一），再說午餐後去 farm（農場）。",
+      "codes": ["英1-Ⅱ-10", "英B-Ⅱ-1"],
+      "knowledge": ["英B-Ⅱ-1"]
+    },
+    {
+      "id": "e4-rancher-hungry",
+      "level": 4,
+      "type": "qa",
+      "who": "rancher",
+      "say": "Are you thirsty? No, I'm not. I'm hungry.",
+      "ask": "美雲姨：「我先被問是不是口渴，再說了自己的感覺。你聽，我需要什麼？」",
+      "options": [{ "pic": "🍞", "zh": "想吃東西（肚子餓）" }, { "pic": "💧", "zh": "想喝水（口渴）" }, { "pic": "🛏️", "zh": "想睡覺（很累）" }],
+      "answer": 0,
+      "explain": "No, I'm not. 表示不口渴；I'm hungry. 是肚子餓，想吃東西。",
+      "codes": ["英1-Ⅱ-10", "英B-Ⅱ-1"],
+      "knowledge": ["英B-Ⅱ-1"]
+    },
+    {
+      "id": "e5-rancher-breakfast",
+      "level": 5,
+      "type": "qa",
+      "who": "rancher",
+      "say": "Good morning. What do you want for breakfast? I want bread and milk. The milk is cold, but the bread is warm.",
+      "ask": "美雲姨：「我說了早餐想吃什麼，也說了牛奶和麵包的感覺。你聽懂了嗎？」",
+      "options": [{ "pic": "🍞🥛", "zh": "麵包和牛奶；牛奶冷、麵包暖" }, { "pic": "🍞🥛", "zh": "麵包和牛奶；牛奶暖、麵包冷" }, { "pic": "🍞🧃", "zh": "麵包和果汁；兩樣都冷" }],
+      "answer": 0,
+      "explain": "她想吃 bread and milk（麵包和牛奶），並說牛奶 cold（冷）、麵包 warm（暖）。",
+      "codes": ["英1-Ⅱ-10", "英B-Ⅱ-1"],
+      "knowledge": ["英B-Ⅱ-1"]
+    },
+    {
+      "id": "e5-chief-rainy-bus",
+      "level": 5,
+      "type": "qa",
+      "who": "chief",
+      "say": "How do you go to the market? I go by bus. The bus comes at seven twenty. It is rainy today, so I take my umbrella.",
+      "ask": "福伯：「我說了怎麼去市集、幾點搭車，還提到今天的天氣。你聽到了哪些事？」",
+      "options": [{ "pic": "🚌🌧️", "zh": "搭公車，七點二十分；下雨帶傘" }, { "pic": "🚌🌧️", "zh": "搭公車，七點十二分；下雨帶傘" }, { "pic": "🚲☀️", "zh": "騎腳踏車，七點二十分；晴天" }],
+      "answer": 0,
+      "explain": "by bus 是搭公車；seven twenty 是七點二十分（twelve 才是十二）；rainy 表示下雨，所以帶雨傘。",
+      "codes": ["英1-Ⅱ-10", "英B-Ⅱ-1"],
+      "knowledge": ["英B-Ⅱ-1"]
+    },
+    {
+      "id": "e5-helper-saturday",
+      "level": 5,
+      "type": "qa",
+      "who": "helper",
+      "say": "It is Saturday. My family goes to the park. We play there, eat lunch, and go home at three.",
+      "ask": "小葵：「我說了星期六和家人一起做的事，也說幾點回家。你記得嗎？」",
+      "options": [{ "pic": "🌳", "zh": "星期六去公園玩、吃午餐，三點回家" }, { "pic": "🌳", "zh": "星期日去公園玩、吃午餐，三點回家" }, { "pic": "🛒", "zh": "星期六去市場、吃午餐，三點回家" }],
+      "answer": 0,
+      "explain": "Saturday 是星期六；家人去 park（公園）玩、吃午餐，three 是三點回家。",
+      "codes": ["英1-Ⅱ-10", "英B-Ⅱ-1"],
+      "knowledge": ["英B-Ⅱ-1"]
+    },
+    {
+      "id": "e5-carpenter-shop",
+      "level": 5,
+      "type": "qa",
+      "who": "farmer",
+      "say": "Can I help you? Yes. I want two pencils and one eraser. How much is it? It's fifteen dollars.",
+      "ask": "阿土伯：「我幫小葵買文具，說了要買什麼、一共多少錢。你聽，我買了什麼？」",
+      "options": [{ "pic": "✏️", "zh": "兩枝鉛筆和一個橡皮擦，15 元" }, { "pic": "✏️", "zh": "兩枝鉛筆和一個橡皮擦，50 元" }, { "pic": "✏️", "zh": "一枝鉛筆和兩個橡皮擦，15 元" }],
+      "answer": 0,
+      "explain": "two pencils and one eraser 是兩枝鉛筆、一個橡皮擦；fifteen dollars 是 15 元（fifty 才是 50）。",
+      "codes": ["英1-Ⅱ-10", "英B-Ⅱ-1"],
+      "knowledge": ["英B-Ⅱ-1"]
+    }
+  ]
+}

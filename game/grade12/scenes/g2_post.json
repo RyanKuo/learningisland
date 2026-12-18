@@ -1,0 +1,299 @@
+{
+  "id": "g2-post",
+  "title": "小郵局",
+  "grade": 2,
+  "icon": "✉️",
+  "intro": {
+    "speaker": "郵差阿信",
+    "avatar": "👨",
+    "lines": [
+      "補給船帶來信件和包裹，大家都想知道郵差什麼時候出發。",
+      "小鷗也想寄一張生日卡給外婆。我們一起整理郵件、看鐘和規劃送信順序吧！"
+    ]
+  },
+  "doneToast": "✉️ 小郵局開張了！",
+  "doneLine": "信件和包裹都整理好了，小郵局可以開始送信囉！",
+  "steps": [
+    {
+      "id": "post-clock",
+      "type": "clock-set",
+      "npc": "郵差阿信",
+      "avatar": "👨",
+      "codes": [
+        "數N-2-13"
+      ],
+      "puzzleLabel": "撥到郵差出發時刻",
+      "targetHour": 10,
+      "targetMinute": 25,
+      "startHour": 9,
+      "startMinute": 45,
+      "prompt": "郵差今天要在 {time}出發。請拖動分針，撥到鐘面上的時刻。",
+      "demoHint": "分針每走一大格是五分鐘；看分針的位置，再看時針走到哪裡。",
+      "successLine": "鐘面上的時刻是 {time}，郵差可以準時出發了。"
+    },
+    {
+      "id": "post-calendar",
+      "type": "order-cards",
+      "npc": "郵差阿信",
+      "avatar": "👨",
+      "codes": [
+        "數N-2-14"
+      ],
+      "puzzleLabel": "整理日曆",
+      "prompt": "看日曆時，要知道年、月、星期和日的先後關係。請排好這些日曆標籤。",
+      "cards": [
+        "一年",
+        "一個月",
+        "一個星期",
+        "一天"
+      ],
+      "demoHint": "先看最大的時間單位，再排到較小的時間單位。",
+      "successLine": "排好了！年、月、星期和日，都是日常生活會用到的時間單位。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "一個星期有幾天？",
+          "options": [
+            {
+              "id": "a",
+              "label": "7 天",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "5 天",
+              "correct": false,
+              "oops": "只有 5 天？那星期六、星期日去哪裡玩了？"
+            },
+            {
+              "id": "c",
+              "label": "10 天",
+              "correct": false
+            }
+          ],
+          "demoHint": "郵差阿信說：星期一、二、三、四、五、六、日，數[ㄕㄨˇ]數[ㄕㄨˇ]看有幾天。再點點看！",
+          "successLine": "對！一個星期有 7 天，從星期一到星期日。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "今天是星期三，明天是星期幾？",
+          "options": [
+            {
+              "id": "a",
+              "label": "星期四",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "星期二",
+              "correct": false,
+              "oops": "星期二是昨天喔，時間不會倒[ㄉㄠˋ]著走！"
+            },
+            {
+              "id": "c",
+              "label": "星期五",
+              "correct": false
+            }
+          ],
+          "demoHint": "郵差阿信說：明天就是往後數[ㄕㄨˇ] 1 天。星期三的下一天是……再點點看！",
+          "successLine": "對！星期三的明天是星期四。"
+        }
+      ]
+    },
+    {
+      "id": "post-route",
+      "type": "order-cards",
+      "npc": "郵差阿信",
+      "avatar": "👨",
+      "codes": [
+        "生F-I-3"
+      ],
+      "puzzleLabel": "規劃送信順序",
+      "prompt": "郵差先整理郵袋，再送信，最後回郵局記錄。請安排做事的程序。",
+      "cards": [
+        "整理郵袋",
+        "先送碼頭附近的信",
+        "再送村子裡的信",
+        "回郵局記錄"
+      ],
+      "demoHint": "想一想出發前、送信時和送完以後，分別要做什麼。",
+      "successLine": "送信程序排好了！先規劃順序，做事情會更有條理。",
+      "reviews": [
+        {
+          "type": "order-cards",
+          "prompt": "寄一封信要怎麼做？請排好做事的順序。",
+          "cards": [
+            "寫好信",
+            "把信放進信封，寫上地址",
+            "貼上郵票",
+            "投進郵筒"
+          ],
+          "cardArts": ["letter", "envelope", "stamp", "mailbox"],
+          "demoHint": "郵差阿信說：信要先寫好，才能放進信封；貼好郵票，最後才投進郵筒。",
+          "successLine": "排好了！照著順序做，信就能平安送到。"
+        }
+      ]
+    },
+    {
+      "id": "post-weight",
+      "type": "scene-tool",
+      "npc": "秤重站阿伯",
+      "avatar": "👴",
+      "codes": [
+        "數N-2-12"
+      ],
+      "puzzleLabel": "用天平比包裹重量",
+      "prompt": "左盤放了小包裹，右盤放了一袋蘋果。看看天平哪一邊壓比較低，也可以放幾塊一樣的小積木試著讓它平衡！",
+      "tool": {
+        "kind": "balance",
+        "leftWeight": 3,
+        "rightWeight": 5,
+        "leftLabel": "小包裹",
+        "leftIcon": "📦",
+        "rightLabel": "一袋蘋果",
+        "rightIcon": "🍎"
+      },
+      "toolRange": {
+        "leftRange": [
+          2,
+          6
+        ],
+        "rightRange": [
+          2,
+          6
+        ]
+      },
+      "demoHint": "天平壓得比較低的那一邊比較重。看看是小包裹還是一袋蘋果把天平壓低了。",
+      "successLine": "{heavier}比較重！用天平直接比，或用一樣的小積木量，不用單位也能比出輕重。"
+    },
+    {
+      "id": "post-area",
+      "type": "scene-tool",
+      "npc": "秤重站阿伯",
+      "avatar": "👴",
+      "codes": [
+        "數S-2-5"
+      ],
+      "puzzleLabel": "用方格片鋪郵局窗台",
+      "prompt": "把窗台用一樣大的方格片鋪滿，點亮 {targetCells} 格，看看一共用了幾格。",
+      "tool": {
+        "kind": "area-grid",
+        "width": 3,
+        "height": 3,
+        "targetCells": 6
+      },
+      "toolRange": {
+        "targetCellsRange": [
+          4,
+          8
+        ]
+      },
+      "demoHint": "一格一格鋪平，不重疊也不留空，再數數看用了幾格。",
+      "successLine": "窗台鋪好 {targetCells} 格了！用一樣大的方格片，可以比較平面的大小。"
+    },
+    {
+      "id": "post-card",
+      "type": "sentence-build",
+      "npc": "小鷗",
+      "avatar": "👧",
+      "codes": [
+        "國Be-I-2",
+        "國Bb-I-4"
+      ],
+      "puzzleLabel": "寫生日卡給外婆",
+      "prompt": "挑選詞卡，完成一張有稱呼和祝福的生日卡。",
+      "template": "親愛的{0}，祝你{1}。我很{2}你！小鷗",
+      "slots": [
+        [
+          "外婆",
+          "郵差",
+          "石匠阿堅"
+        ],
+        [
+          "生日快樂",
+          "一路平安",
+          "修理順利"
+        ],
+        [
+          "想念",
+          "感謝",
+          "喜歡"
+        ]
+      ],
+      "successLine": "卡片寫好了：「{sentence}」把心裡的話寫下來，外婆一定會很開心。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "寫卡片時，「親愛的外婆」要寫在哪裡？",
+          "options": [
+            {
+              "id": "a",
+              "label": "卡片最上面的第一行",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "卡片最後面",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "寫在信封裡面就好",
+              "correct": false,
+              "oops": "外婆打開卡片找了半天：咦，是寫給誰的呀？"
+            }
+          ],
+          "demoHint": "小鷗說：先寫要給誰，所以稱呼寫在最上面。再點點看！",
+          "successLine": "對！稱呼寫在最上面，祝福和[ㄏㄢˋ]自己的名字寫在後面。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "卡片的最後面，要寫什麼？",
+          "options": [
+            {
+              "id": "a",
+              "label": "自己的名字",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "一首長[ㄔㄤˊ]長[ㄔㄤˊ]的歌",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "郵票的價錢",
+              "correct": false
+            }
+          ],
+          "demoHint": "小鷗說：寫上自己的名字，外婆才知道卡片是誰寫的。再點點看！",
+          "successLine": "對！卡片最後寫上名字，外婆一看就知道是你。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "小鷗想把心裡的話寫給外婆。哪一句最直接說出心情？",
+          "options": [
+            {
+              "id": "a",
+              "label": "「外婆，我好想你！」",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "「外婆家有一張桌子。」",
+              "correct": false,
+              "oops": "外婆看了卡片：嗯……桌子很好，那你想不想我呢？"
+            },
+            {
+              "id": "c",
+              "label": "「今天天氣晴。」",
+              "correct": false
+            }
+          ],
+          "demoHint": "小鷗說：心裡想念外婆，就直接寫出「我好想你」。再點點看！",
+          "successLine": "對！把想念直接寫出來，外婆讀了一定好感動。"
+        }
+      ]
+    }
+  ]
+}

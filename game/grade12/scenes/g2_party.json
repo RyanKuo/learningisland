@@ -1,0 +1,451 @@
+{
+  "id": "g2-party",
+  "title": "菜園派對",
+  "grade": 2,
+  "icon": "🎈",
+  "intro": {
+    "speaker": "菜宅阿嬤",
+    "avatar": "👵",
+    "lines": [
+      "菜園今年收成好多！我們想辦一場分享派對，邀請新搬來的鄰居一起來。",
+      "先把菜裝進籃子、排好座位，再一起準備邀請卡和派對桌吧！"
+    ]
+  },
+  "doneToast": "🎈 菜園派對準備好了！",
+  "doneLine": "派對桌擺好了，大家一起分享菜園的收成，也認識了新朋友！",
+  "steps": [
+    {
+      "id": "party-array",
+      "type": "scene-tool",
+      "npc": "阿德叔",
+      "avatar": "👨",
+      "codes": [
+        "數N-2-6",
+        "數N-2-7"
+      ],
+      "puzzleLabel": "排好派對餐盤",
+      "prompt": "每桌排 {columns} 個餐盤，排 {rows} 桌。請用點點排出餐盤，再數一數總數。",
+      "tool": {
+        "kind": "array",
+        "rows": 3,
+        "columns": 4,
+        "maxRows": 6,
+        "maxColumns": 6
+      },
+      "toolRange": {
+        "rowsRange": [
+          2,
+          5
+        ],
+        "colsRange": [
+          2,
+          5
+        ]
+      },
+      "demoHint": "可以一排一排數，也可以把每排的 {columns} 個餐盤連加起來。",
+      "successLine": "{rows} 排、每排 {columns} 個，一共 {total} 個餐盤。看著排列就能一排一排數。"
+    },
+    {
+      "id": "party-share",
+      "type": "scene-tool",
+      "npc": "菜宅阿嬤",
+      "avatar": "👵",
+      "codes": [
+        "數N-2-9"
+      ],
+      "puzzleLabel": "把蔬菜平均分給鄰居",
+      "prompt": "這裡有 {total} 把菜，要平均放進 {groups} 個籃子。請一把一把放，讓每家分到一樣多。",
+      "tool": {
+        "kind": "share",
+        "total": 12,
+        "groups": 4
+      },
+      "toolRange": {
+        "groupsRange": [
+          2,
+          4
+        ],
+        "perGroupRange": [
+          2,
+          5
+        ]
+      },
+      "demoHint": "每家都要分到一樣多。可以輪流放進每個籃子，再看看每籃有幾把。",
+      "successLine": "分好了！{groups} 個籃子各有 {perGroup} 把菜，大家拿到一樣多。"
+    },
+    {
+      "id": "party-two-step",
+      "type": "scene-tool",
+      "npc": "阿德叔",
+      "avatar": "👨",
+      "codes": [
+        "數N-2-8"
+      ],
+      "puzzleLabel": "準備兩道料理",
+      "prompt": "桌上先有 {firstA} 個番茄，又送來 {firstB} 個；料理用掉 {secondB} 個。請分兩步算一算，最後還有幾個？",
+      "tool": {
+        "kind": "two-step",
+        "firstA": 12,
+        "firstOp": "+",
+        "firstB": 8,
+        "secondOp": "-",
+        "secondB": 5,
+        "unit": "個"
+      },
+      "toolRange": {
+        "firstARange": [
+          8,
+          16
+        ],
+        "firstBRange": [
+          4,
+          10
+        ],
+        "secondBRange": [
+          3,
+          8
+        ]
+      },
+      "demoHint": "第一步先算 {firstA} 加 {firstB}，第二步再用結果減掉 {secondB}。",
+      "successLine": "先算 {firstA} 加 {firstB} 得到 {step1}，再拿掉 {secondB}，最後還有 {step2} 個番茄。"
+    },
+    {
+      "id": "party-help",
+      "type": "action",
+      "npc": "菜宅阿嬤",
+      "avatar": "👵",
+      "codes": [
+        "生C-I-4"
+      ],
+      "puzzleLabel": "一起準備派對",
+      "prompt": "有人擺桌子、有人洗菜、有人邀請鄰居。請一起把派對準備好！",
+      "actionLabel": "動手準備",
+      "successLine": "大家把想到的方法用在準備派對上，分工合作就完成了。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "派對要開始了，桌子不夠，來了好多人。可以怎麼辦？",
+          "options": [
+            {
+              "id": "a",
+              "label": "把桌子靠在一起，再多搬幾張椅子",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "叫一半的人回家",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "大家站到桌子上吃",
+              "correct": false,
+              "oops": "大家站上桌子，阿德叔的湯碗被踩翻了！"
+            }
+          ],
+          "demoHint": "菜宅阿嬤說：想一想，用學過的辦法，讓大家都有位子坐。再點點看！",
+          "successLine": "對！把桌子併起來、椅子搬過來，大家都坐得[˙ㄉㄜ]下了。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "洗完菜的水，還可以怎麼用？",
+          "options": [
+            {
+              "id": "a",
+              "label": "拿去澆花草",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "倒進湯裡",
+              "correct": false,
+              "oops": "阿德叔喝了一口：嗯……怎麼有泥巴味？"
+            },
+            {
+              "id": "c",
+              "label": "潑到別人身上",
+              "correct": false
+            }
+          ],
+          "demoHint": "菜宅阿嬤說：洗菜水還很乾淨，可以再用一次，節省用水。再點點看！",
+          "successLine": "對！把洗菜水拿去澆花，把學過的省水方法用在生活裡。"
+        }
+      ]
+    },
+    {
+      "id": "party-neighbor",
+      "type": "pic-choice",
+      "npc": "小鷗",
+      "avatar": "👧",
+      "codes": [
+        "國Bb-I-2"
+      ],
+      "puzzleLabel": "歡迎新朋友",
+      "prompt": "新鄰居第一次來派對，有一點緊張。小鷗可以怎麼說？",
+      "options": [
+        {
+          "id": "welcome",
+          "label": "「歡迎你！要不要坐我旁邊？」",
+          "correct": true
+        },
+        {
+          "id": "ignore",
+          "label": "「你自己找位子吧。」",
+          "correct": false
+        },
+        {
+          "id": "rush",
+          "label": "「快點坐好，我們要開始了。」",
+          "correct": false
+        }
+      ],
+      "demoHint": "一句親切的邀請，能讓新朋友感到自在。",
+      "successLine": "新鄰居笑了！友善地打招呼，可以讓大家更熟悉。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "阿德叔煮了一大鍋湯請大家喝。小鷗喝完可以怎麼說？",
+          "options": [
+            {
+              "id": "a",
+              "label": "「阿德叔，湯好好喝，謝謝您！」",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "「普通啦。」",
+              "correct": false,
+              "oops": "阿德叔的鍋鏟停在半空中，臉垮了下來……"
+            },
+            {
+              "id": "c",
+              "label": "喝完就走掉",
+              "correct": false
+            }
+          ],
+          "demoHint": "小鷗想了想：別人用心煮的湯，可以把喜歡和謝謝說出來。再點點看！",
+          "successLine": "阿德叔笑得[˙ㄉㄜ]眼睛瞇成一條線！說出感謝，大家的心更靠近。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "新鄰居說他好想念以前的家，看起來有點難過。小鷗可以怎麼說？",
+          "options": [
+            {
+              "id": "a",
+              "label": "「你一定很想念那裡。要不要跟我說說看？」",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "「有什麼好難過的。」",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "「不要再說了。」",
+              "correct": false
+            }
+          ],
+          "demoHint": "小鷗想了想：先聽聽他的心情，再關心他。再點點看！",
+          "successLine": "新鄰居說了好多以前的故事，心情好多了。關心別人的感受，就能交到新朋友。"
+        }
+      ]
+    },
+    {
+      "id": "party-invitation",
+      "type": "sentence-build",
+      "npc": "小鷗",
+      "avatar": "👧",
+      "codes": [
+        "國Ad-I-3"
+      ],
+      "puzzleLabel": "寫一張派對邀請卡",
+      "prompt": "挑選詞卡，完成一張短短的邀請卡。",
+      "template": "親愛的{0}，歡迎來參加{1}，我們一起{2}！",
+      "slots": [
+        [
+          "新鄰居",
+          "菜宅阿嬤",
+          "阿德叔"
+        ],
+        [
+          "菜園派對",
+          "小郵局",
+          "修窗花"
+        ],
+        [
+          "分享收成",
+          "看書",
+          "量窗戶"
+        ]
+      ],
+      "successLine": "邀請卡寫好了：「{sentence}」小鷗把卡片送給新朋友。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "小鷗寫了一首小詩：「月亮彎彎，像一條小船，載著星星去旅行。」月亮被比成什麼？",
+          "options": [
+            {
+              "id": "a",
+              "label": "一條小船",
+              "correct": true,
+              "art": "boat"
+            },
+            {
+              "id": "b",
+              "label": "一顆星星",
+              "art": "star",
+              "correct": false,
+              "oops": "星星說：我是坐在船上的乘客啦！"
+            },
+            {
+              "id": "c",
+              "label": "一頂帽子",
+              "art": "hat",
+              "correct": false
+            }
+          ],
+          "demoHint": "小鷗說：仔細找找詩裡的「像」，「像」後面就是答案。再點點看！",
+          "successLine": "對！把月亮想成小船，這就是童詩好玩的地方。"
+        },
+        {
+          "type": "order-cards",
+          "prompt": "小鷗要說一個種[ㄓㄨㄥˋ]菜的小故事。把故事排好順序！",
+          "cards": [
+            "小種[ㄓㄨㄥˇ]子埋進土裡",
+            "下雨了，小種[ㄓㄨㄥˇ]子喝飽水",
+            "冒出綠綠的小芽",
+            "長[ㄓㄤˇ]成一棵高高的向日葵"
+          ],
+          "cardArts": ["seedSoil", "rain", "sprout", "sunflower"],
+          "demoHint": "小鷗說：故事有開始、中間和[ㄏㄢˋ]最後。種[ㄓㄨㄥˇ]子要先埋進土裡，才會發芽喔！",
+          "successLine": "對！故事照順序說，聽的人就聽得[˙ㄉㄜ]懂。"
+        }
+      ]
+    },
+    {
+      "id": "goat-home",
+      "type": "pic-choice",
+      "npc": "阿蓮姊",
+      "avatar": "👩",
+      "codes": [],
+      "addedLater": true,
+      "puzzleLabel": "幫小羊找新家",
+      "prompt": "我是新搬來的阿蓮姊，帶來一大一小兩隻山羊。島上風很大，牠們要住在哪裡才安心？",
+      "options": [
+        {
+          "id": "yard",
+          "label": "矮石牆圍起來、有遮棚的羊庭",
+          "correct": true
+        },
+        {
+          "id": "garden",
+          "label": "菜宅裡面",
+          "correct": false,
+          "oops": "小羊開心地啃起菜苗……菜宅阿嬤的眼睛瞪得好大！"
+        },
+        {
+          "id": "rock",
+          "label": "海邊的礁石上",
+          "correct": false,
+          "oops": "浪花「嘩」一聲打上來，小羊嚇得跳回阿蓮姊身邊。"
+        }
+      ],
+      "demoHint": "阿蓮姊說：小羊要擋得住風、可以休息，也不能跑進菜園。哪個地方三樣都做得到？再點點看！",
+      "successLine": "石牆擋風、遮棚擋雨，兩隻山羊在羊庭裡安心地躺下來了。"
+    },
+    {
+      "id": "goat-care",
+      "type": "pic-choice",
+      "npc": "阿蓮姊",
+      "avatar": "👩",
+      "codes": [],
+      "addedLater": true,
+      "puzzleLabel": "照顧小羊",
+      "prompt": "小羊在羊庭裡「咩咩」叫，一直聞空空的水桶。牠現在需要什麼？",
+      "options": [
+        {
+          "id": "water",
+          "label": "倒一桶乾淨的水",
+          "correct": true
+        },
+        {
+          "id": "candy",
+          "label": "餵牠吃糖果",
+          "correct": false,
+          "oops": "小羊聞了聞糖果，把頭轉開：「咩～這不是我的食物！」"
+        },
+        {
+          "id": "chase",
+          "label": "追著牠跑",
+          "correct": false,
+          "oops": "小羊躲到大羊後面，偷偷看著你。"
+        }
+      ],
+      "demoHint": "先看看小羊在聞什麼。牠一直聞的是什麼東西？再點點看！",
+      "successLine": "小羊大口大口喝水。阿蓮姊又放了一把割好的牧草，兩隻羊吃得好香。"
+    },
+    {
+      "id": "goat-count",
+      "type": "pic-choice",
+      "npc": "阿蓮姊",
+      "avatar": "👩",
+      "codes": [],
+      "addedLater": true,
+      "puzzleLabel": "小羊回家數一數",
+      "prompt": "傍晚，羊要回羊庭了。早上出去的是一大一小 2 隻，現在門口只看到大羊。怎麼辦？",
+      "options": [
+        {
+          "id": "look",
+          "label": "先數一數，再和阿蓮姊一起找小羊",
+          "correct": true
+        },
+        {
+          "id": "close",
+          "label": "直接把門關起來",
+          "correct": false,
+          "oops": "大羊在門裡「咩——」叫個不停，牠在等小羊。"
+        },
+        {
+          "id": "leave",
+          "label": "回家睡覺，明天再說",
+          "correct": false,
+          "oops": "阿蓮姊抓抓頭：「小羊晚上一個人在外面，會害怕喔。」"
+        }
+      ],
+      "demoHint": "阿蓮姊說：出去 2 隻，回來 1 隻，還少 1 隻。少了就要一起找。再點點看！",
+      "successLine": "原來小羊跑到石牆邊吃草！一大一小，2 隻都回家了，數一數剛剛好。"
+    },
+    {
+      "id": "goat-fence",
+      "type": "pic-choice",
+      "npc": "阿蓮姊",
+      "avatar": "👩",
+      "codes": [],
+      "addedLater": true,
+      "puzzleLabel": "修好羊庭圍籬",
+      "prompt": "小羊從圍籬的破洞鑽出去，差點跑進菜宅。我們可以怎麼做，讓小羊和菜苗都平安？",
+      "options": [
+        {
+          "id": "fix",
+          "label": "一起把圍籬的破洞補好",
+          "correct": true
+        },
+        {
+          "id": "scold",
+          "label": "罵小羊是壞羊",
+          "correct": false,
+          "oops": "小羊縮成一團。阿蓮姊說：「牠不是壞，只是找到一個洞而已。」"
+        },
+        {
+          "id": "nothing",
+          "label": "不管它，菜被吃掉再種就好",
+          "correct": false,
+          "oops": "菜宅阿嬤遠遠地喊：「我的高麗菜——！」"
+        }
+      ],
+      "demoHint": "小羊會鑽出去，是因為圍籬有洞。把洞補起來，大家就都安心了。再點點看！",
+      "successLine": "圍籬補好了！阿蓮姊說：「發現問題就一起改，羊、菜和鄰居都會更好。」"
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "note": "三年級預習只提供體驗與圖鑑收錄，不出題、不計入任務進度。",
+  "items": [
+    {
+      "id": "數N-3-1",
+      "sceneId": "g2-harbor",
+      "code": "數N-3-1",
+      "title": "千位積木",
+      "experience": "貨單上有 1,250 箱。點開圖鑑卡，看看千位積木怎麼把數字排出來。"
+    },
+    {
+      "id": "數N-3-9",
+      "sceneId": "g2-party",
+      "code": "數N-3-9",
+      "title": "披薩切片",
+      "experience": "派對的大披薩切成 8 片，吃掉的片數會亮起來；只看圖，不問幾分之幾。"
+    },
+    {
+      "id": "數N-3-10",
+      "sceneId": "g2-post",
+      "code": "數N-3-10",
+      "title": "電子秤上的數字",
+      "experience": "看看補給船帶來的電子秤，螢幕跳出 0.5；秤旁提醒這是三年級島的體驗。"
+    },
+    {
+      "id": "數N-3-11",
+      "sceneId": "g2-harbor",
+      "code": "數N-3-11",
+      "title": "碼頭水位刻度",
+      "experience": "觀察碼頭柱子上的水位刻度，漲潮和退潮時水面會停在不同數字。"
+    },
+    {
+      "id": "數N-3-12",
+      "sceneId": "g2-repair",
+      "code": "數N-3-12",
+      "title": "公分裡的小格子",
+      "experience": "透過放大鏡看看直尺，1 公分裡還有 10 個小格子。"
+    },
+    {
+      "id": "數N-3-13",
+      "sceneId": "g2-repair",
+      "code": "數N-3-13",
+      "title": "直角尺",
+      "experience": "把石匠阿堅的直角尺靠在窗框邊，看看兩邊是不是剛剛好。"
+    },
+    {
+      "id": "數N-3-14",
+      "sceneId": "g2-post",
+      "code": "數N-3-14",
+      "title": "郵票方格",
+      "experience": "看看郵票上的方格紙，每一格代表 1 平方公分；只觀察，不出題。"
+    },
+    {
+      "id": "數N-3-15",
+      "sceneId": "g2-party",
+      "code": "數N-3-15",
+      "title": "果汁壺刻度",
+      "experience": "觀察派對果汁壺的刻度，倒入果汁時水位會跟著升高。"
+    },
+    {
+      "id": "數N-3-16",
+      "sceneId": "g2-post",
+      "code": "數N-3-16",
+      "title": "指針磅秤",
+      "experience": "在秤重站角落放上一個包裹，看看指針怎麼轉動。"
+    },
+    {
+      "id": "數N-3-17",
+      "sceneId": "g1-clock",
+      "code": "數N-3-17",
+      "title": "鐘塔的秒針",
+      "experience": "只看三年級預習圖鑑裡的秒針示意；一、二年級鐘面任務仍不含秒針。"
+    },
+    {
+      "id": "數S-3-1",
+      "sceneId": "g2-repair",
+      "code": "數S-3-1",
+      "title": "直角尺靠窗框",
+      "experience": "把直角尺靠在窗框上比一比，看看窗框轉角是不是直直的。"
+    },
+    {
+      "id": "數S-3-3",
+      "sceneId": "g2-repair",
+      "code": "數S-3-3",
+      "title": "圓規畫窗花",
+      "experience": "轉動紙藝阿姨的圓規，讓筆尖繞一圈畫出圓形窗花。"
+    },
+    {
+      "id": "數S-3-4",
+      "sceneId": "g1-blocks",
+      "code": "數S-3-4",
+      "title": "紙盒展開圖",
+      "experience": "點一下工坊的紙盒，看看它攤開後的樣子，再把它合起來；只操作體驗。"
+    },
+    {
+      "id": "數D-3-1",
+      "sceneId": "g2-post",
+      "code": "數D-3-1",
+      "title": "補給船班表",
+      "experience": "看看郵局牆上的星期與時段班表，只掛著觀察，不出題。"
+    },
+    {
+      "id": "自INc-Ⅱ-10",
+      "sceneId": "g1-clock",
+      "code": "自INc-Ⅱ-10",
+      "title": "月亮每天的樣子",
+      "experience": "看看鐘塔旁夜空的月亮形狀，沿用四年級島的月相體驗。"
+    },
+    {
+      "id": "自INb-Ⅱ-6",
+      "sceneId": "g1-sprout",
+      "code": "自INb-Ⅱ-6",
+      "title": "胡蘿蔔的根",
+      "experience": "拔起圖鑑裡的胡蘿蔔，觀察根、莖和葉的位置。"
+    },
+    {
+      "id": "自INa-Ⅱ-7",
+      "sceneId": "g1-sprout",
+      "code": "自INa-Ⅱ-7",
+      "title": "植物需要陽光和水",
+      "experience": "看看樹蔭下的菜苗長得比較慢，圖鑑提醒植物需要陽光和水。"
+    },
+    {
+      "id": "自INd-Ⅱ-3",
+      "sceneId": "g1-sprout",
+      "code": "自INd-Ⅱ-3",
+      "title": "毛毛蟲的變化",
+      "experience": "翻看圖鑑裡毛毛蟲、蛹和蝴蝶的照片，看看牠們的變化。"
+    },
+    {
+      "id": "自INb-Ⅱ-5",
+      "sceneId": "g1-sprout",
+      "code": "自INb-Ⅱ-5",
+      "title": "動物圖鑑照片",
+      "experience": "看看小牛、小雞和魚的圖鑑照片，認識不同動物的樣子。"
+    },
+    {
+      "id": "自INc-Ⅱ-8",
+      "sceneId": "g2-harbor",
+      "code": "自INc-Ⅱ-8",
+      "title": "海邊和森林的生物",
+      "experience": "觀察碼頭潮間帶的螃蟹、寄居蟹，再看看森林裡的鳥，牠們住在不同環境。"
+    },
+    {
+      "id": "自INd-Ⅱ-6",
+      "sceneId": "g2-repair",
+      "code": "自INd-Ⅱ-6",
+      "title": "收聽天氣報告",
+      "experience": "颱風來之前，石滬阿公聽收音機裡的天氣報告，了解天氣變化。"
+    },
+    {
+      "id": "自INf-Ⅱ-4",
+      "sceneId": "g2-birthday",
+      "code": "自INf-Ⅱ-4",
+      "title": "四季相簿",
+      "experience": "翻看春、夏、秋、冬的小島照片，看看衣服和收成有什麼不同。"
+    },
+    {
+      "id": "自INe-Ⅱ-5",
+      "sceneId": "g1-sprout",
+      "code": "自INe-Ⅱ-5",
+      "title": "聽聽動物的聲音",
+      "experience": "點一下圖鑑裡的動物照片，聽聽牠會發出什麼聲音。"
+    },
+    {
+      "id": "自INe-Ⅱ-6",
+      "sceneId": "g2-harbor",
+      "code": "自INe-Ⅱ-6",
+      "title": "燈塔光束",
+      "experience": "夜晚看看碼頭燈塔的光束，觀察光照向海面的樣子。"
+    },
+    {
+      "id": "自INe-Ⅱ-7",
+      "sceneId": "g1-blocks",
+      "code": "自INe-Ⅱ-7",
+      "title": "磁鐵積木",
+      "experience": "拿起工坊的磁鐵積木試一試，有的會吸在一起，有的會互相推開。"
+    },
+    {
+      "id": "自INe-Ⅱ-8",
+      "sceneId": "g2-party",
+      "code": "自INe-Ⅱ-8",
+      "title": "派對小燈串",
+      "experience": "看菜宅阿嬤接好涼亭的小燈串，燈一盞一盞亮起來。"
+    },
+    {
+      "id": "英Aa-Ⅱ-1",
+      "sceneId": "g2-harbor",
+      "code": "英Aa-Ⅱ-1",
+      "title": "貨箱上的英文字母",
+      "experience": "點開外國貨箱上的字母卡，聽聽英文字母名稱。",
+      "speakText": "A, B, C"
+    },
+    {
+      "id": "英Ab-Ⅱ-1",
+      "sceneId": "g1-sprout",
+      "code": "英Ab-Ⅱ-1",
+      "title": "聽聽子音和母音",
+      "experience": "點菜園牌子上的單字，聽聽 g-ar-den 裡子音和母音組合起來的聲音。",
+      "speakText": "g, ar, den, garden"
+    },
+    {
+      "id": "英C-Ⅱ-1",
+      "sceneId": "g2-harbor",
+      "code": "英C-Ⅱ-1",
+      "title": "和船員打招呼",
+      "experience": "補給船的外國船員揮手說 Hello，大家也可以揮手回應。",
+      "speakText": "Hello"
+    },
+    {
+      "id": "社Ab-Ⅱ-1",
+      "sceneId": "g2-birthday",
+      "code": "社Ab-Ⅱ-1",
+      "title": "小島前後的照片",
+      "experience": "把第一天空空的小島和現在的照片放在一起看看，認識環境的改變。"
+    },
+    {
+      "id": "社Bc-Ⅱ-1",
+      "sceneId": "g2-birthday",
+      "code": "社Bc-Ⅱ-1",
+      "title": "家鄉節慶小吃",
+      "experience": "聽新居民介紹自己家鄉的節慶小吃，每個家庭的故事都不一樣。"
+    },
+    {
+      "id": "國Ab-Ⅱ-11",
+      "sceneId": "g2-birthday",
+      "code": "國Ab-Ⅱ-11",
+      "title": "春聯的筆墨紙硯",
+      "experience": "看看廟口阿公準備的春聯和筆、墨、紙、硯。"
+    },
+    {
+      "id": "國Ca-Ⅱ-1",
+      "sceneId": "g2-harbor",
+      "code": "國Ca-Ⅱ-1",
+      "title": "海上的交通工具",
+      "experience": "翻開補給船圖鑑，看看補給船、舢舨和竹筏。"
+    }
+  ]
+}

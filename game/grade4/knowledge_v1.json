@@ -1,0 +1,2662 @@
+{
+ "version": "v1.1",
+ "date": "2026-11-27",
+ "grade": 4,
+ "note": "prereq_grade4 為四年級內的條目先備；warmup_grade3 為三年級以前的暖身問答（推論，未逐條對照三年級課綱）。scene 為首次教學場景，also_in 為延伸或複習。",
+ "scenes": [
+  {
+   "id": "farm",
+   "name": "農場",
+   "type": "固定起點",
+   "unlock_requires": [],
+   "unlock_requires_ids": [],
+   "trigger": "島上空無一物，只有一間小屋和船運來的罐頭，船一停航就斷糧。村長請玩家開墾荒地。",
+   "roles": [
+    {
+     "order": 1,
+     "name": "農夫"
+    },
+    {
+     "order": 2,
+     "name": "牧場阿姨"
+    },
+    {
+     "order": 3,
+     "name": "小幫手"
+    }
+   ],
+   "placement_zone": "島中央平地，要靠近小溪（植物需要水）",
+   "placement_task": "菜園要放在曬得到太陽、引得到水的地方；鴨子放水邊、雞放乾地（不同環境住不同動物）"
+  },
+  {
+   "id": "orchard",
+   "name": "果園",
+   "type": "可調順序",
+   "unlock_requires": [
+    "農場"
+   ],
+   "unlock_requires_ids": [
+    "farm"
+   ],
+   "trigger": "農場邊的老果樹第一次結果，大家搶著摘、分得不公平吵起來，颱風又快來了。",
+   "roles": [
+    {
+     "order": 1,
+     "name": "果農婆婆"
+    },
+    {
+     "order": 2,
+     "name": "分果小管家"
+    },
+    {
+     "order": 3,
+     "name": "記帳員"
+    },
+    {
+     "order": 4,
+     "name": "釀果醋阿伯"
+    }
+   ],
+   "placement_zone": "向陽山坡（日照）",
+   "placement_task": "選哪面山坡日照多、颱風吹得少；把果園分成 8 等份，決定幾分之幾種哪種果樹"
+  },
+  {
+   "id": "market",
+   "name": "市集",
+   "type": "可調順序",
+   "unlock_requires": [
+    "農場"
+   ],
+   "unlock_requires_ids": [
+    "farm"
+   ],
+   "trigger": "農場的收成吃不完、開始壞掉（若果園已完成，水果也是），鄰居想用自家東西交換。玩家把空地辦成市集。",
+   "roles": [
+    {
+     "order": 1,
+     "name": "市集管理員"
+    },
+    {
+     "order": 2,
+     "name": "批發商"
+    },
+    {
+     "order": 3,
+     "name": "雜貨店老闆"
+    },
+    {
+     "order": 4,
+     "name": "看板畫家"
+    },
+    {
+     "order": 5,
+     "name": "撲滿銀行員"
+    }
+   ],
+   "placement_zone": "農場與果園之間的平地或主要道路旁（人會經過）",
+   "placement_task": "攤位位置與租金預算：每格租金 × 格數，錢夠不夠；人潮多但租金貴的位置值不值得"
+  },
+  {
+   "id": "construction",
+   "name": "工地造房子",
+   "type": "必經關卡",
+   "unlock_requires": [
+    "市集"
+   ],
+   "unlock_requires_ids": [
+    "market"
+   ],
+   "trigger": "市集熱鬧後，有新居民想搬來定居，但島上沒有空房子，只能睡帳篷。",
+   "roles": [
+    {
+     "order": 1,
+     "name": "建築師"
+    },
+    {
+     "order": 2,
+     "name": "工頭"
+    },
+    {
+     "order": 3,
+     "name": "電工"
+    },
+    {
+     "order": 4,
+     "name": "警衛"
+    }
+   ],
+   "placement_zone": "平地，離河岸要有安全距離（洪水、地震）",
+   "placement_task": "同樣 24 平方格可排成 4×6 或 3×8，周長不同、圍牆材料不同；道路要互相平行或垂直；地磚全等才能拼"
+  },
+  {
+   "id": "dock",
+   "name": "碼頭造船",
+   "type": "可調順序",
+   "unlock_requires": [
+    "工地造房子",
+    "果園"
+   ],
+   "unlock_requires_ids": [
+    "construction",
+    "orchard"
+   ],
+   "trigger": "市集的貨越來越多，想賣到外島、也想買島上沒有的東西，但碼頭只剩一艘破漁船。",
+   "roles": [
+    {
+     "order": 1,
+     "name": "船匠"
+    },
+    {
+     "order": 2,
+     "name": "老船長"
+    },
+    {
+     "order": 3,
+     "name": "燈塔守與氣象員"
+    },
+    {
+     "order": 4,
+     "name": "外島船員"
+    }
+   ],
+   "placement_zone": "海岸線，水要夠深",
+   "placement_task": "碼頭朝向要轉幾度才順風（順時針、逆時針）；燈塔要放在碼頭東北方 200 公尺處（方向加距離）"
+  },
+  {
+   "id": "bridge",
+   "name": "河流造橋",
+   "type": "可調順序",
+   "unlock_requires": [
+    "工地造房子"
+   ],
+   "unlock_requires_ids": [
+    "construction"
+   ],
+   "trigger": "颱風後河水暴漲，沖斷了通往對岸新社區的木橋，孩子上學要繞一大圈。",
+   "roles": [
+    {
+     "order": 1,
+     "name": "河川調查員"
+    },
+    {
+     "order": 2,
+     "name": "結構工程師"
+    },
+    {
+     "order": 3,
+     "name": "預算員"
+    },
+    {
+     "order": 4,
+     "name": "里長"
+    }
+   ],
+   "placement_zone": "沿河任何一段",
+   "placement_task": "避開河道彎曲外側（水流沖刷最強）；河面越寬橋越長，用併式算材料費比較兩個橋址；開鎮民大會投票選址"
+  },
+  {
+   "id": "reservoir",
+   "name": "蓋水庫",
+   "type": "固定終點",
+   "unlock_requires": [
+    "碼頭造船",
+    "河流造橋"
+   ],
+   "unlock_requires_ids": [
+    "dock",
+    "bridge"
+   ],
+   "trigger": "連續幾個月沒下雨，農場的菜枯了、果園減產、市集漲價。島上需要能存水的地方。",
+   "roles": [
+    {
+     "order": 1,
+     "name": "氣象觀測員"
+    },
+    {
+     "order": 2,
+     "name": "水利技師"
+    },
+    {
+     "order": 3,
+     "name": "環保志工"
+    },
+    {
+     "order": 4,
+     "name": "工程紀錄員"
+    }
+   ],
+   "placement_zone": "河上游山谷",
+   "placement_task": "看雨量折線圖決定水庫要多大；用 1 立方公分方塊數出蓄水體積；水庫越大淹掉的森林越多，要取捨"
+  },
+  {
+   "id": "temple",
+   "name": "老街廟口",
+   "type": "季節事件（寒假前固定出現）",
+   "unlock_requires": [
+    "農場"
+   ],
+   "unlock_requires_ids": [
+    "farm"
+   ],
+   "trigger": "農曆年快到了，島上的老廟屋頂破了、春聯沒人會寫，大家想辦第一次年節廟會。",
+   "roles": [
+    {
+     "order": 1,
+     "name": "書法老師傅"
+    },
+    {
+     "order": 2,
+     "name": "廟公"
+    },
+    {
+     "order": 3,
+     "name": "廟會主委"
+    }
+   ],
+   "placement_zone": "固定在老街，古蹟不能移",
+   "placement_task": "只能擺春聯、燈籠等裝飾；理解古蹟為什麼要保留原位"
+  }
+ ],
+ "items": [
+  {
+   "subject": "國",
+   "code": "Aa-Ⅱ-1",
+   "id": "國Aa-Ⅱ-1",
+   "text": "標注注音符號的各類文本。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 1,
+   "role": "農夫",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-1",
+   "id": "國Ab-Ⅱ-1",
+   "text": "1,800個常用字的字形、字音和字義。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 1,
+   "role": "農夫",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-3",
+   "id": "國Ab-Ⅱ-3",
+   "text": "常用字部首及部件的表音及表義功能。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 1,
+   "role": "農夫",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "英",
+   "code": "Aa-Ⅱ-1",
+   "id": "英Aa-Ⅱ-1",
+   "text": "字母名稱。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 1,
+   "role": "農夫",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "英",
+   "code": "Aa-Ⅱ-2",
+   "id": "英Aa-Ⅱ-2",
+   "text": "印刷體大小寫字母的辨識及書寫。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 1,
+   "role": "農夫",
+   "prereq_grade4": [
+    "英Aa-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Ab-Ⅱ-1",
+   "id": "社Ab-Ⅱ-1",
+   "text": "居民的生活方式與空間利用，和其居住地方的自然、人文環境相互影響。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 1,
+   "role": "農夫",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INa-Ⅱ-7",
+   "id": "自INa-Ⅱ-7",
+   "text": "生物需要能量（養分）、陽光、空氣、水和土壤，維持生命、生長與活動。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 1,
+   "role": "農夫",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "菜園要放在曬得到太陽、引得到水的地方；鴨子放水邊、雞放乾地（不同環境住不同動物）",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INb-Ⅱ-6",
+   "id": "自INb-Ⅱ-6",
+   "text": "常見植物的外部形態主要由根、莖、葉、花、果實及種子所組成。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 1,
+   "role": "農夫",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INc-Ⅱ-1",
+   "id": "自INc-Ⅱ-1",
+   "text": "使用工具或自訂參考標準可量度與比較。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 1,
+   "role": "農夫",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INc-Ⅱ-2",
+   "id": "自INc-Ⅱ-2",
+   "text": "生活中常見的測量單位與度量。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 1,
+   "role": "農夫",
+   "prereq_grade4": [
+    "自INc-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INd-Ⅱ-2",
+   "id": "自INd-Ⅱ-2",
+   "text": "物質或自然現象的改變情形，可以運用測量的工具和方法得知。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 1,
+   "role": "農夫",
+   "prereq_grade4": [
+    "自INc-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-9",
+   "id": "國Ab-Ⅱ-9",
+   "text": "量詞的運用。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 2,
+   "role": "牧場阿姨",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "英",
+   "code": "Ab-Ⅱ-1",
+   "id": "英Ab-Ⅱ-1",
+   "text": "子音、母音及其組合。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 2,
+   "role": "牧場阿姨",
+   "prereq_grade4": [
+    "英Aa-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "英",
+   "code": "Ac-Ⅱ-3",
+   "id": "英Ac-Ⅱ-3",
+   "text": "第二學習階段所學字詞。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 2,
+   "role": "牧場阿姨",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": [
+    {
+     "scene": "果園",
+     "role": "記帳員",
+     "placement_task": ""
+    },
+    {
+     "scene": "工地造房子",
+     "role": "建築師",
+     "placement_task": ""
+    }
+   ]
+  },
+  {
+   "subject": "英",
+   "code": "D-Ⅱ-1",
+   "id": "英D-Ⅱ-1",
+   "text": "所學字詞的簡易歸類。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 2,
+   "role": "牧場阿姨",
+   "prereq_grade4": [
+    "英Ac-Ⅱ-3"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INb-Ⅱ-5",
+   "id": "自INb-Ⅱ-5",
+   "text": "常見動物的外部形態主要分為頭、軀幹和肢，但不同類別動物之各部位特徵和名稱有差異。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 2,
+   "role": "牧場阿姨",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INc-Ⅱ-8",
+   "id": "自INc-Ⅱ-8",
+   "text": "不同的環境有不同的生物生存。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 2,
+   "role": "牧場阿姨",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "菜園要放在曬得到太陽、引得到水的地方；鴨子放水邊、雞放乾地（不同環境住不同動物）",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INd-Ⅱ-3",
+   "id": "自INd-Ⅱ-3",
+   "text": "生物從出生、成長到死亡有一定的壽命，透過生殖繁衍下一代。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 2,
+   "role": "牧場阿姨",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INe-Ⅱ-1",
+   "id": "自INe-Ⅱ-1",
+   "text": "自然界的物體、生物、環境間常會相互影響。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 2,
+   "role": "牧場阿姨",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INe-Ⅱ-10",
+   "id": "自INe-Ⅱ-10",
+   "text": "動物的感覺器官接受外界刺激會引起生理和行為反應。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 2,
+   "role": "牧場阿姨",
+   "prereq_grade4": [
+    "自INb-Ⅱ-5"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INe-Ⅱ-5",
+   "id": "自INe-Ⅱ-5",
+   "text": "生活周遭有各種的聲音；物體振動會產生聲音，聲音可以透過固體、液體、氣體傳播。不同的動物會發出不同的聲音，並且作為溝通的方式。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 2,
+   "role": "牧場阿姨",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": [
+    {
+     "scene": "碼頭造船",
+     "role": "燈塔守與氣象員",
+     "placement_task": ""
+    }
+   ]
+  },
+  {
+   "subject": "國",
+   "code": "Be-Ⅱ-1",
+   "id": "國Be-Ⅱ-1",
+   "text": "在生活應用方面，以日記、海報的格式與寫作方法為主。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 3,
+   "role": "小幫手",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": [
+    {
+     "scene": "市集",
+     "role": "看板畫家",
+     "placement_task": ""
+    }
+   ]
+  },
+  {
+   "subject": "數",
+   "code": "N-4-13",
+   "id": "數N-4-13",
+   "text": "解題：日常生活的時間加減問題。跨時、跨午、跨日、24 小時制。含時間單位換算。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 3,
+   "role": "小幫手",
+   "prereq_grade4": [],
+   "warmup_grade3": [
+    "時、分、秒"
+   ],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "R-4-4",
+   "id": "數R-4-4",
+   "text": "數量模式與推理（II）：以操作活動為主。二維變化模式之觀察與推理，如二維數字圖之推理。奇數與偶數，及其加、減、乘模式。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 3,
+   "role": "小幫手",
+   "prereq_grade4": [],
+   "warmup_grade3": [
+    "百數表、月曆"
+   ],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Aa-Ⅱ-1",
+   "id": "社Aa-Ⅱ-1",
+   "text": "個人在家庭、學校與社會中有各種不同的角色，個人發展也會受其影響。",
+   "scene_id": "farm",
+   "scene": "農場",
+   "role_order": 3,
+   "role": "小幫手",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ad-Ⅱ-3",
+   "id": "國Ad-Ⅱ-3",
+   "text": "故事、童詩、現代散文等。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 1,
+   "role": "果農婆婆",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Bb-Ⅱ-3",
+   "id": "國Bb-Ⅱ-3",
+   "text": "對物或自然的情懷。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 1,
+   "role": "果農婆婆",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Bb-Ⅱ-4",
+   "id": "國Bb-Ⅱ-4",
+   "text": "直接抒情。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 1,
+   "role": "果農婆婆",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Bb-Ⅱ-5",
+   "id": "國Bb-Ⅱ-5",
+   "text": "藉由敘述事件與描寫景物間接抒情。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 1,
+   "role": "果農婆婆",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Bb-Ⅱ-6",
+   "id": "國Bb-Ⅱ-6",
+   "text": "抒情文本的結構。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 1,
+   "role": "果農婆婆",
+   "prereq_grade4": [
+    "國Bb-Ⅱ-4",
+    "國Bb-Ⅱ-5"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Ab-Ⅱ-2",
+   "id": "社Ab-Ⅱ-2",
+   "text": "自然環境會影響經濟的發展，經濟的發展也會改變自然環境。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 1,
+   "role": "果農婆婆",
+   "prereq_grade4": [
+    "社Ab-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": [
+    {
+     "scene": "蓋水庫",
+     "role": "環保志工",
+     "placement_task": ""
+    }
+   ]
+  },
+  {
+   "subject": "社",
+   "code": "Da-Ⅱ-1",
+   "id": "社Da-Ⅱ-1",
+   "text": "時間與資源有限，個人須在生活中學會做選擇。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 1,
+   "role": "果農婆婆",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INa-Ⅱ-6",
+   "id": "自INa-Ⅱ-6",
+   "text": "太陽是地球能量的主要來源，提供生物的生長需要，能量可以各種形式呈現。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 1,
+   "role": "果農婆婆",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INb-Ⅱ-4",
+   "id": "自INb-Ⅱ-4",
+   "text": "生物體的構造與功能是互相配合的。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 1,
+   "role": "果農婆婆",
+   "prereq_grade4": [
+    "自INb-Ⅱ-6"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INb-Ⅱ-7",
+   "id": "自INb-Ⅱ-7",
+   "text": "動植物體的外部形態和內部構造，與其生長、行為、繁衍後代和適應環境有關。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 1,
+   "role": "果農婆婆",
+   "prereq_grade4": [
+    "自INb-Ⅱ-6"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INe-Ⅱ-11",
+   "id": "自INe-Ⅱ-11",
+   "text": "環境的變化會影響植物生長。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 1,
+   "role": "果農婆婆",
+   "prereq_grade4": [
+    "自INa-Ⅱ-7"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "選哪面山坡日照多、颱風吹得少；把果園分成 8 等份，決定幾分之幾種哪種果樹",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INf-Ⅱ-4",
+   "id": "自INf-Ⅱ-4",
+   "text": "季節的變化與人類生活的關係。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 1,
+   "role": "果農婆婆",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-4",
+   "id": "國Ab-Ⅱ-4",
+   "text": "多音字及多義字。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 2,
+   "role": "分果小管家",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ac-Ⅱ-1",
+   "id": "國Ac-Ⅱ-1",
+   "text": "各種標點符號的用法。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 2,
+   "role": "分果小管家",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Bb-Ⅱ-1",
+   "id": "國Bb-Ⅱ-1",
+   "text": "自我情感的表達。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 2,
+   "role": "分果小管家",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Bb-Ⅱ-2",
+   "id": "國Bb-Ⅱ-2",
+   "text": "人際交流的情感。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 2,
+   "role": "分果小管家",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "N-4-5",
+   "id": "數N-4-5",
+   "text": "同分母分數：一般同分母分數教學（包括「真分數」、「假分數」、「帶分數」名詞引入）。假分數和帶分數之變換。同分母分數的比較、加、減與整數倍。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 2,
+   "role": "分果小管家",
+   "prereq_grade4": [],
+   "warmup_grade3": [
+    "簡單同分母分數"
+   ],
+   "placement_task": "選哪面山坡日照多、颱風吹得少；把果園分成 8 等份，決定幾分之幾種哪種果樹",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "N-4-6",
+   "id": "數N-4-6",
+   "text": "等值分數：由操作活動中理解等值分數的意義。簡單異分母分數的比較、加、減的意義。簡單分數與小數的互換。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 2,
+   "role": "分果小管家",
+   "prereq_grade4": [
+    "數N-4-5"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "D-4-1",
+   "id": "數D-4-1",
+   "text": "報讀長條圖與折線圖以及製作長條圖：報讀與說明生活中的長條圖與折線圖。配合其他領域課程，學習製作長條圖。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 3,
+   "role": "記帳員",
+   "prereq_grade4": [],
+   "warmup_grade3": [
+    "一維與二維表格"
+   ],
+   "placement_task": "",
+   "also_in": [
+    {
+     "scene": "蓋水庫",
+     "role": "氣象觀測員",
+     "placement_task": "看雨量折線圖決定水庫要多大；用 1 立方公分方塊數出蓄水體積；水庫越大淹掉的森林越多，要取捨"
+    }
+   ]
+  },
+  {
+   "subject": "英",
+   "code": "Ab-Ⅱ-4",
+   "id": "英Ab-Ⅱ-4",
+   "text": "所學的字母拼讀規則（含看字讀音、聽音拼字）。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 3,
+   "role": "記帳員",
+   "prereq_grade4": [
+    "英Ab-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INe-Ⅱ-2",
+   "id": "自INe-Ⅱ-2",
+   "text": "溫度會影響物質在水中溶解的程度（定性）及物質燃燒、生鏽、發酵等現象。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 4,
+   "role": "釀果醋阿伯",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": [
+    {
+     "scene": "碼頭造船",
+     "role": "船匠",
+     "placement_task": ""
+    }
+   ]
+  },
+  {
+   "subject": "自",
+   "code": "INe-Ⅱ-4",
+   "id": "自INe-Ⅱ-4",
+   "text": "常見食物的酸鹼性有時可利用氣味、觸覺、味覺簡單區分，花卉、菜葉會因接觸到酸鹼而改變顏色。",
+   "scene_id": "orchard",
+   "scene": "果園",
+   "role_order": 4,
+   "role": "釀果醋阿伯",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "N-4-1",
+   "id": "數N-4-1",
+   "text": "一億以內的數：位值單位「萬」、「十萬」、「百萬」、「千萬」。建立應用大數時之計算習慣，如「30 萬1200」與「21萬 300」的加減法。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 1,
+   "role": "市集管理員",
+   "prereq_grade4": [],
+   "warmup_grade3": [
+    "一萬以內的數"
+   ],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "N-4-4",
+   "id": "數N-4-4",
+   "text": "解題：對大數取概數。具體生活情境。四捨五入法、無條件進入、無條件捨去。含運用概數做估算。近似符號「≈」的使用。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 1,
+   "role": "市集管理員",
+   "prereq_grade4": [
+    "數N-4-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Ad-Ⅱ-1",
+   "id": "社Ad-Ⅱ-1",
+   "text": "個人透過參與各行各業的經濟活動，與他人形成分工合作的關係。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 1,
+   "role": "市集管理員",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-5",
+   "id": "國Ab-Ⅱ-5",
+   "text": "3,000個常用語詞的認念。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 2,
+   "role": "批發商",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-6",
+   "id": "國Ab-Ⅱ-6",
+   "text": "2,000個常用語詞的使用。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 2,
+   "role": "批發商",
+   "prereq_grade4": [
+    "國Ab-Ⅱ-5"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ac-Ⅱ-2",
+   "id": "國Ac-Ⅱ-2",
+   "text": "各種基本句型。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 2,
+   "role": "批發商",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ac-Ⅱ-4",
+   "id": "國Ac-Ⅱ-4",
+   "text": "各類文句的語氣與意義。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 2,
+   "role": "批發商",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "N-4-2",
+   "id": "數N-4-2",
+   "text": "較大位數之乘除計算：處理乘數與除數為多位數之乘除直式計算。教師用位值的概念說明直式計算的合理性。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 2,
+   "role": "批發商",
+   "prereq_grade4": [
+    "數N-4-1"
+   ],
+   "warmup_grade3": [
+    "乘以一位數、除法"
+   ],
+   "placement_task": "攤位位置與租金預算：每格租金 × 格數，錢夠不夠；人潮多但租金貴的位置值不值得",
+   "also_in": []
+  },
+  {
+   "subject": "英",
+   "code": "Ac-Ⅱ-2",
+   "id": "英Ac-Ⅱ-2",
+   "text": "簡易的生活用語。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 2,
+   "role": "批發商",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "英",
+   "code": "B-Ⅱ-1",
+   "id": "英B-Ⅱ-1",
+   "text": "第二學習階段所學字詞及句型的生活溝通。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 2,
+   "role": "批發商",
+   "prereq_grade4": [
+    "英Ac-Ⅱ-2"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INa-Ⅱ-1",
+   "id": "自INa-Ⅱ-1",
+   "text": "自然界（包含生物與非生物）是由不同物質所組成。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 3,
+   "role": "雜貨店老闆",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INa-Ⅱ-2",
+   "id": "自INa-Ⅱ-2",
+   "text": "在地球上，物質具有重量，佔有體積。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 3,
+   "role": "雜貨店老闆",
+   "prereq_grade4": [
+    "自INa-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INa-Ⅱ-3",
+   "id": "自INa-Ⅱ-3",
+   "text": "物質各有其特性，並可以依其特性與用途進行分類。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 3,
+   "role": "雜貨店老闆",
+   "prereq_grade4": [
+    "自INa-Ⅱ-2"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INb-Ⅱ-1",
+   "id": "自INb-Ⅱ-1",
+   "text": "物質或物體各有不同的功能或用途。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 3,
+   "role": "雜貨店老闆",
+   "prereq_grade4": [
+    "自INa-Ⅱ-3"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INb-Ⅱ-2",
+   "id": "自INb-Ⅱ-2",
+   "text": "物質性質上的差異性可用來區分或分離物質。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 3,
+   "role": "雜貨店老闆",
+   "prereq_grade4": [
+    "自INa-Ⅱ-3"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INe-Ⅱ-3",
+   "id": "自INe-Ⅱ-3",
+   "text": "有些物質溶於水中，有些物質不容易溶於水中。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 3,
+   "role": "雜貨店老闆",
+   "prereq_grade4": [
+    "自INa-Ⅱ-3"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INf-Ⅱ-2",
+   "id": "自INf-Ⅱ-2",
+   "text": "不同的環境影響人類食物的種類、來源與飲食習慣。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 3,
+   "role": "雜貨店老闆",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-10",
+   "id": "國Ab-Ⅱ-10",
+   "text": "字辭典的運用。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 4,
+   "role": "看板畫家",
+   "prereq_grade4": [
+    "國Ab-Ⅱ-3"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-2",
+   "id": "國Ab-Ⅱ-2",
+   "text": "1,200個常用字的使用。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 4,
+   "role": "看板畫家",
+   "prereq_grade4": [
+    "國Ab-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-7",
+   "id": "國Ab-Ⅱ-7",
+   "text": "國字組成詞彙的構詞規則。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 4,
+   "role": "看板畫家",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-8",
+   "id": "國Ab-Ⅱ-8",
+   "text": "詞類的分辨。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 4,
+   "role": "看板畫家",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Bc-Ⅱ-1",
+   "id": "國Bc-Ⅱ-1",
+   "text": "具邏輯、客觀、理性的說明，如科學知識、產品、環境等文本。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 4,
+   "role": "看板畫家",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Be-Ⅱ-2",
+   "id": "國Be-Ⅱ-2",
+   "text": "在人際溝通方面，以書信、卡片、便條、啟事等慣用語彙及書寫格式為主。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 4,
+   "role": "看板畫家",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": [
+    {
+     "scene": "碼頭造船",
+     "role": "外島船員",
+     "placement_task": ""
+    }
+   ]
+  },
+  {
+   "subject": "社",
+   "code": "Ba-Ⅱ-1",
+   "id": "社Ba-Ⅱ-1",
+   "text": "人們對社會事物的認識、感受與意見有相同之處，亦有差異性。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 4,
+   "role": "看板畫家",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Ad-Ⅱ-2",
+   "id": "社Ad-Ⅱ-2",
+   "text": "人們透過儲蓄與消費，來滿足生活需求。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 5,
+   "role": "撲滿銀行員",
+   "prereq_grade4": [
+    "社Ad-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Db-Ⅱ-1",
+   "id": "社Db-Ⅱ-1",
+   "text": "滿足需要的資源有限，在進行各項消費時要做評估再選擇。",
+   "scene_id": "market",
+   "scene": "市集",
+   "role_order": 5,
+   "role": "撲滿銀行員",
+   "prereq_grade4": [
+    "社Ad-Ⅱ-2"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "攤位位置與租金預算：每格租金 × 格數，錢夠不夠；人潮多但租金貴的位置值不值得",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "N-4-10",
+   "id": "數N-4-10",
+   "text": "角度：「度」（同 S-4-1）。量角器的操作。實測、估測與計算。以角的合成認識180 度到 360 度之間的角度。「平角」、「周角」。指定角度作圖。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 1,
+   "role": "建築師",
+   "prereq_grade4": [],
+   "warmup_grade3": [
+    "角的認識"
+   ],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "S-4-1",
+   "id": "數S-4-1",
+   "text": "角度：「度」（同 N-4-10）。量角器的操作。實測、估測與計算。以角的合成認識180 度到 360 度之間的角度。「平角」、「周角」。指定角度作圖。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 1,
+   "role": "建築師",
+   "prereq_grade4": [],
+   "warmup_grade3": [
+    "角的認識"
+   ],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "S-4-5",
+   "id": "數S-4-5",
+   "text": "垂直與平行：以具體操作為主。直角是 90度。直角常用記號。垂直於一線的兩線相互平行。平行線間距離處處相等。作垂直線；作平行線。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 1,
+   "role": "建築師",
+   "prereq_grade4": [
+    "數N-4-10"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "同樣 24 平方格可排成 4×6 或 3×8，周長不同、圍牆材料不同；道路要互相平行或垂直；地磚全等才能拼",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "S-4-6",
+   "id": "數S-4-6",
+   "text": "平面圖形的全等：以具體操作為主。形狀大小一樣的兩圖形全等。能用平移、旋轉、翻轉做全等疊合。全等圖形之對應角相等、對應邊相等。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 1,
+   "role": "建築師",
+   "prereq_grade4": [],
+   "warmup_grade3": [
+    "平面圖形"
+   ],
+   "placement_task": "同樣 24 平方格可排成 4×6 或 3×8，周長不同、圍牆材料不同；道路要互相平行或垂直；地磚全等才能拼",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "S-4-8",
+   "id": "數S-4-8",
+   "text": "四邊形：以邊與角的特徵（含平行）認識特殊四邊形並能作圖。如正方形、長方形、平行四邊形、菱形、梯形。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 1,
+   "role": "建築師",
+   "prereq_grade4": [
+    "數S-4-5"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "英",
+   "code": "Ab-Ⅱ-2",
+   "id": "英Ab-Ⅱ-2",
+   "text": "單音節、多音節，及重音音節。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 1,
+   "role": "建築師",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Aa-Ⅱ-2",
+   "id": "社Aa-Ⅱ-2",
+   "text": "不同群體（可包括年齡、性別、族群、階層、職業、區域或身心特質等）應受到理解、尊重與保護，並避免偏見。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 1,
+   "role": "建築師",
+   "prereq_grade4": [
+    "社Aa-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Bc-Ⅱ-2",
+   "id": "社Bc-Ⅱ-2",
+   "text": "家庭有不同的成員組成方式；每個家庭所重視的價值有其異同。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 1,
+   "role": "建築師",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ac-Ⅱ-3",
+   "id": "國Ac-Ⅱ-3",
+   "text": "基礎複句的意義。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 2,
+   "role": "工頭",
+   "prereq_grade4": [
+    "國Ac-Ⅱ-2"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ad-Ⅱ-1",
+   "id": "國Ad-Ⅱ-1",
+   "text": "意義段。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 2,
+   "role": "工頭",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Bc-Ⅱ-2",
+   "id": "國Bc-Ⅱ-2",
+   "text": "描述、列舉、因果等寫作手法。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 2,
+   "role": "工頭",
+   "prereq_grade4": [
+    "國Bc-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "N-4-11",
+   "id": "數N-4-11",
+   "text": "面積：「平方公尺」。實測、量感、估測與計算。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 2,
+   "role": "工頭",
+   "prereq_grade4": [
+    "數S-4-3",
+    "數N-4-2"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "同樣 24 平方格可排成 4×6 或 3×8，周長不同、圍牆材料不同；道路要互相平行或垂直；地磚全等才能拼",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "R-4-3",
+   "id": "數R-4-3",
+   "text": "以文字表示數學公式：理解以文字和運算符號聯合表示的數學公式，並能應用公式。可併入其他教學活動（如S-4-3）。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 2,
+   "role": "工頭",
+   "prereq_grade4": [
+    "數S-4-3"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "S-4-3",
+   "id": "數S-4-3",
+   "text": "正方形與長方形的面積與周長：理解邊長與周長或面積的關係，並能理解其公式與應用。簡單複合圖形。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 2,
+   "role": "工頭",
+   "prereq_grade4": [
+    "數N-4-2"
+   ],
+   "warmup_grade3": [
+    "周長、平方公分"
+   ],
+   "placement_task": "同樣 24 平方格可排成 4×6 或 3×8，周長不同、圍牆材料不同；道路要互相平行或垂直；地磚全等才能拼",
+   "also_in": []
+  },
+  {
+   "subject": "英",
+   "code": "Ac-Ⅱ-1",
+   "id": "英Ac-Ⅱ-1",
+   "text": "簡易的教室用語。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 2,
+   "role": "工頭",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INa-Ⅱ-5",
+   "id": "自INa-Ⅱ-5",
+   "text": "太陽照射、物質燃燒和摩擦等可以使溫度升高，運用測量的方法可知溫度高低。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 2,
+   "role": "工頭",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INb-Ⅱ-3",
+   "id": "自INb-Ⅱ-3",
+   "text": "虹吸現象可用來將容器中的水吸出；連通管可測水平。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 2,
+   "role": "工頭",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": [
+    {
+     "scene": "蓋水庫",
+     "role": "水利技師",
+     "placement_task": ""
+    }
+   ]
+  },
+  {
+   "subject": "自",
+   "code": "INd-Ⅱ-1",
+   "id": "自INd-Ⅱ-1",
+   "text": "當受外在因素作用時，物質或自然現象可能會改變。改變有些較快、有些較慢；有些可以回復，有些則不能。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 2,
+   "role": "工頭",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INa-Ⅱ-8",
+   "id": "自INa-Ⅱ-8",
+   "text": "日常生活中常用的能源。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 3,
+   "role": "電工",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INe-Ⅱ-8",
+   "id": "自INe-Ⅱ-8",
+   "text": "物質可分為電的良導體和不良導體，將電池用電線或良導體接成通路，可使燈泡發光、馬達轉動。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 3,
+   "role": "電工",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INe-Ⅱ-9",
+   "id": "自INe-Ⅱ-9",
+   "text": "電池或燈泡可以有串聯和並聯的接法，不同的接法會產生不同的效果。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 3,
+   "role": "電工",
+   "prereq_grade4": [
+    "自INe-Ⅱ-8"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INf-Ⅱ-1",
+   "id": "自INf-Ⅱ-1",
+   "text": "日常生活中常見的科技產品。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 3,
+   "role": "電工",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Ac-Ⅱ-1",
+   "id": "社Ac-Ⅱ-1",
+   "text": "兒童在生活中擁有許多權利（可包括生存權、學習權、表意權、隱私權、身體自主權及不受歧視的權利等）與責任（可包括遵守規範、尊重他人或維護公共利益等）。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 4,
+   "role": "警衛",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Ac-Ⅱ-2",
+   "id": "社Ac-Ⅱ-2",
+   "text": "遇到違反人權的事件，可尋求適當的救助管道。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 4,
+   "role": "警衛",
+   "prereq_grade4": [
+    "社Ac-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Ca-Ⅱ-2",
+   "id": "社Ca-Ⅱ-2",
+   "text": "人口分布與自然、人文環境的變遷相互影響。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 4,
+   "role": "警衛",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INf-Ⅱ-6",
+   "id": "自INf-Ⅱ-6",
+   "text": "地震會造成嚴重的災害，平時的準備與防震能降低損害。",
+   "scene_id": "construction",
+   "scene": "工地造房子",
+   "role_order": 4,
+   "role": "警衛",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "同樣 24 平方格可排成 4×6 或 3×8，周長不同、圍牆材料不同；道路要互相平行或垂直；地磚全等才能拼",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ca-Ⅱ-1",
+   "id": "國Ca-Ⅱ-1",
+   "text": "各類文本中的飲食、服飾、交通工具、名勝古蹟及休閒娛樂等文化內涵。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 1,
+   "role": "船匠",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": [
+    {
+     "scene": "老街廟口",
+     "role": "廟會主委",
+     "placement_task": ""
+    }
+   ]
+  },
+  {
+   "subject": "數",
+   "code": "S-4-2",
+   "id": "數S-4-2",
+   "text": "解題：旋轉角。以具體操作為主，並結合計算。以鐘面為模型討論從始邊轉到終邊所轉的角度。旋轉有兩個方向：「順時針」、「逆時針」。「平角」、「周角」。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 1,
+   "role": "船匠",
+   "prereq_grade4": [
+    "數N-4-10"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "碼頭朝向要轉幾度才順風（順時針、逆時針）；燈塔要放在碼頭東北方 200 公尺處（方向加距離）",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INc-Ⅱ-5",
+   "id": "自INc-Ⅱ-5",
+   "text": "水和空氣可以傳送動力讓物體移動。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 1,
+   "role": "船匠",
+   "prereq_grade4": [
+    "自INd-Ⅱ-4"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INd-Ⅱ-4",
+   "id": "自INd-Ⅱ-4",
+   "text": "空氣流動產生風。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 1,
+   "role": "船匠",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "碼頭朝向要轉幾度才順風（順時針、逆時針）；燈塔要放在碼頭東北方 200 公尺處（方向加距離）",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ba-Ⅱ-1",
+   "id": "國Ba-Ⅱ-1",
+   "text": "記敘文本的結構。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 2,
+   "role": "老船長",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ba-Ⅱ-2",
+   "id": "國Ba-Ⅱ-2",
+   "text": "順敘與倒敘法。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 2,
+   "role": "老船長",
+   "prereq_grade4": [
+    "國Ba-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "N-4-7",
+   "id": "數N-4-7",
+   "text": "二位小數：位值單位「百分位」。位值單位換算。比較、計算與解題。用直式計算二位小數的加、減與整數倍。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 2,
+   "role": "老船長",
+   "prereq_grade4": [
+    "數N-4-6"
+   ],
+   "warmup_grade3": [
+    "一位小數"
+   ],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "N-4-8",
+   "id": "數N-4-8",
+   "text": "數線與分數、小數：連結分小數長度量的經驗。以標記和簡單的比較與計算，建立整數、分數、小數一體的認識。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 2,
+   "role": "老船長",
+   "prereq_grade4": [
+    "數N-4-6",
+    "數N-4-7"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "N-4-9",
+   "id": "數N-4-9",
+   "text": "長度：「公里」。生活實例之應用。含其他長度單位的換算與計算。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 2,
+   "role": "老船長",
+   "prereq_grade4": [],
+   "warmup_grade3": [
+    "公尺、公分、毫米"
+   ],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INc-Ⅱ-10",
+   "id": "自INc-Ⅱ-10",
+   "text": "天空中天體有東升西落的現象，月亮有盈虧的變化，星星則是有些亮有些暗。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 2,
+   "role": "老船長",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INc-Ⅱ-4",
+   "id": "自INc-Ⅱ-4",
+   "text": "方向、距離可用以表示物體位置。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 2,
+   "role": "老船長",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "碼頭朝向要轉幾度才順風（順時針、逆時針）；燈塔要放在碼頭東北方 200 公尺處（方向加距離）",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INc-Ⅱ-7",
+   "id": "自INc-Ⅱ-7",
+   "text": "利用適當的工具觀察不同大小、距離位置的物體。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 2,
+   "role": "老船長",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INe-Ⅱ-7",
+   "id": "自INe-Ⅱ-7",
+   "text": "磁鐵具有兩極，同極相斥，異極相吸；磁鐵會吸引含鐵的物體。磁力強弱可由吸起含鐵物質數量多寡得知。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 2,
+   "role": "老船長",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INd-Ⅱ-6",
+   "id": "自INd-Ⅱ-6",
+   "text": "一年四季氣溫會有所變化，天氣也會有所不同。氣象報告可以讓我們知道天氣的可能變化。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 3,
+   "role": "燈塔守與氣象員",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INd-Ⅱ-7",
+   "id": "自INd-Ⅱ-7",
+   "text": "天氣預報常用雨量、溫度、風向、風速等資料來表達天氣狀態，這些資料可以使用適當儀器測得。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 3,
+   "role": "燈塔守與氣象員",
+   "prereq_grade4": [
+    "自INd-Ⅱ-6"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INe-Ⅱ-6",
+   "id": "自INe-Ⅱ-6",
+   "text": "光線以直線前進，反射時有一定的方向。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 3,
+   "role": "燈塔守與氣象員",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Cb-Ⅱ-2",
+   "id": "國Cb-Ⅱ-2",
+   "text": "各類文本中所反映的個人與家庭、鄉里、國族及其他社群的關係。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 4,
+   "role": "外島船員",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "英",
+   "code": "Ab-Ⅱ-3",
+   "id": "英Ab-Ⅱ-3",
+   "text": "片語及句子的重音。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 4,
+   "role": "外島船員",
+   "prereq_grade4": [
+    "英Ab-Ⅱ-2"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "英",
+   "code": "C-Ⅱ-1",
+   "id": "英C-Ⅱ-1",
+   "text": "國內（外）招呼方式。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 4,
+   "role": "外島船員",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "英",
+   "code": "C-Ⅱ-2",
+   "id": "英C-Ⅱ-2",
+   "text": "國內外主要節慶習俗。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 4,
+   "role": "外島船員",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": [
+    {
+     "scene": "老街廟口",
+     "role": "廟會主委",
+     "placement_task": ""
+    }
+   ]
+  },
+  {
+   "subject": "社",
+   "code": "Af-Ⅱ-1",
+   "id": "社Af-Ⅱ-1",
+   "text": "不同文化的接觸和交流，可能產生衝突、合作和創新，並影響在地的生活與文化。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 4,
+   "role": "外島船員",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Bb-Ⅱ-1",
+   "id": "社Bb-Ⅱ-1",
+   "text": "居民的生活空間與生活方式具有地區性的差異。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 4,
+   "role": "外島船員",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Cc-Ⅱ-1",
+   "id": "社Cc-Ⅱ-1",
+   "text": "各地居民的生活與工作方式會隨著社會變遷而改變。",
+   "scene_id": "dock",
+   "scene": "碼頭造船",
+   "role_order": 4,
+   "role": "外島船員",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Ca-Ⅱ-1",
+   "id": "社Ca-Ⅱ-1",
+   "text": "居住地方的環境隨著社會與經濟的發展而改變。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 1,
+   "role": "河川調查員",
+   "prereq_grade4": [
+    "社Ab-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INc-Ⅱ-9",
+   "id": "自INc-Ⅱ-9",
+   "text": "地表具有岩石、砂、土壤等不同環境，各有特徵，可以分辨。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 1,
+   "role": "河川調查員",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INd-Ⅱ-5",
+   "id": "自INd-Ⅱ-5",
+   "text": "自然環境中有砂石及土壤，會因水流、風而發生改變。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 1,
+   "role": "河川調查員",
+   "prereq_grade4": [
+    "自INc-Ⅱ-9"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "避開河道彎曲外側（水流沖刷最強）；河面越寬橋越長，用併式算材料費比較兩個橋址；開鎮民大會投票選址",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "S-4-7",
+   "id": "數S-4-7",
+   "text": "三角形：以邊與角的特徵認識特殊三角形並能作圖。如正三角形、等腰三角形、直角三角形、銳角三角形、鈍角三角形。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 2,
+   "role": "結構工程師",
+   "prereq_grade4": [
+    "數N-4-10"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INc-Ⅱ-3",
+   "id": "自INc-Ⅱ-3",
+   "text": "力的表示法，包括大小、方向與作用點等。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 2,
+   "role": "結構工程師",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INd-Ⅱ-8",
+   "id": "自INd-Ⅱ-8",
+   "text": "力有各種不同的形式。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 2,
+   "role": "結構工程師",
+   "prereq_grade4": [
+    "自INc-Ⅱ-3"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INd-Ⅱ-9",
+   "id": "自INd-Ⅱ-9",
+   "text": "施力可能會使物體改變運動情形或形狀；當物體受力變形時，有的可恢復原狀，有的不能恢復原狀。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 2,
+   "role": "結構工程師",
+   "prereq_grade4": [
+    "自INd-Ⅱ-8"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INf-Ⅱ-3",
+   "id": "自INf-Ⅱ-3",
+   "text": "自然的規律與變化對人類生活應用與美感的啟發。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 2,
+   "role": "結構工程師",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "N-4-3",
+   "id": "數N-4-3",
+   "text": "解題：兩步驟應用問題（乘除，連除）。乘與除、連除之應用解題。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 3,
+   "role": "預算員",
+   "prereq_grade4": [
+    "數N-4-2"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "R-4-1",
+   "id": "數R-4-1",
+   "text": "兩步驟問題併式：併式是代數學習的重要基礎。含四則混合計算的約定（由左往右算、先乘除後加減、括號先算）。學習逐次減項計算。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 3,
+   "role": "預算員",
+   "prereq_grade4": [
+    "數N-4-3"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "避開河道彎曲外側（水流沖刷最強）；河面越寬橋越長，用併式算材料費比較兩個橋址；開鎮民大會投票選址",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "R-4-2",
+   "id": "數R-4-2",
+   "text": "四則計算規律（I）：兩步驟計算規則。加減混合計算、乘除混合計算。在四則混合計算中運用數的運算性質。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 3,
+   "role": "預算員",
+   "prereq_grade4": [
+    "數R-4-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ad-Ⅱ-2",
+   "id": "國Ad-Ⅱ-2",
+   "text": "篇章的大意、主旨與簡單結構。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 4,
+   "role": "里長",
+   "prereq_grade4": [
+    "國Ad-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Ae-Ⅱ-1",
+   "id": "社Ae-Ⅱ-1",
+   "text": "人類為了解決生活需求或滿足好奇心，進行科學和技術的研發，從而改變自然環境與人們的生活。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 4,
+   "role": "里長",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "避開河道彎曲外側（水流沖刷最強）；河面越寬橋越長，用併式算材料費比較兩個橋址；開鎮民大會投票選址",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Dc-Ⅱ-1",
+   "id": "社Dc-Ⅱ-1",
+   "text": "班級與學校公共事務的安排，可以透過師生適切的討論歷程做出決定。",
+   "scene_id": "bridge",
+   "scene": "河流造橋",
+   "role_order": 4,
+   "role": "里長",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "避開河道彎曲外側（水流沖刷最強）；河面越寬橋越長，用併式算材料費比較兩個橋址；開鎮民大會投票選址",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Bc-Ⅱ-3",
+   "id": "國Bc-Ⅱ-3",
+   "text": "數據、圖表、圖片、工具列等輔助說明。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 1,
+   "role": "氣象觀測員",
+   "prereq_grade4": [
+    "國Bc-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "N-4-12",
+   "id": "數N-4-12",
+   "text": "體積與「立方公分」：以具體操作為主。體積認識基於1立方公分之正方體。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 2,
+   "role": "水利技師",
+   "prereq_grade4": [
+    "數S-4-3"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "看雨量折線圖決定水庫要多大；用 1 立方公分方塊數出蓄水體積；水庫越大淹掉的森林越多，要取捨",
+   "also_in": []
+  },
+  {
+   "subject": "數",
+   "code": "S-4-4",
+   "id": "數S-4-4",
+   "text": "體積：以具體操作為主。在活動中認識體積的意義與比較。認識1立方公分之正方體，能理解並計數正方體堆疊的體積。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 2,
+   "role": "水利技師",
+   "prereq_grade4": [
+    "數S-4-3"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INa-Ⅱ-4",
+   "id": "自INa-Ⅱ-4",
+   "text": "物質的形態會因溫度的不同而改變。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 2,
+   "role": "水利技師",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INc-Ⅱ-6",
+   "id": "自INc-Ⅱ-6",
+   "text": "水有三態變化及毛細現象。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 2,
+   "role": "水利技師",
+   "prereq_grade4": [
+    "自INa-Ⅱ-4"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Da-Ⅱ-2",
+   "id": "社Da-Ⅱ-2",
+   "text": "個人生活習慣和方式的選擇，對環境與社會價值觀有不同的影響。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 3,
+   "role": "環保志工",
+   "prereq_grade4": [
+    "社Da-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INf-Ⅱ-5",
+   "id": "自INf-Ⅱ-5",
+   "text": "人類活動對環境造成影響。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 3,
+   "role": "環保志工",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "看雨量折線圖決定水庫要多大；用 1 立方公分方塊數出蓄水體積；水庫越大淹掉的森林越多，要取捨",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INf-Ⅱ-7",
+   "id": "自INf-Ⅱ-7",
+   "text": "水與空氣汙染會對生物產生影響。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 3,
+   "role": "環保志工",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INg-Ⅱ-1",
+   "id": "自INg-Ⅱ-1",
+   "text": "自然環境中有許多資源。人類生存與生活需依賴自然環境中的各種資源，但自然資源都是有限的，需要珍惜使用。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 3,
+   "role": "環保志工",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INg-Ⅱ-2",
+   "id": "自INg-Ⅱ-2",
+   "text": "地球資源永續可結合日常生活中低碳與節水方法做起。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 3,
+   "role": "環保志工",
+   "prereq_grade4": [
+    "自INg-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "自",
+   "code": "INg-Ⅱ-3",
+   "id": "自INg-Ⅱ-3",
+   "text": "可利用垃圾減量、資源回收、節約能源等方法來保護環境。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 3,
+   "role": "環保志工",
+   "prereq_grade4": [
+    "自INg-Ⅱ-1"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Be-Ⅱ-3",
+   "id": "國Be-Ⅱ-3",
+   "text": "在學習應用方面，以心得報告的寫作方法為主。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 4,
+   "role": "工程紀錄員",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Be-Ⅱ-4",
+   "id": "國Be-Ⅱ-4",
+   "text": "應用文本的結構。",
+   "scene_id": "reservoir",
+   "scene": "蓋水庫",
+   "role_order": 4,
+   "role": "工程紀錄員",
+   "prereq_grade4": [
+    "國Be-Ⅱ-1",
+    "國Be-Ⅱ-2",
+    "國Be-Ⅱ-3"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-11",
+   "id": "國Ab-Ⅱ-11",
+   "text": "筆墨紙硯的使用方法。",
+   "scene_id": "temple",
+   "scene": "老街廟口",
+   "role_order": 1,
+   "role": "書法老師傅",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-12",
+   "id": "國Ab-Ⅱ-12",
+   "text": "楷書基本筆畫運筆方法。",
+   "scene_id": "temple",
+   "scene": "老街廟口",
+   "role_order": 1,
+   "role": "書法老師傅",
+   "prereq_grade4": [
+    "國Ab-Ⅱ-11"
+   ],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Ab-Ⅱ-13",
+   "id": "國Ab-Ⅱ-13",
+   "text": "書法名家故事。",
+   "scene_id": "temple",
+   "scene": "老街廟口",
+   "role_order": 1,
+   "role": "書法老師傅",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Cb-Ⅱ-1",
+   "id": "國Cb-Ⅱ-1",
+   "text": "各類文本中的親屬關係、道德倫理、儀式風俗等文化內涵。",
+   "scene_id": "temple",
+   "scene": "老街廟口",
+   "role_order": 2,
+   "role": "廟公",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "國",
+   "code": "Cc-Ⅱ-1",
+   "id": "國Cc-Ⅱ-1",
+   "text": "各類文本中的藝術、信仰、思想等文化內涵。",
+   "scene_id": "temple",
+   "scene": "老街廟口",
+   "role_order": 2,
+   "role": "廟公",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Bc-Ⅱ-1",
+   "id": "社Bc-Ⅱ-1",
+   "text": "各個族群有不同的命名方式、節慶與風俗習慣。",
+   "scene_id": "temple",
+   "scene": "老街廟口",
+   "role_order": 2,
+   "role": "廟公",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "",
+   "also_in": []
+  },
+  {
+   "subject": "社",
+   "code": "Cb-Ⅱ-1",
+   "id": "社Cb-Ⅱ-1",
+   "text": "居住地方不同時代的重要人物、事件與文物古蹟，可以反映當地的歷史變遷。",
+   "scene_id": "temple",
+   "scene": "老街廟口",
+   "role_order": 2,
+   "role": "廟公",
+   "prereq_grade4": [],
+   "warmup_grade3": [],
+   "placement_task": "只能擺春聯、燈籠等裝飾；理解古蹟為什麼要保留原位",
+   "also_in": []
+  }
+ ]
+}

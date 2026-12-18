@@ -1,0 +1,351 @@
+{
+  "id": "g2-market",
+  "title": "週末市集",
+  "grade": 2,
+  "icon": "🧺",
+  "intro": {
+    "speaker": "春花嬤",
+    "avatar": "👵",
+    "lines": [
+      "補給船帶來了新貨，柑仔店門口也準備辦週末市集。",
+      "阿明想幫忙估算貨品和整理大面額紙鈔，大家也一起把市集街布置得舒服又好逛。"
+    ]
+  },
+  "doneToast": "🧺 週末市集開張了！",
+  "doneLine": "市集街開張了！大家可以慢慢逛、互相打招呼，也要記得照顧公共空間。",
+  "steps": [
+    {
+      "id": "market-estimate",
+      "type": "scene-tool",
+      "npc": "阿明",
+      "avatar": "👦",
+      "codes": [
+        "數N-2-4"
+      ],
+      "puzzleLabel": "估算市集貨品",
+      "prompt": "上午準備了 {a} 個小點心，下午又準備了 {b} 個。用百位數估一估，合起來大約是幾百個？",
+      "tool": {
+        "kind": "estimate-hundreds",
+        "a": 290,
+        "b": 190,
+        "op": "+",
+        "target": 500,
+        "choices": [
+          300,
+          400,
+          500,
+          600
+        ]
+      },
+      "toolRange": {
+        "aHundreds": [
+          2,
+          4
+        ],
+        "bHundreds": [
+          1,
+          4
+        ]
+      },
+      "demoHint": "{a} 靠近 {ah}，{b} 靠近 {bh}，想想 {ah} 加 {bh} 大約是幾百。",
+      "successLine": "{a} 大約是 {ah}，{b} 大約是 {bh}，合起來大約是 {target} 個！估算能幫忙快速安排攤位。"
+    },
+    {
+      "id": "market-banknotes",
+      "type": "scene-tool",
+      "npc": "春花嬤",
+      "avatar": "👵",
+      "codes": [
+        "數N-2-5"
+      ],
+      "puzzleLabel": "用大面額紙鈔付錢",
+      "prompt": "這批貨要付 {target} 元。用 100 元、500 元或 1000 元紙鈔，湊出剛好 {target} 元。",
+      "tool": {
+        "kind": "banknotes",
+        "target": 700,
+        "denominations": [
+          100,
+          500,
+          1000
+        ],
+        "maxCounts": [
+          7,
+          2,
+          1
+        ]
+      },
+      "toolRange": {
+        "hundredsRange": [
+          6,
+          9
+        ]
+      },
+      "demoHint": "先拿一張 500 元，再看看還需要多少個 100 元。",
+      "successLine": "剛剛好是 {target} 元！大面額紙鈔點起來真快。"
+    },
+    {
+      "id": "market-array-turn",
+      "type": "scene-tool",
+      "npc": "阿明",
+      "avatar": "👦",
+      "codes": [
+        "數R-2-3"
+      ],
+      "puzzleLabel": "轉一轉點心盤排列",
+      "prompt": "原本擺了 {columns} 排、每排 {rows} 盤點心；換個方向擺成 {rows} 排、每排 {columns} 盤。請排出新擺法，看看總數有沒有變。",
+      "tool": {
+        "kind": "array",
+        "rows": 4,
+        "columns": 3,
+        "maxRows": 6,
+        "maxColumns": 6
+      },
+      "toolRange": {
+        "rowsRange": [
+          2,
+          5
+        ],
+        "colsRange": [
+          2,
+          5
+        ]
+      },
+      "demoHint": "總數沒有改變，只是排的方向不同。排成 {rows} 排、每排 {columns} 個，再數一數點點。",
+      "successLine": "兩種擺法都是 {total} 盤點心！轉個方向，總數一樣多。"
+    },
+    {
+      "id": "market-words",
+      "type": "pic-choice",
+      "npc": "阿明",
+      "avatar": "👦",
+      "codes": [
+        "國Ac-I-3"
+      ],
+      "puzzleLabel": "讓招呼語聽起來親切",
+      "prompt": "新朋友走進市集，哪句話聽起來最有禮貌、也讓人知道你想歡迎他？",
+      "options": [
+        {
+          "id": "welcome",
+          "label": "「歡迎來逛逛，需要幫忙可以告訴我！」",
+          "correct": true
+        },
+        {
+          "id": "command",
+          "label": "「不要碰東西，快走開。」",
+          "correct": false
+        },
+        {
+          "id": "silence",
+          "label": "「我不想理你。」",
+          "correct": false
+        }
+      ],
+      "demoHint": "想一想每句話的語氣，以及它想表達的意思。",
+      "successLine": "親切的招呼能表達歡迎，也讓新朋友知道可以向你求助。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "客人問：「這個多少錢？」阿明怎麼回答最清楚、最有禮貌？",
+          "options": [
+            {
+              "id": "a",
+              "label": "「這個二十元，謝謝您！」",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "「自己看啦。」",
+              "correct": false,
+              "oops": "客人看了半天，找不到價錢，只好拿著東西發呆……"
+            },
+            {
+              "id": "c",
+              "label": "「不知道。」",
+              "correct": false
+            }
+          ],
+          "demoHint": "阿明想了想：說清楚價錢，再加一句謝謝。再點點看！",
+          "successLine": "對！把話說清楚、語氣有禮貌，客人聽了很舒服。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "想請擋在路上的客人讓一讓，哪一句最有禮貌？",
+          "options": [
+            {
+              "id": "a",
+              "label": "「不好意思，請借過一下，謝謝！」",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "「走開啦！」",
+              "correct": false,
+              "oops": "客人嚇了一跳，手上的豆花差點飛出去！"
+            },
+            {
+              "id": "c",
+              "label": "直接用身體擠過去",
+              "correct": false
+            }
+          ],
+          "demoHint": "阿明想了想：「不好意思」「請」「謝謝」，是讓人聽了舒服的話。再點點看！",
+          "successLine": "對！說「不好意思，請借過」，客人笑著讓開了。"
+        }
+      ]
+    },
+    {
+      "id": "market-beauty",
+      "type": "action",
+      "npc": "春花嬤",
+      "avatar": "👵",
+      "codes": [
+        "生B-I-2"
+      ],
+      "puzzleLabel": "布置市集街",
+      "prompt": "大家一起把攤位旁的花盆排整齊、留出好走的通道，讓市集街變得舒服好逛。",
+      "actionLabel": "整理市集街",
+      "successLine": "市集街變得整齊又好走了！一起照顧生活環境，大家都能欣賞它的美。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "市集街上，哪一個樣子讓人覺得[˙ㄉㄜ]最舒服、最美？",
+          "options": [
+            {
+              "id": "a",
+              "label": "攤位排整齊，地上乾乾淨淨，還有花盆",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "垃圾堆在路中間",
+              "correct": false,
+              "oops": "垃圾堆好高，蒼蠅都在上面開派對了！"
+            },
+            {
+              "id": "c",
+              "label": "箱子亂放，擋住走路的地方",
+              "correct": false
+            }
+          ],
+          "demoHint": "春花嬤說：整齊、乾淨、好走，大家逛起來才舒服。再點點看！",
+          "successLine": "對！大家一起把市集照顧得[˙ㄉㄜ]整整齊齊，市集街就變美了。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "逛市集吃完東西，竹籤和[ㄏㄢˋ]紙盒要怎麼辦？",
+          "options": [
+            {
+              "id": "a",
+              "label": "丟進垃圾桶，能回收的分開放",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "偷偷塞進花盆裡",
+              "correct": false,
+              "oops": "花盆裡的花皺起眉頭：這不是我的肥料啦！"
+            },
+            {
+              "id": "c",
+              "label": "隨手丟在地上",
+              "correct": false
+            }
+          ],
+          "demoHint": "春花嬤說：垃圾要丟進垃圾桶，市集才能一直乾乾淨淨。再點點看！",
+          "successLine": "對！每個人都把垃圾收好，市集街就一直美美的。"
+        }
+      ]
+    },
+    {
+      "id": "drill-lost-meet",
+      "type": "pic-choice",
+      "avatar": "👵",
+      "npc": "春花嬤",
+      "codes": [],
+      "addedLater": true,
+      "puzzleLabel": "走散演練：先約好",
+      "prompt": "週末市集人好多！逛市集之前，先和家人約好一件事，萬一走散了比較安心。要約什麼？",
+      "options": [
+        {
+          "id": "meet",
+          "label": "約好走散時在「市集服務台」會合",
+          "correct": true
+        },
+        {
+          "id": "none",
+          "label": "不用約，走散再說",
+          "correct": false,
+          "oops": "阿明在人群裡轉了三圈：「阿嬤——你在哪裡啦——」"
+        },
+        {
+          "id": "far",
+          "label": "約在最遠的碼頭會合",
+          "correct": false,
+          "oops": "春花嬤笑著說：「碼頭那麼遠，我走到那裡腳都痠了！」"
+        }
+      ],
+      "demoHint": "春花嬤說：會合的地方要近、好找，而且有工作人員在。市集裡哪裡最好？再點點看！",
+      "successLine": "約好了！走散的時候，就到市集服務台找春花嬤。"
+    },
+    {
+      "id": "drill-lost-help",
+      "type": "pic-choice",
+      "avatar": "👵",
+      "npc": "春花嬤",
+      "codes": [],
+      "addedLater": true,
+      "puzzleLabel": "走散演練：找誰幫忙",
+      "prompt": "假裝你一轉頭，看不到家人了。心裡有點著急。這時候最好怎麼做？",
+      "options": [
+        {
+          "id": "staff",
+          "label": "停下來，到服務台找穿市集背心的工作人員",
+          "correct": true
+        },
+        {
+          "id": "search",
+          "label": "自己在市集裡到處跑著找",
+          "correct": false,
+          "oops": "阿明跑過來又跑過去，越走越遠：「咦？這裡是哪裡？」"
+        },
+        {
+          "id": "stranger",
+          "label": "跟一個說「我帶你去找媽媽」的陌生人走",
+          "correct": false,
+          "oops": "春花嬤趕快揮手：「不認識的人說要帶你走，要說『不用了』，去找工作人員喔！」"
+        }
+      ],
+      "demoHint": "春花嬤說：走散了先停下來，不要越走越遠；去服務台找工作人員，不跟陌生人走。再點點看！",
+      "successLine": "對！停下來、到服務台、找工作人員。不跟陌生人走，也不要自己越走越遠。"
+    },
+    {
+      "id": "drill-lost-say",
+      "type": "sentence-build",
+      "avatar": "👵",
+      "npc": "春花嬤",
+      "codes": [],
+      "addedLater": true,
+      "puzzleLabel": "走散演練：說清楚",
+      "prompt": "到了服務台，要跟工作人員說清楚，他們才能幫你找家人。點詞卡把話說完整，最後再說出自己的名字！",
+      "template": "你好，我和{0}走散了。他穿著{1}，我最後在{2}看到他。",
+      "slots": [
+        [
+          "媽媽",
+          "爸爸",
+          "阿嬤"
+        ],
+        [
+          "紅色的衣服",
+          "藍色的帽子",
+          "黃色的外套"
+        ],
+        [
+          "水果攤",
+          "花生糖攤",
+          "市集入口"
+        ]
+      ],
+      "successLine": "「{sentence}」工作人員點點頭，馬上幫你廣播。家人很快就來了，好放心！"
+    }
+  ]
+}

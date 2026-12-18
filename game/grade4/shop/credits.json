@@ -1,0 +1,77 @@
+{
+  "note": "市集水果攤的水果照片。全部取自 Wikimedia Commons（只用 PD／CC0／CC BY／CC BY-SA），縮到寬 480 px 以內並重新壓縮。",
+  "photos": {
+    "banana": {
+      "name": "香蕉",
+      "file": "fruit-banana.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bunch_of_bananas_on_sale.jpg",
+      "author": "Wilfredor",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "modified": "resized and recompressed"
+    },
+    "pineapple": {
+      "name": "鳳梨",
+      "file": "fruit-pineapple.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:HK_CH_%E4%B8%AD%E7%92%B0_Central_%E5%9C%8B%E9%9A%9B%E9%87%91%E8%9E%8D%E4%B8%AD%E5%BF%83%E5%95%86%E5%A0%B4_IFC_mall_shop_CitySuper_Department_Store_food_Taiwanese_fruit_April_2022_Px3_02.jpg",
+      "author": "YEUNAMCHGOA 20533",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed"
+    },
+    "watermelon": {
+      "name": "西瓜",
+      "file": "fruit-watermelon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Slice_of_Watermelon_from_Wilson_Farm,_Lexington_MA.jpg",
+      "author": "John Phelan",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized and recompressed"
+    },
+    "lychee": {
+      "name": "荔枝",
+      "file": "fruit-lychee.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lychee_fruit_and_seed.jpg",
+      "author": "Shwabb1",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed"
+    },
+    "pitaya": {
+      "name": "紅龍果",
+      "file": "fruit-pitaya.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dragon_Fruit_cut_by_Shyamal.jpg",
+      "author": "Shyamal Kumar Chaudhary",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed"
+    },
+    "pomelo": {
+      "name": "文旦柚（照片為柚子）",
+      "file": "fruit-pomelo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pomelo_fruit.jpg",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed"
+    },
+    "persimmon": {
+      "name": "甜柿",
+      "file": "fruit-persimmon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fuyu_Persimmon_(Diospyros_Kaki).jpg",
+      "author": "Joe Ravi",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized and recompressed"
+    },
+    "sugar-apple": {
+      "name": "釋迦",
+      "file": "fruit-sugar-apple.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Annona_squamosa_(_Annonaceae_).jpg",
+      "author": "Filo gèn'",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed"
+    }
+  }
+}

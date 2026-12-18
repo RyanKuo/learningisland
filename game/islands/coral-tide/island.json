@@ -1,0 +1,70 @@
+{
+  "id": "coral-tide",
+  "name": "珊瑚潮汐島",
+  "subtitle": "示範擴充外島・果凍海域與航海比例尺",
+  "theme": {
+    "grassColor": "#9AE0B8",
+    "hillColor": "#7ED4A8",
+    "sandColor": "#FFF1CF",
+    "waterColor": "#72D6F5",
+    "soilColor": "#E2B98A"
+  },
+  "hasStream": false,
+  "hasPier": true,
+  "playerStart": [0, 0, 5.0],
+  "buildings": [
+    {
+      "id": "coral-lighthouse",
+      "name": "珊瑚燈塔觀測站",
+      "type": "workshop",
+      "position": [0.0, 1.3, -5.2],
+      "rotationY": 0,
+      "wallColor": "#FFFDF8",
+      "roofColor": "#FFAAA5",
+      "accentColor": "#8BD3F5"
+    },
+    {
+      "id": "shell-cafe",
+      "name": "貝殼海風咖啡屋",
+      "type": "shop",
+      "position": [-5.6, 0, 1.5],
+      "rotationY": 0.5,
+      "wallColor": "#FFF8EE",
+      "roofColor": "#9ED8F6",
+      "accentColor": "#FFE082"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "npc-coral-captain",
+      "name": "渡輪船長",
+      "role": "搭船返回微風鎮",
+      "subject": "航線",
+      "position": [1.8, 0, 9.6],
+      "bodyColor": "#6C8EAD",
+      "shirtColor": "#FFFDF7",
+      "hatColor": "#FFD166",
+      "icon": "⛵",
+      "scenarioId": "island-ferry"
+    },
+    {
+      "id": "npc-tide-scholar",
+      "name": "潮汐學家泡泡",
+      "role": "潮汐與海洋比例尺小靈感",
+      "subject": "自然",
+      "position": [-2.2, 0, -1.0],
+      "bodyColor": "#72D6F5",
+      "shirtColor": "#FFF8EE",
+      "hatColor": "#FFB7A5",
+      "icon": "🐚",
+      "scenarioId": "coral-tide-intro"
+    }
+  ],
+  "trees": [
+    [-7.8, 0, -3.5, 1.0],
+    [-6.5, 0, 5.5, 0.9],
+    [6.8, 0, -1.8, 1.1],
+    [6.2, 0, 4.6, 0.95],
+    [3.5, 1.3, -6.5, 0.85]
+  ]
+}

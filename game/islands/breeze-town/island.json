@@ -1,0 +1,130 @@
+{
+  "id": "breeze-town",
+  "name": "微風鎮",
+  "subtitle": "心動粉彩 × 動森暖陽的靈感本島",
+  "theme": {
+    "grassColor": "#8FD16A",
+    "hillColor": "#7EC45C",
+    "sandColor": "#F7E3B5",
+    "waterColor": "#8BD3F5",
+    "soilColor": "#C99A73"
+  },
+  "hasStream": true,
+  "hasPier": true,
+  "playerStart": [0, 0, 5.5],
+  "buildings": [
+    {
+      "id": "home-cottage",
+      "name": "我的靈感小木屋",
+      "type": "cottage",
+      "position": [-6.5, 0, 4.5],
+      "rotationY": 0.45,
+      "wallColor": "#FFF8EE",
+      "roofColor": "#FFB7A5",
+      "accentColor": "#A8E6CF"
+    },
+    {
+      "id": "dye-workshop",
+      "name": "陽光工坊與草木染鋪",
+      "type": "workshop",
+      "position": [6.5, 0, 2.2],
+      "rotationY": -0.55,
+      "wallColor": "#FFF9F0",
+      "roofColor": "#A8E6CF",
+      "accentColor": "#FFD3B6"
+    },
+    {
+      "id": "grocery-shop",
+      "name": "微風廣場・春花柑仔店",
+      "type": "shop",
+      "position": [0.5, 0, -4.5],
+      "rotationY": 0.08,
+      "wallColor": "#FFF5E4",
+      "roofColor": "#9ED8F6",
+      "accentColor": "#FFAAA5"
+    },
+    {
+      "id": "stargaze-tent",
+      "name": "觀星小丘帳篷",
+      "type": "tent",
+      "position": [5.8, 1.3, -6.2],
+      "rotationY": -0.7,
+      "wallColor": "#FFFDF7",
+      "roofColor": "#D5C6F8",
+      "accentColor": "#FFE082"
+    }
+  ],
+  "npcs": [
+    {
+      "id": "npc-grandpa-proverb",
+      "name": "阿川伯",
+      "role": "路邊看熱鬧・台灣俗語與成語",
+      "subject": "國語",
+      "position": [-1.8, 0, -1.6],
+      "bodyColor": "#8D6E63",
+      "shirtColor": "#A8E6CF",
+      "hatColor": "#F7D08A",
+      "icon": "🎭",
+      "scenarioId": "proverb-theater"
+    },
+    {
+      "id": "npc-beaver-bridge",
+      "name": "木匠奇奇",
+      "role": "清溪斷橋・長度與周長推演",
+      "subject": "數學",
+      "position": [-4.0, 0, -1.2],
+      "bodyColor": "#A67C52",
+      "shirtColor": "#9ED8F6",
+      "hatColor": "#FFB7A5",
+      "icon": "🪵",
+      "scenarioId": "bridge-math"
+    },
+    {
+      "id": "npc-fox-weather",
+      "name": "觀星師星奈",
+      "role": "颱風防災與氣象小知識",
+      "subject": "自然",
+      "position": [4.4, 1.3, -5.0],
+      "bodyColor": "#F4A261",
+      "shirtColor": "#D5C6F8",
+      "hatColor": "#FFF8EE",
+      "icon": "🌀",
+      "scenarioId": "typhoon-alert"
+    },
+    {
+      "id": "npc-neighbor-review",
+      "name": "迷糊鄰居綿綿",
+      "role": "今日固定複習・費曼小老師",
+      "subject": "複習",
+      "position": [-4.5, 0, 5.2],
+      "bodyColor": "#FFF5EE",
+      "shirtColor": "#FFAAA5",
+      "hatColor": "#FFE082",
+      "icon": "💡",
+      "scenarioId": "daily-review"
+    },
+    {
+      "id": "npc-captain-pier",
+      "name": "渡輪船長",
+      "role": "微風碼頭・搭船跳島擴充",
+      "subject": "航線",
+      "position": [1.8, 0, 9.8],
+      "bodyColor": "#6C8EAD",
+      "shirtColor": "#FFFDF7",
+      "hatColor": "#FFD166",
+      "icon": "⛵",
+      "scenarioId": "island-ferry"
+    }
+  ],
+  "trees": [
+    [-9.2, 0, -1.5, 1.1],
+    [-8.5, 0, 2.2, 0.95],
+    [-7.8, 0, -5.6, 1.2],
+    [-2.5, 0, -7.8, 1.05],
+    [2.6, 0, -7.6, 1.0],
+    [8.6, 0, -1.6, 1.15],
+    [8.2, 0, 5.8, 0.9],
+    [-3.0, 0, 8.2, 0.85],
+    [6.8, 1.3, -8.2, 0.95]
+  ]
+}

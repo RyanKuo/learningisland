@@ -1,0 +1,379 @@
+{
+  "version": 1,
+  "note": "素材登錄表：規範見 設計文件/系統/動植物素材規範.md，用 node scripts/check-assets.mjs 驗證",
+  "assets": [
+    {
+      "id": "facility/harbor-wave-blocks",
+      "status": "draft",
+      "islands": ["g12", "g4"],
+      "photos": [{
+        "file": "facility/harbor-wave-blocks_1.jpg",
+        "author": "Indiana jo",
+        "license": "CC0 1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%E7%89%87%E8%BE%BA%E3%83%BB%E9%B9%BF%E9%87%8E%E6%B5%A6%E6%B5%B7%E5%B2%B8%E3%83%86%E3%83%88%E3%83%A9%E3%83%9D%E3%83%83%E3%83%88.jpeg"
+      }],
+      "kind": "facility",
+      "name": "消波塊",
+      "collision": "solid",
+      "facts": {
+        "g12": [
+          "這些消波塊用混凝土做成。海浪衝進縫隙，散成一股股小水流。",
+          "浪的力氣變小了，就能減輕海浪對港邊堤岸的衝擊。觀察時請留在步道上。"
+        ],
+        "g4": [
+          "消波塊是防波堤外側的混凝土護面。凸出的四支腳讓塊體互相扣住，堆疊後仍留有空隙。波浪遇到粗糙表面與空隙時會破碎、翻攪，部分能量就會消散，減輕波浪對堤岸的衝擊。"
+        ]
+      },
+      "sources": ["https://www.nmmba.gov.tw/cp.aspx?n=fb3cfdaac4b7ded7&s=7C6FC3E661BA5A1F"]
+    },
+    {
+      "status": "draft",
+      "id": "plant/beach-morning-glory",
+      "kind": "plant",
+      "name": "馬鞍藤",
+      "aliases": [
+        "厚藤"
+      ],
+      "sciName": "Ipomoea pes-caprae subsp. brasiliensis",
+      "origin": "native",
+      "collision": "walkable",
+      "facts": {
+        "g12": [
+          "馬鞍藤趴在沙灘上長[ㄓㄤˇ]，葉子像馬鞍，會開粉紫色的喇叭花。",
+          "它的藤爬得長[ㄔㄤˊ]長[ㄔㄤˊ]的，能把沙子抓住，不讓風吹走。"
+        ]
+      },
+      "photos": [
+        {
+          "file": "plant/beach-morning-glory_1.jpg",
+          "author": "阿橋 HQ",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E9%9E%8D%E8%97%A4_Ipomea_pes-caprae_v_brasiliensis_-%E5%8F%B0%E7%81%A3%E5%B1%8F%E6%9D%B1_Ping_Tung,_Taiwan-_(40256656584).jpg"
+        },
+        {
+          "file": "plant/beach-morning-glory_2.jpg",
+          "author": "Tiouraren (Y.-C. Tsai)",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_pes-caprae_subsp._brasiliensis_near_Potzuliao_Harbor,_Yunlin.jpg"
+        }
+      ],
+      "habitats": [
+        "sandy-beach"
+      ],
+      "islands": [
+        "g12"
+      ],
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%A6%AC%E9%9E%8D%E8%97%A4"
+      ]
+    },
+    {
+      "status": "draft",
+      "id": "plant/beach-naupaka",
+      "kind": "plant",
+      "name": "草海桐",
+      "sciName": "Scaevola taccada",
+      "origin": "native",
+      "collision": "solid",
+      "facts": {
+        "g12": [
+          "草海桐的花好特別，看起來像只開了一半！",
+          "它的葉子厚厚亮亮的，不怕海風，也不怕鹹鹹的海水。"
+        ]
+      },
+      "photos": [
+        {
+          "file": "plant/beach-naupaka_2.jpg",
+          "author": "Ping an Chang",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E8%8D%89%E6%B5%B7%E6%A1%90_Scaevola_taccada_20190526174915_06.jpg"
+        }
+      ],
+      "habitats": [
+        "coastal-shrub"
+      ],
+      "islands": [
+        "g12"
+      ],
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%8D%89%E6%B5%B7%E6%A1%90"
+      ]
+    },
+    {
+      "status": "draft",
+      "id": "plant/beach-vitex",
+      "kind": "plant",
+      "name": "蔓荊",
+      "aliases": [
+        "海埔姜",
+        "單葉蔓荊"
+      ],
+      "sciName": "Vitex rotundifolia",
+      "origin": "native",
+      "collision": "solid",
+      "facts": {
+        "g12": [
+          "蔓荊的葉子是銀綠色的，輕輕搓一搓，會聞到香香的味道。",
+          "夏天它會開一串一串紫色的小花。"
+        ]
+      },
+      "photos": [
+        {
+          "file": "plant/beach-vitex_1.jpg",
+          "author": "Hibiki Katayama",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Vitex_rotundifolia_106467951.jpg"
+        }
+      ],
+      "habitats": [
+        "sandy-beach",
+        "coastal-shrub"
+      ],
+      "islands": [
+        "g12"
+      ],
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%96%AE%E8%91%89%E8%94%93%E8%8D%8A"
+      ]
+    },
+    {
+      "status": "draft",
+      "id": "plant/spinifex",
+      "kind": "plant",
+      "name": "濱刺麥",
+      "sciName": "Spinifex littoreus",
+      "origin": "native",
+      "collision": "walkable",
+      "facts": {
+        "g12": [
+          "濱刺麥的種子長[ㄓㄤˇ]在像刺球的頭上。",
+          "刺球成熟後被風一吹，就在沙灘上滾呀滾，滾到新家。"
+        ]
+      },
+      "safety": "葉尖和刺球很尖，不要用手抓。",
+      "photos": [
+        {
+          "file": "plant/spinifex_1.jpg",
+          "author": "Dinesh Valke from Thane, India",
+          "license": "CC BY-SA 2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Spinifex_littoreus_(Burm.f.)_Merr._(8297104888).jpg"
+        }
+      ],
+      "habitats": [
+        "sandy-beach"
+      ],
+      "islands": [
+        "g12"
+      ],
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%BF%B1%E5%88%BA%E9%BA%A5"
+      ]
+    },
+    {
+      "status": "draft",
+      "id": "plant/crinum",
+      "kind": "plant",
+      "name": "文殊蘭",
+      "sciName": "Crinum asiaticum",
+      "origin": "native",
+      "collision": "solid",
+      "facts": {
+        "g12": [
+          "文殊蘭的葉子又長[ㄔㄤˊ]又寬，會開白色細細的花。",
+          "它的種子能漂在海上旅行，漂到別的海邊發芽。"
+        ]
+      },
+      "safety": "文殊蘭全身有毒，只能看，不能吃喔！",
+      "photos": [
+        {
+          "file": "plant/crinum_1.jpg",
+          "author": "David E Mead",
+          "license": "CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Crinum_lily_(Crinum_asiaticum)_flowers.jpg"
+        }
+      ],
+      "habitats": [
+        "coastal-shrub"
+      ],
+      "islands": [
+        "g12"
+      ],
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%96%87%E6%AE%8A%E8%98%AD"
+      ]
+    },
+    {
+      "status": "draft",
+      "id": "culture/tongliang-banyan",
+      "kind": "culture",
+      "name": "通樑古榕",
+      "sciName": "Ficus microcarpa",
+      "origin": "native",
+      "collision": "solid",
+      "facts": {
+        "g12": [
+          "澎湖通樑有一棵很老很老的榕樹，氣根長[ㄓㄤˇ]成好多新的樹幹。",
+          "它撐起一大片綠色的屋頂，大家都喜歡在下面乘涼。"
+        ]
+      },
+      "photos": [
+        {
+          "file": "culture/tongliang-banyan_2.jpg",
+          "author": "S8321414",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tongliang_Great_Banyan_20260923.jpg"
+        }
+      ],
+      "habitats": [
+        "village"
+      ],
+      "islands": [
+        "g12"
+      ],
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%80%9A%E6%A8%91%E5%8F%A4%E6%A6%95"
+      ]
+    },
+    {
+      "status": "draft",
+      "id": "landform/columnar-basalt",
+      "kind": "landform",
+      "name": "柱狀玄武岩",
+      "collision": "solid",
+      "facts": {
+        "g12": [
+          "火山噴出的熔岩慢慢變冷，裂成一根一根有稜角的石柱。",
+          "一根根排在一起，好像巨人的鉛筆盒！"
+        ]
+      },
+      "photos": [
+        {
+          "file": "landform/columnar-basalt_2.jpg",
+          "author": "P1340",
+          "license": "CC BY-SA 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Penghu_Basalt.jpg"
+        }
+      ],
+      "habitats": [
+        "rocky-coast"
+      ],
+      "islands": [
+        "g12"
+      ],
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E6%9F%B1%E7%8B%80%E7%8E%84%E6%AD%A6%E5%B2%A9",
+        "https://zh.wikipedia.org/wiki/%E6%BE%8E%E6%B9%96%E7%8E%84%E6%AD%A6%E5%B2%A9%E8%87%AA%E7%84%B6%E4%BF%9D%E7%95%99%E5%8D%80"
+      ]
+    },
+    {
+      "status": "draft",
+      "id": "culture/twin-heart-weir",
+      "kind": "culture",
+      "name": "雙心石滬",
+      "collision": "walkable",
+      "facts": {
+        "g12": [
+          "以前澎湖人用石頭在海邊堆出兩顆愛心形的石牆。",
+          "漲潮時魚游進來，退潮時就被留在裡面，這是古老的捉魚方法。"
+        ]
+      },
+      "photos": [
+        {
+          "file": "culture/twin-heart-weir_1.jpg",
+          "author": "WU, TIEN-HSI",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%83%E7%BE%8E%E9%9B%99%E5%BF%83%E7%9F%B3%E6%BB%AC.jpg"
+        }
+      ],
+      "habitats": [
+        "intertidal"
+      ],
+      "islands": [
+        "g12"
+      ],
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E4%B8%83%E7%BE%8E%E9%9B%99%E5%BF%83%E7%9F%B3%E6%BB%AC"
+      ]
+    },
+    {
+      "status": "draft",
+      "id": "culture/caizhai",
+      "kind": "culture",
+      "name": "菜宅",
+      "collision": "solid",
+      "facts": {
+        "g12": [
+          "澎湖冬天的風很強，大家用珊瑚石堆成矮牆，圍住菜園。",
+          "有石牆擋風，菜才不會被吹壞。"
+        ]
+      },
+      "photos": [
+        {
+          "file": "culture/caizhai_2.jpg",
+          "author": "舟集 Boattoad",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E8%B2%9D%E8%8F%9C%E5%AE%85_Caizhai_in_Jibei_02.jpg"
+        }
+      ],
+      "habitats": [
+        "farmland"
+      ],
+      "islands": [
+        "g12"
+      ],
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%8F%9C%E5%AE%85"
+      ]
+    },
+    {
+      "status": "draft",
+      "id": "facility/wind-turbine",
+      "kind": "facility",
+      "name": "風車（風力發電機）",
+      "collision": "solid",
+      "facts": {
+        "g12": [
+          "澎湖風很大，高高的風車轉呀轉，把風變成電。",
+          "電會沿著電線，送到大家的家裡。"
+        ]
+      },
+      "photos": [
+        {
+          "file": "facility/wind-turbine_1.jpg",
+          "author": "舟集 Boattoad",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E6%BE%8E%E6%B9%96%E9%BE%8D%E9%96%80%E9%A2%A8%E5%8A%9B%E7%99%BC%E9%9B%BB%E7%AB%99_01.jpg"
+        }
+      ],
+      "habitats": [
+        "coastal-grassland"
+      ],
+      "islands": [
+        "g12"
+      ],
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%A2%A8%E8%83%BD"
+      ]
+    },
+    {
+      "status": "draft",
+      "id": "decor/flag",
+      "kind": "decor",
+      "name": "迎風旗幟",
+      "collision": "solid",
+      "islands": [
+        "g12"
+      ]
+    },
+    {
+      "status": "draft",
+      "id": "decor/street-lamp",
+      "kind": "decor",
+      "name": "路燈（夜晚烘光試作）",
+      "collision": "solid",
+      "islands": [
+        "g12"
+      ]
+    }
+  ]
+}

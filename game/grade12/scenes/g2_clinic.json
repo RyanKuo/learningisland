@@ -1,0 +1,401 @@
+{
+  "id": "g2-clinic",
+  "title": "保健站",
+  "grade": 2,
+  "icon": "🩹",
+  "intro": {
+    "speaker": "林護理師",
+    "avatar": "👩",
+    "lines": [
+      "島上新朋友變多了，大家想有一個可以休息、詢問健康問題的地方。",
+      "保健站旁邊有海邊淺灘，但我們只從岸上學安全知識，不安排下水或玩水。"
+    ]
+  },
+  "doneToast": "🩹 小島保健站整理好了！",
+  "doneLine": "保健站和岸上的安全告示都準備好了。記得不舒服時要找可信任的大人幫忙。",
+  "steps": [
+    {
+      "id": "clinic-cold-care",
+      "type": "pic-choice",
+      "npc": "林護理師",
+      "avatar": "👩",
+      "codes": [
+        "健Fb-I-2",
+        "健Fb-I-1"
+      ],
+      "puzzleLabel": "照顧感冒的朋友",
+      "prompt": "小朋友覺得喉嚨不舒服、身體沒精神。哪個做法最適合先做？",
+      "options": [
+        {
+          "id": "adult-care",
+          "label": "告訴大人、休息並依照大人提醒照顧",
+          "correct": true
+        },
+        {
+          "id": "ignore",
+          "label": "不告訴任何人，繼續忙到很晚",
+          "correct": false
+        },
+        {
+          "id": "share-medicine",
+          "label": "拿別人的藥來吃",
+          "correct": false
+        }
+      ],
+      "demoHint": "先留意身體的感覺，告訴可信任的大人，一起決定怎麼照顧。",
+      "successLine": "每個人都可以留意自己的身體狀況；有不舒服時要讓大人知道。"
+    },
+    {
+      "id": "clinic-growing",
+      "type": "order-cards",
+      "npc": "林護理師",
+      "avatar": "👩",
+      "codes": [
+        "健Aa-I-1"
+      ],
+      "puzzleLabel": "看看人成長的階段",
+      "prompt": "把人生不同階段的照片依照成長順序排一排。",
+      "cards": [
+        "嬰兒",
+        "小朋友",
+        "大人"
+      ],
+      "demoHint": "從剛出生開始，再排到小朋友和大人。",
+      "successLine": "每個人都會慢慢長大，不同階段有不同的生活經驗。"
+    },
+    {
+      "id": "clinic-medicine",
+      "type": "pic-choice",
+      "npc": "藥師阿伯",
+      "avatar": "👴",
+      "codes": [
+        "健Bb-I-1"
+      ],
+      "puzzleLabel": "安全使用藥物",
+      "prompt": "桌上有一包藥。小朋友要怎麼做才安全？",
+      "options": [
+        {
+          "id": "ask",
+          "label": "先問大人，照大人和醫療人員的指示",
+          "correct": true
+        },
+        {
+          "id": "taste",
+          "label": "自己打開來試一試",
+          "correct": false
+        },
+        {
+          "id": "share",
+          "label": "把藥分給朋友吃",
+          "correct": false
+        }
+      ],
+      "demoHint": "藥物不能自己拿來吃，也不能和朋友分享；請大人協助。",
+      "successLine": "藥物要由大人和醫療人員協助使用，不能自己試吃。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "有一顆藥看起來好像糖果。小朋友可以自己吃嗎？",
+          "options": [
+            {
+              "id": "a",
+              "label": "不可以，要先問大人",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "可以，看起來很好吃",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "先吃一顆試試看",
+              "correct": false
+            }
+          ],
+          "demoHint": "藥師阿伯說：藥不是糖果，要由大人和[ㄏㄢˋ]醫療人員幫忙才能吃。再點點看！",
+          "successLine": "對！藥要問過大人才能吃，不能當糖果。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "感冒了，醫生開了藥。怎麼吃才對？",
+          "options": [
+            {
+              "id": "a",
+              "label": "照醫生和[ㄏㄢˋ]藥師說的時間和[ㄏㄢˋ]份量吃",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "想快點好，一次吃很多",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "覺得[˙ㄉㄜ]好一點，就把藥分給同學",
+              "correct": false
+            }
+          ],
+          "demoHint": "藥師阿伯說：藥要照醫生和[ㄏㄢˋ]藥師說的吃，吃太多反而會不舒服。再點點看！",
+          "successLine": "對！照著說明吃藥，也不能把自己的藥給別人。"
+        }
+      ]
+    },
+    {
+      "id": "clinic-shore-safety",
+      "type": "pic-choice",
+      "npc": "救生員阿浪",
+      "avatar": "👨",
+      "codes": [
+        "健Gb-I-1"
+      ],
+      "puzzleLabel": "在岸上觀察海邊",
+      "prompt": "我們今天只在海邊淺灘的岸上遠距離觀察，不下水、不玩水。看到水邊有狀況時，怎麼做比較安全？",
+      "options": [
+        {
+          "id": "shore-adult",
+          "label": "留在岸上，告訴救生員或可信任的大人",
+          "correct": true
+        },
+        {
+          "id": "enter-water",
+          "label": "自己走進水裡查看",
+          "correct": false
+        },
+        {
+          "id": "run",
+          "label": "在濕滑的岸邊跑過去",
+          "correct": false
+        }
+      ],
+      "demoHint": "安全第一：留在岸上，不自己下水，請救生員或大人協助。",
+      "successLine": "留在岸上並找大人協助，是照顧自己和別人的安全方法。"
+    },
+    {
+      "id": "clinic-move",
+      "type": "action",
+      "npc": "林護理師",
+      "avatar": "👩",
+      "codes": [
+        "健Cb-I-1"
+      ],
+      "puzzleLabel": "做做暖身動作",
+      "prompt": "在平坦、沒有障礙的地方，跟林護理師做幾個輕鬆的伸展動作。",
+      "actionLabel": "一起暖身",
+      "successLine": "活動身體前先確認環境安全，也可以讓身體保持活力。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "運動前，要先做什麼？",
+          "options": [
+            {
+              "id": "a",
+              "label": "做暖身操，動動手和[ㄏㄢˋ]腳",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "吃一大碗飯，馬上去跑",
+              "correct": false,
+              "oops": "肚子晃啊晃，跑沒兩步就說：等等，我好撐！"
+            },
+            {
+              "id": "c",
+              "label": "穿拖鞋去跑步",
+              "correct": false
+            }
+          ],
+          "demoHint": "林護理師說：先暖身，身體準備好了，運動才不容易受傷。再點點看！",
+          "successLine": "對！先暖身再運動，身體就不容易受傷。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "常常運動，身體會怎麼樣？",
+          "options": [
+            {
+              "id": "a",
+              "label": "更有力氣，晚上睡得[˙ㄉㄜ]更好",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "變成一塊石頭",
+              "correct": false,
+              "oops": "你假裝變成石頭不動……那就不是運動了啦！"
+            },
+            {
+              "id": "c",
+              "label": "一直想躺著不想動",
+              "correct": false
+            }
+          ],
+          "demoHint": "林護理師說：常常動一動，身體會變得[˙ㄉㄜ]更強壯喔。再點點看！",
+          "successLine": "對！運動讓身體更有力氣，也睡得[˙ㄉㄜ]更香。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "在哪裡跑步最安全？",
+          "options": [
+            {
+              "id": "a",
+              "label": "平平的操場",
+              "art": "track",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "車子很多的馬路",
+              "art": "road",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "溼溼滑滑的樓梯",
+              "art": "wetStairs",
+              "correct": false,
+              "oops": "在溼樓梯上跑，腳一滑，咻——變成溜滑梯了！"
+            }
+          ],
+          "demoHint": "林護理師說：跑步要找平平的、沒有車子的地方。再點點看！",
+          "successLine": "對！在平平的操場上跑，安全又開心。"
+        }
+      ]
+    },
+    {
+      "id": "clinic-environment",
+      "type": "pic-choice",
+      "npc": "林護理師",
+      "avatar": "👩",
+      "codes": [
+        "健Ca-I-1"
+      ],
+      "puzzleLabel": "整理舒適的保健站",
+      "prompt": "保健站要讓大家安心休息，哪個環境比較合適？",
+      "options": [
+        {
+          "id": "clean-air",
+          "label": "乾淨、通風、地面沒有雜物",
+          "correct": true
+        },
+        {
+          "id": "blocked",
+          "label": "窗戶關著，地上堆滿紙箱",
+          "correct": false
+        },
+        {
+          "id": "trash",
+          "label": "垃圾和食物放在一起",
+          "correct": false
+        }
+      ],
+      "demoHint": "整理乾淨、保持空氣流通，大家會比較舒服。",
+      "successLine": "環境整理好了！乾淨通風的空間有助於健康。"
+    },
+    {
+      "id": "clinic-roles",
+      "type": "pic-choice",
+      "npc": "玉蘭姨",
+      "avatar": "👩",
+      "codes": [
+        "健Db-I-1"
+      ],
+      "puzzleLabel": "每個人都能選擇工作",
+      "prompt": "保健站要有人整理工具、接待朋友和照顧植物。哪種想法最尊重每個人？",
+      "options": [
+        {
+          "id": "anyone",
+          "label": "每個人都可以依興趣選擇想做的事",
+          "correct": true
+        },
+        {
+          "id": "fixed",
+          "label": "工作只能照男生或女生分",
+          "correct": false
+        },
+        {
+          "id": "same",
+          "label": "大家都必須做同一件事",
+          "correct": false
+        }
+      ],
+      "demoHint": "喜歡和擅長的事情因人而異，不用用性別替別人決定。",
+      "successLine": "整理工具、接待朋友和照顧植物，大家都可以依興趣一起選。"
+    },
+    {
+      "id": "clinic-boundary",
+      "type": "review-card",
+      "npc": "玉蘭姨",
+      "avatar": "👩",
+      "codes": [
+        "健Db-I-2"
+      ],
+      "puzzleLabel": "一起看看提醒卡",
+      "reviewKey": "g2-body-boundary",
+      "prompt": "玉蘭姨準備了一張提醒卡，請一起看看。",
+      "successLine": "謝謝你和玉蘭姨一起看完提醒卡。"
+    },
+    {
+      "id": "clinic-reflect",
+      "type": "action",
+      "npc": "林護理師",
+      "avatar": "👩",
+      "codes": [
+        "生E-I-3"
+      ],
+      "puzzleLabel": "想想健康小習慣",
+      "prompt": "想一想今天照顧自己的方法，選一個健康小習慣，明天也繼續練習。",
+      "actionLabel": "記下健康小習慣",
+      "successLine": "把自己的做法想一想，再調整下一次的行動，就是很棒的練習。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "小鷗今天忘了喝水，下午頭暈暈的。明天可以怎麼調整？",
+          "options": [
+            {
+              "id": "a",
+              "label": "帶水壺出門，記得常常喝水",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "明天也不要喝",
+              "correct": false,
+              "oops": "小鷗的喉嚨乾到說話像沙漠在颳風！"
+            },
+            {
+              "id": "c",
+              "label": "改喝三瓶汽水",
+              "correct": false
+            }
+          ],
+          "demoHint": "林護理師說：想一想今天哪裡沒做好，明天換個做法。再點點看！",
+          "successLine": "對！發現問題，明天就調整，這就是照顧自己的好方法。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "阿福昨天太晚睡，今天上課一直打瞌睡。他可以怎麼改？",
+          "options": [
+            {
+              "id": "a",
+              "label": "今天早一點上床睡覺[ㄐㄧㄠˋ]",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "今天玩到更晚",
+              "correct": false,
+              "oops": "阿福打了一個好大的哈欠，大到可以塞進一顆蘋果！"
+            },
+            {
+              "id": "c",
+              "label": "上課直接趴著睡",
+              "correct": false
+            }
+          ],
+          "demoHint": "林護理師說：想想看，是什麼讓他想睡覺[ㄐㄧㄠˋ]？改掉那件事就好了。再點點看！",
+          "successLine": "對！看看自己哪裡做得[˙ㄉㄜ]不好，再改一改，明天就會更有精神。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "id": "g2-harbor",
+  "title": "碼頭貨倉",
+  "grade": 2,
+  "icon": "📦",
+  "intro": {
+    "speaker": "阿順船長",
+    "avatar": "⚓",
+    "lines": [
+      "補給船終於回來了！船上載了好幾百箱貨，碼頭卻沒有貨倉，箱子快被浪花濺濕了。",
+      "倉庫管理員美珍和搬運隊長阿壯需要大家一起清點、整理，讓貨物安全進倉。"
+    ]
+  },
+  "doneToast": "📦 碼頭貨倉落成！",
+  "doneLine": "貨物都整理好了，補給船也能定期靠岸。謝謝你和大家一起完成貨倉！",
+  "steps": [
+    {
+      "id": "harbor-place-value",
+      "type": "scene-tool",
+      "npc": "美珍",
+      "avatar": "👩",
+      "codes": [
+        "數N-2-1"
+      ],
+      "puzzleLabel": "拼出三位數貨單",
+      "prompt": "貨單上有 {target} 箱。請用百、十、個積木拼出 {target}。",
+      "tool": {
+        "kind": "place-value",
+        "target": 352
+      },
+      "toolRange": {
+        "targetRange": [
+          121,
+          899
+        ]
+      },
+      "demoHint": "先看百位，再看十位和個位；每一種積木都可以加一個或拿掉。",
+      "successLine": "對了！{h} 個百、{t} 個十和 {o} 個一，合起來是 {target}。"
+    },
+    {
+      "id": "harbor-compare",
+      "type": "scene-tool",
+      "npc": "阿壯",
+      "avatar": "👨",
+      "codes": [
+        "數R-2-1"
+      ],
+      "puzzleLabel": "用符號比大小",
+      "prompt": "左邊貨區有 {left} 箱，右邊貨區有 {right} 箱。請在兩數之間放入「>」或「<」符號。",
+      "tool": {
+        "kind": "compare-symbol",
+        "left": 250,
+        "right": 300
+      },
+      "toolRange": {
+        "leftRange": [
+          110,
+          890
+        ],
+        "rightRange": [
+          110,
+          890
+        ]
+      },
+      "demoHint": "開口朝向比較大的數，尖尖的朝向比較小的數。先比百位數看看！",
+      "successLine": "對了！{left} {sym} {right}，開口朝向 {big}，表示 {big} 比 {small} 大。"
+    },
+    {
+      "id": "harbor-add",
+      "type": "scene-tool",
+      "npc": "美珍",
+      "avatar": "👩",
+      "codes": [
+        "數N-2-2"
+      ],
+      "puzzleLabel": "合計兩批貨物",
+      "prompt": "第一批有 {a} 箱，第二批有 {b} 箱。先幫積木進位：滿 10 個一就換成 1 個十，滿 10 個十就換成 1 個百，再讀出總數！",
+      "tool": {
+        "kind": "place-value",
+        "target": 424,
+        "addends": [
+          278,
+          146
+        ]
+      },
+      "toolRange": {
+        "aRange": [
+          145,
+          489
+        ],
+        "bRange": [
+          145,
+          489
+        ],
+        "requireDoubleCarry": true
+      },
+      "demoHint": "先點「10個一換1個十」，再點「10個十換1個百」，換完後選出總共幾箱。",
+      "successLine": "合起來是 {target} 箱！把百、十、個位整理進位好，就能看清楚總數。"
+    },
+    {
+      "id": "harbor-three-add",
+      "type": "scene-tool",
+      "npc": "阿壯",
+      "avatar": "👨",
+      "codes": [
+        "數N-2-2",
+        "數R-2-2"
+      ],
+      "puzzleLabel": "整理三箱貨物",
+      "prompt": "三箱貨物分別有 {a}、{b}、{c} 件。先數哪一箱都可以，合起來有多少件？",
+      "tool": {
+        "kind": "three-add",
+        "numbers": [
+          120,
+          80,
+          200
+        ],
+        "target": 400,
+        "choices": [
+          300,
+          400,
+          500
+        ],
+        "unit": "件"
+      },
+      "toolRange": {
+        "thirdHundreds": [
+          1,
+          4
+        ]
+      },
+      "demoHint": "把 {a}、{b} 和 {c} 放在一起數數看，也可以點「換順序排排看」，先湊出整百更好算！",
+      "successLine": "三箱合起來是 {target} 件。不管先整理哪一箱，合計都一樣。"
+    },
+    {
+      "id": "harbor-missing",
+      "type": "scene-tool",
+      "npc": "美珍",
+      "avatar": "👩",
+      "codes": [
+        "數N-2-3",
+        "數R-2-4"
+      ],
+      "puzzleLabel": "找出還缺幾箱",
+      "prompt": "貨倉要準備 {total} 箱，現在已經有 {known} 箱，還缺幾箱？",
+      "tool": {
+        "kind": "missing-addend",
+        "total": 500,
+        "known": 250,
+        "target": 250,
+        "choices": [
+          200,
+          250,
+          750
+        ],
+        "unit": "箱"
+      },
+      "toolRange": {
+        "totalRange": [
+          400,
+          800
+        ],
+        "knownRange": [
+          120,
+          450
+        ],
+        "maxBorrows": 1
+      },
+      "demoHint": "已經有的 {known} 箱加上缺少的箱數，就會到 {total}。想想 {known} 再加多少會到 {total}。",
+      "successLine": "還缺 {target} 箱，因為 {known} 加上 {target} 正好是 {total}。"
+    },
+    {
+      "id": "harbor-radicals",
+      "type": "pic-choice",
+      "npc": "美珍",
+      "avatar": "👩",
+      "codes": [
+        "國Ab-I-4"
+      ],
+      "puzzleLabel": "看部首找木料",
+      "prompt": "貨單有「木」和「米」兩類。哪一組字都帶著提示木料的部首？",
+      "options": [
+        {
+          "id": "wood",
+          "label": "木、林",
+          "correct": true
+        },
+        {
+          "id": "rice",
+          "label": "米、粉",
+          "correct": false
+        },
+        {
+          "id": "mixed",
+          "label": "木、粉",
+          "correct": false
+        }
+      ],
+      "demoHint": "看看每個字的部首。木和林都帶有「木」部，能幫忙分類木料。",
+      "successLine": "木、林都有「木」部，部首可以幫我們猜一猜字和什麼有關。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "「河」「海」「湖」都有同一個部首「氵」。它們都和[ㄏㄢˋ]什麼有關？",
+          "options": [
+            {
+              "id": "a",
+              "label": "水",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "樹木",
+              "correct": false,
+              "oops": "樹木搖搖頭：我是「木」部的，這三個字都溼答答的喔！"
+            },
+            {
+              "id": "c",
+              "label": "嘴巴",
+              "correct": false
+            }
+          ],
+          "demoHint": "美珍說：「氵」叫三點水，是從「水」變來的。再點點看！",
+          "successLine": "對！有「氵」的字，常常和[ㄏㄢˋ]水有關。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "「說」「話」「請」都有「言」部，它們都和[ㄏㄢˋ]什麼有關？",
+          "options": [
+            {
+              "id": "a",
+              "label": "說話",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "吃東西",
+              "correct": false,
+              "oops": "吃東西的字常常有「口」或「食」喔！"
+            },
+            {
+              "id": "c",
+              "label": "走路",
+              "correct": false
+            }
+          ],
+          "demoHint": "美珍說：「言」就是說話的意思。再點點看！",
+          "successLine": "對！有「言」部的字，常常和[ㄏㄢˋ]說話有關。"
+        }
+      ]
+    },
+    {
+      "id": "harbor-vocabulary",
+      "type": "pic-choice",
+      "npc": "阿壯",
+      "avatar": "👨",
+      "codes": [
+        "國Ab-I-6"
+      ],
+      "puzzleLabel": "讀懂搬運貨單",
+      "prompt": "貨單寫著「請把貨物搬進倉庫」。「搬運」在這句話裡是什麼意思？",
+      "options": [
+        {
+          "id": "move",
+          "label": "把東西移到別處",
+          "correct": true
+        },
+        {
+          "id": "paint",
+          "label": "把東西塗上顏色",
+          "correct": false
+        },
+        {
+          "id": "count",
+          "label": "把紙張折成兩半",
+          "correct": false
+        }
+      ],
+      "demoHint": "阿壯正把箱子從船邊移到倉庫，看看哪個說法和他的動作一樣。",
+      "successLine": "「搬運」就是把東西移到別處。讀懂常用詞，大家就知道下一步要做什麼。"
+    },
+    {
+      "id": "harbor-teamwork",
+      "type": "action",
+      "npc": "阿壯",
+      "avatar": "👨",
+      "codes": [
+        "生D-I-4"
+      ],
+      "puzzleLabel": "一起整理貨物",
+      "prompt": "美珍整理貨單，阿壯安排搬運，船長確認箱數。大家分工合作，把最後一批貨送進貨倉！",
+      "actionLabel": "一起搬進貨倉",
+      "successLine": "工作完成了！每個人互相幫忙，貨物很快就整理好了。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "一個箱子太重了，阿壯一個人搬不動。怎麼辦？",
+          "options": [
+            {
+              "id": "a",
+              "label": "找人一起抬，一人抬一邊",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "自己硬搬",
+              "correct": false,
+              "oops": "阿壯「嘿——咻」一聲，箱子沒動，自己倒[ㄉㄠˋ]是坐到地上了！"
+            },
+            {
+              "id": "c",
+              "label": "放著不管，回家睡覺[ㄐㄧㄠˋ]",
+              "correct": false
+            }
+          ],
+          "demoHint": "阿壯說：一個人做不到的事，大家一起來就可以！再點點看。",
+          "successLine": "對！兩個人一起抬，重重的箱子一下子就搬好了。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "整理貨倉時，美珍寫貨單、阿壯搬箱子。你可以幫什麼忙？",
+          "options": [
+            {
+              "id": "a",
+              "label": "幫忙數[ㄕㄨˇ]箱子，把數字告訴美珍",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "在箱子上跳來跳去",
+              "correct": false,
+              "oops": "箱子垮下來，你坐進了一箱高麗菜裡！"
+            },
+            {
+              "id": "c",
+              "label": "把貨單拿去摺紙飛機",
+              "correct": false,
+              "oops": "紙飛機咻——飛進海裡，美珍找不到貨單了！"
+            }
+          ],
+          "demoHint": "阿壯說：看看大家在做什麼，找一件自己做得[˙ㄉㄜ]到的事來幫忙。再點點看！",
+          "successLine": "對！每個人做一點，互相幫忙，工作就更快完成。"
+        }
+      ]
+    },
+    {
+      "id": "harbor-smoke-safety",
+      "type": "pic-choice",
+      "npc": "美珍",
+      "avatar": "👩",
+      "codes": [
+        "健Bb-I-2"
+      ],
+      "puzzleLabel": "找空氣清新的休息處",
+      "prompt": "休息區有人在室內吸菸，旁邊有小朋友。大家可以怎麼做？",
+      "options": [
+        {
+          "id": "tell-adult",
+          "label": "離開煙霧處，告訴可信任的大人",
+          "correct": true
+        },
+        {
+          "id": "stay",
+          "label": "留在原地繼續休息",
+          "correct": false
+        },
+        {
+          "id": "touch",
+          "label": "拿起桌上的東西玩",
+          "correct": false
+        }
+      ],
+      "demoHint": "二手菸會影響健康。先到空氣清新的地方，再請大人協助。",
+      "successLine": "離開煙霧處並告訴大人，是照顧自己的好方法。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "碼頭旁有人在抽菸，煙一直飄過來。你可以怎麼做？",
+          "options": [
+            {
+              "id": "a",
+              "label": "走到空氣好的地方，再告訴大人",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "大口吸幾下，聞聞看",
+              "correct": false,
+              "oops": "咳咳咳！嗆得[˙ㄉㄜ]眼淚都流出來了！"
+            },
+            {
+              "id": "c",
+              "label": "站在煙旁邊等",
+              "correct": false
+            }
+          ],
+          "demoHint": "美珍說：菸的煙對身體不好，先離開，到空氣新鮮的地方。再點點看！",
+          "successLine": "對！遠離二手菸，告訴大人，保護自己的身體。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "爸爸想戒菸，你可以怎麼幫他加油？",
+          "options": [
+            {
+              "id": "a",
+              "label": "「不抽菸身體更好，我陪你去散步！」",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "幫爸爸把菸點起來",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "跟爸爸說抽菸很酷",
+              "correct": false
+            }
+          ],
+          "demoHint": "美珍說：抽菸對身體不好，戒菸很需要家人的鼓勵。再點點看！",
+          "successLine": "對！陪爸爸做別的事、幫他加油，是很棒的鼓勵。"
+        }
+      ]
+    }
+  ]
+}

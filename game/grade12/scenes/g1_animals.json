@@ -1,0 +1,304 @@
+{
+  "id": "g1-animals",
+  "title": "小動物家園",
+  "grade": 1,
+  "curriculumSource": "數D-1-1（簡單分類：同一組資料可以有不同的分類方式）：十二年國教國小課綱_Markdown版/01_一五六年級共同領域(第一及第三學習階段)/02_數學領域_課程綱要.md；數N-1-1（位值單位「個」和「十」）：同上；生C-I-1（事物特性與現象的探究）：十二年國教國小課綱_Markdown版/02_一年級專屬領域(第一學習階段)/01_生活課程_課程綱要(國小一二年級專屬).md；健Ea-I-1（生活中常見的食物與珍惜食物）：健康與體育領域課綱 MD。依 學習島_一二年級場景與學習順序.md 第四節①（Ryan 2026-11-30 同意）。自INc-Ⅱ-8 屬三年級，只做預習不出題。",
+  "intro": {
+    "speaker": "菜宅阿嬤",
+    "avatar": "👵",
+    "lines": [
+      "菜園種[ㄓㄨㄥˋ]好了！可是只吃青菜，營養不夠喔。",
+      "我從親戚家帶回幾隻小雞和小鴨！牠們都需要一個新家。",
+      "小鴨愛游泳，小雞怕羽毛弄濕。我們一起幫牠們找家吧！"
+    ]
+  },
+  "doneToast": "🎉 小動物家園完成了！",
+  "doneLine": "小鴨在池塘游泳、小雞在雞舍下蛋，小牛也長[ㄓㄤˇ]得好壯！謝謝你～",
+  "steps": [
+    {
+      "id": "animals-pond",
+      "type": "place",
+      "building": "pond",
+      "npc": "菜宅阿嬤",
+      "avatar": "👵",
+      "codes": [
+        "數D-1-1",
+        "生C-I-1"
+      ],
+      "puzzleLabel": "幫小鴨蓋鴨池",
+      "prompt": "🦆 幫小鴨蓋鴨池：小鴨愛游泳，點一個地上發亮的地方",
+      "demoHint": "再選一個發亮的地方試試看！",
+      "successLine": "小鴨噗通一聲跳下水了！"
+    },
+    {
+      "id": "animals-coop",
+      "type": "place",
+      "building": "coop",
+      "npc": "菜宅阿嬤",
+      "avatar": "👵",
+      "codes": [
+        "數D-1-1"
+      ],
+      "puzzleLabel": "幫小雞蓋雞舍",
+      "prompt": "🐔 幫小雞蓋雞舍：小雞怕濕，點一個地上發亮的地方",
+      "demoHint": "再選一個離水遠一點的發亮地方吧！",
+      "successLine": "小雞住進來了！雞舍旁邊還留了一塊小草地，那是要給誰的呢？去問問菜宅阿嬤吧！"
+    },
+    {
+      "id": "animals-cow",
+      "type": "pic-choice",
+      "npc": "菜宅阿嬤",
+      "avatar": "👵",
+      "codes": [
+        "生A-I-1"
+      ],
+      "puzzleLabel": "迎接小牛",
+      "prompt": "雞舍旁邊的小草地，是要給我寄放在親戚家的小牛住的！要接牠回來以前，我想先問問你：小牛要吃什麼、喝什麼，才能健健康康長[ㄓㄤˇ]大？",
+      "options": [
+        {
+          "id": "grass",
+          "label": "青草和乾淨的水",
+          "art": "grassWater",
+          "correct": true
+        },
+        {
+          "id": "candy",
+          "label": "糖果和汽水",
+          "art": "candy",
+          "correct": false
+        },
+        {
+          "id": "cookie",
+          "label": "餅乾和零食",
+          "art": "cookie",
+          "correct": false
+        }
+      ],
+      "demoHint": "菜宅阿嬤說：小牛和小菜苗一樣是活的生命，要吃對的食物才會長[ㄓㄤˇ]大。牛最愛吃草，也要喝乾淨的水喔！再點點看。",
+      "successLine": "答對了！你這麼會照顧，我放心把小牛接回來了！看，小牛住進雞舍旁的小草地囉。走到牠旁邊，按「🐄 牽牛散步」就能帶牠去逛逛！",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "小雞是從哪裡來的？",
+          "options": [
+            {
+              "id": "a",
+              "label": "從蛋裡孵出來",
+              "correct": true,
+              "art": "egg"
+            },
+            {
+              "id": "b",
+              "label": "從樹上長[ㄓㄤˇ]出來",
+              "art": "tree",
+              "correct": false,
+              "oops": "小雞要是長[ㄓㄤˇ]在樹上，下雨天一定變成落湯雞！"
+            },
+            {
+              "id": "c",
+              "label": "從菜園裡種[ㄓㄨㄥˋ]出來",
+              "art": "garden",
+              "correct": false
+            }
+          ],
+          "demoHint": "菜宅阿嬤說：母雞會坐在蛋上面，把蛋孵得[˙ㄉㄜ]暖暖的。再點點看！",
+          "successLine": "對！母雞孵蛋，小雞啄破蛋殼出來，再慢慢長[ㄓㄤˇ]成大雞。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "小牛慢慢長[ㄓㄤˇ]大，最後會變成什麼？",
+          "options": [
+            {
+              "id": "a",
+              "label": "一頭大牛",
+              "correct": true,
+              "art": "cow"
+            },
+            {
+              "id": "b",
+              "label": "一隻大鴨子",
+              "correct": false,
+              "art": "duck",
+              "oops": "小牛想像自己長[ㄓㄤˇ]出翅膀：哞——呱？"
+            },
+            {
+              "id": "c",
+              "label": "一隻母雞",
+              "correct": false,
+              "art": "chicken"
+            }
+          ],
+          "demoHint": "菜宅阿嬤說：小牛是牛寶寶，長[ㄓㄤˇ]大還是牛喔。再點點看！",
+          "successLine": "對！小牛長[ㄓㄤˇ]大會變成大牛。生命會一天一天長[ㄓㄤˇ]大。"
+        }
+      ]
+    },
+    {
+      "id": "animals-feet",
+      "type": "pic-choice",
+      "npc": "菜宅阿嬤",
+      "avatar": "👵",
+      "codes": [
+        "生C-I-1"
+      ],
+      "puzzleLabel": "看看鴨子的腳",
+      "prompt": "小鴨很會游泳，小雞卻不太會。看看牠們的腳，哪一隻腳最適合在水裡划水？",
+      "options": [
+        {
+          "id": "duckfoot",
+          "label": "鴨子的腳",
+          "art": "duckfoot",
+          "correct": true
+        },
+        {
+          "id": "chickenfoot",
+          "label": "雞的腳",
+          "art": "chickenfoot",
+          "correct": false
+        },
+        {
+          "id": "cowhoof",
+          "label": "牛的腳",
+          "art": "cowhoof",
+          "correct": false
+        }
+      ],
+      "demoHint": "仔細看：鴨子的腳趾中間連著一層薄薄的皮，叫做「蹼」，像小船的槳，划水就很快！再點點看。",
+      "successLine": "答對了！鴨掌有蹼，像槳一樣好划水；雞爪的腳趾是分開的，適合在地上扒土找蟲吃。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "雞爪的腳趾分得[˙ㄉㄜ]開開的，最適合做什麼？",
+          "options": [
+            {
+              "id": "a",
+              "label": "在地上扒土找蟲吃",
+              "correct": true,
+              "art": "chickenfoot"
+            },
+            {
+              "id": "b",
+              "label": "在水裡划水",
+              "art": "swim",
+              "correct": false,
+              "oops": "小雞想學鴨子划水，結果在水裡猛拍翅膀，濺得[˙ㄉㄜ]阿嬤一身溼！"
+            },
+            {
+              "id": "c",
+              "label": "在天上飛得[˙ㄉㄜ]很遠",
+              "art": "fly",
+              "correct": false
+            }
+          ],
+          "demoHint": "菜宅阿嬤說：分開的腳趾像小耙子，可以把土扒開。再點點看！",
+          "successLine": "對！雞爪像小耙子，扒一扒就能找到藏在土裡的小蟲。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "牛的腳是硬硬的蹄，最適合做什麼？",
+          "options": [
+            {
+              "id": "a",
+              "label": "在草地和[ㄏㄢˋ]泥土上走路",
+              "correct": true,
+              "art": "cowhoof"
+            },
+            {
+              "id": "b",
+              "label": "爬到樹上",
+              "art": "climbTree",
+              "correct": false,
+              "oops": "小牛試著爬樹，抱著樹幹滑下來，屁股著地！"
+            },
+            {
+              "id": "c",
+              "label": "拿筆寫字",
+              "art": "pencil",
+              "correct": false,
+              "oops": "小牛用蹄夾筆，只畫出一個大墨點～"
+            }
+          ],
+          "demoHint": "菜宅阿嬤說：硬硬的蹄像鞋子，可以保護牛的腳。再點點看！",
+          "successLine": "對！牛蹄硬硬的，在草地和[ㄏㄢˋ]泥土上走很久也不怕。"
+        }
+      ]
+    },
+    {
+      "id": "animals-sort",
+      "type": "sort-bins",
+      "npc": "菜宅阿嬤",
+      "avatar": "👵",
+      "codes": [
+        "數D-1-1"
+      ],
+      "puzzleLabel": "動物分一分",
+      "animals": [
+        {
+          "id": "duck",
+          "label": "小鴨"
+        },
+        {
+          "id": "goose",
+          "label": "大鵝"
+        },
+        {
+          "id": "chicken",
+          "label": "小雞"
+        },
+        {
+          "id": "cow",
+          "label": "小牛"
+        }
+      ],
+      "rounds": [
+        {
+          "title": "把每隻動物拖曳到牠要去的地方：喜歡住在水邊，還是住在乾地？",
+          "bins": [
+            "💧 住水邊",
+            "🌾 住乾地"
+          ],
+          "answer": {
+            "duck": 0,
+            "goose": 0,
+            "chicken": 1,
+            "cow": 1
+          },
+          "hint": "{name}住哪裡呢？想想牠喜不喜歡下水游泳。"
+        },
+        {
+          "title": "把每隻動物拖曳到有羽毛或沒有羽毛的籃子。",
+          "bins": [
+            "有羽毛",
+            "沒有羽毛"
+          ],
+          "answer": {
+            "duck": 0,
+            "goose": 0,
+            "chicken": 0,
+            "cow": 1
+          },
+          "hint": "看看{name}的身上，是一片一片的羽毛，還是短短的毛？"
+        }
+      ],
+      "successLine": "同樣是這 4 隻動物，可以照住的地方分，也可以照有沒有羽毛分。分法不一樣，分出來的組也不一樣喔！"
+    },
+    {
+      "id": "animals-eggs",
+      "type": "egg-collect",
+      "npc": "菜宅阿嬤",
+      "avatar": "👵",
+      "codes": [
+        "數N-1-1",
+        "健Ea-I-1"
+      ],
+      "puzzleLabel": "撿雞蛋",
+      "aRange": [
+        12,
+        18
+      ],
+      "prompt": "把雞窩裡的蛋，一顆一顆拖進發亮的蛋盒。放滿 10 顆，蛋盒會蓋起來變成 1 盒；剩下的蛋，再放到旁邊的散蛋區。",
+      "demoHint": "蛋盒裡有 1 盒 10 顆，旁邊還有 {ones} 顆散蛋。10 和[ㄏㄢˋ] {ones} 合起來是 {total} 顆喔！再試一次。",
+      "successLine": "一共 {total} 顆雞蛋！菜宅阿嬤還倒了一杯小牛的新鮮牛奶給你。雞蛋、牛奶、青菜都是珍貴的食物，吃多少拿多少，不要浪費喔！"
+    }
+  ]
+}

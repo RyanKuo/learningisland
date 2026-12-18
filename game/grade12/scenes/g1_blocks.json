@@ -1,0 +1,573 @@
+{
+  "id": "g1-blocks",
+  "title": "積木小屋與玩具工坊",
+  "grade": 1,
+  "curriculumSource": "十二年國教國小課綱_Markdown版/01_一五六年級共同領域(第一及第三學習階段)/02_數學領域_課程綱要.md：數S-1-2（形體的操作：以操作活動為主。描繪、複製、拼貼、堆疊；應含平面圖形、立體形體或兩者互動之活動）。生C-I-1、生F-I-1、生C-I-2、生C-I-3、國Ab-I-3、生F-I-2、國Ac-I-1、國Ac-I-2 等 Ryan 決定一二年級分段後再加。",
+  "intro": {
+    "speaker": "石匠阿堅",
+    "avatar": "🧔",
+    "lines": [
+      "唉，補給船沒來，小朋友都沒有玩具，下雨天只能坐著發呆……",
+      "我是石匠阿堅，石頭和木頭我都會做。我這裡有一堆剩下的木頭積木，你可以幫我照著設計圖，做出新玩具嗎？"
+    ]
+  },
+  "doneToast": "🎉 玩具工坊開工了！",
+  "doneLine": "工坊做好的玩具，小朋友都搶著玩！謝謝你幫忙～",
+  "steps": [
+    {
+      "id": "blocks-rocket",
+      "type": "block-copy",
+      "npc": "石匠阿堅",
+      "avatar": "🧔",
+      "codes": [
+        "數S-1-2"
+      ],
+      "puzzleLabel": "照圖疊火箭",
+      "target": [
+        "long",
+        "cube",
+        "cylinder",
+        "triangle"
+      ],
+      "prompt": "這是小火箭的設計圖！從最下面開始，照著設計圖一塊一塊疊起來。",
+      "successLine": "疊好了！長長積木在最下面、屋頂積木在最上面，跟設計圖一模一樣，小火箭完成！",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "要疊一座穩穩的高塔，哪一塊積木放在最下面最好？",
+          "options": [
+            {
+              "id": "a",
+              "label": "平平的長積木",
+              "correct": true,
+              "art": "long"
+            },
+            {
+              "id": "b",
+              "label": "三角形屋頂積木",
+              "correct": false,
+              "art": "triangle",
+              "oops": "屋頂積木放最下面，整座塔晃來晃去，咚！倒[ㄉㄠˇ]了～"
+            },
+            {
+              "id": "c",
+              "label": "會滾的圓柱積木",
+              "correct": false,
+              "art": "cylinder",
+              "oops": "圓柱咕嚕咕嚕滾走了，阿堅追著它跑！"
+            }
+          ],
+          "demoHint": "石匠阿堅說：最下面要放平平穩穩的積木，上面才疊得[˙ㄉㄜ]高。再點點看！",
+          "successLine": "對！底下用平平穩穩的積木，塔就不會倒[ㄉㄠˇ]。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "兩塊一樣大的三角形木板，可以拼成哪一個形狀？",
+          "options": [
+            {
+              "id": "a",
+              "label": "一個正方形",
+              "art": "shapeSquare",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "一個圓形",
+              "art": "shapeCircle",
+              "correct": false,
+              "oops": "三角形尖尖的角，怎麼拼都拼不出圓圓的圓形啦！"
+            },
+            {
+              "id": "c",
+              "label": "一顆球",
+              "art": "ball",
+              "correct": false
+            }
+          ],
+          "demoHint": "石匠阿堅說：把兩塊三角形的長邊靠在一起，看看會變成什麼？再點點看！",
+          "successLine": "對！兩塊三角形拼起來，就變成一個正方形。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "設計圖上，小房子下面是一個正方形，上面是一個三角形屋頂。哪一個做法跟設計圖一樣？",
+          "options": [
+            {
+              "id": "a",
+              "label": "正方形在下面，三角形在上面",
+              "art": "houseOk",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "三角形在下面，正方形在上面",
+              "art": "houseFlip",
+              "correct": false,
+              "oops": "房子頭下腳上，好像在倒[ㄉㄠˋ]立！"
+            },
+            {
+              "id": "c",
+              "label": "只放一個正方形",
+              "art": "squareOnly",
+              "correct": false
+            }
+          ],
+          "demoHint": "石匠阿堅說：照著設計圖，從最下面開始一塊一塊放。再點點看！",
+          "successLine": "對！照著設計圖放，蓋出來的房子就一模一樣。"
+        }
+      ]
+    },
+    {
+      "id": "blocks-floor",
+      "type": "tile-fill",
+      "npc": "石匠阿堅",
+      "avatar": "🧔",
+      "codes": [
+        "數S-1-2"
+      ],
+      "puzzleLabel": "木板鋪地板",
+      "grid": [
+        4,
+        2
+      ],
+      "prompt": "工坊的地板要鋪木板！用正方形和三角形木板拼起來，每一格都要鋪滿，不能留洞喔。",
+      "successLine": "地板鋪滿了，一個洞都沒有！你用了 {sq} 塊正方形、{tri} 塊三角形。兩塊三角形可以拼成一個正方形喔！"
+    },
+    {
+      "id": "blocks-tower",
+      "type": "block-copy",
+      "npc": "石匠阿堅",
+      "avatar": "🧔",
+      "codes": [
+        "數S-1-2"
+      ],
+      "puzzleLabel": "照圖疊城堡",
+      "target": [
+        "long",
+        "cylinder",
+        "long",
+        "cube",
+        "triangle"
+      ],
+      "prompt": "小朋友想要一座高高的城堡！這張設計圖有 5 塊，從最下面開始疊，看清楚每一塊的樣子喔。",
+      "successLine": "城堡蓋好了！5 塊積木一塊都沒疊錯，小朋友排隊來玩囉！"
+    },
+    {
+      "id": "blocks-wheel",
+      "type": "pic-choice",
+      "npc": "石匠阿堅",
+      "avatar": "🧔",
+      "codes": [
+        "生C-I-1"
+      ],
+      "puzzleLabel": "會滾的輪子",
+      "prompt": "我想做一台玩具車，輪子要用哪一塊積木？推一推，會滾來滾去的才行！",
+      "options": [
+        {
+          "id": "cyl",
+          "label": "圓圓柱子",
+          "art": "block-cylinder",
+          "correct": true
+        },
+        {
+          "id": "cube",
+          "label": "方方積木",
+          "art": "block-cube",
+          "correct": false
+        },
+        {
+          "id": "tri",
+          "label": "屋頂積木",
+          "art": "block-triangle",
+          "correct": false
+        }
+      ],
+      "demoHint": "石匠阿堅把三塊積木推一推：方方的、屋頂的都卡住不動，只有圓圓的柱子躺下來會一直滾！再點點看。",
+      "successLine": "對！圓圓的柱子躺下來會滾，適合當輪子；方方的積木放著很穩，適合當車身。"
+    },
+    {
+      "id": "blocks-plan",
+      "type": "pic-choice",
+      "npc": "石匠阿堅",
+      "avatar": "🧔",
+      "codes": [
+        "生F-I-1"
+      ],
+      "puzzleLabel": "先想好再做",
+      "prompt": "小朋友想要新玩具。開始做之前，要先做什麼？",
+      "options": [
+        {
+          "id": "plan",
+          "label": "先想好要做什麼，畫一張設計圖",
+          "correct": true
+        },
+        {
+          "id": "dump",
+          "label": "把積木全部倒出來亂疊",
+          "correct": false
+        },
+        {
+          "id": "grab",
+          "label": "看別人做什麼就去搶",
+          "correct": false
+        }
+      ],
+      "demoHint": "石匠阿堅說：先想好、畫好設計圖，才知道要用哪些積木，不會做到一半不知道怎麼辦。再點點看！",
+      "successLine": "對！先想好目標、畫設計圖，一步一步照著做，玩具就能順利完成。"
+    },
+    {
+      "id": "blocks-boat",
+      "type": "pic-choice",
+      "npc": "小芸",
+      "avatar": "👧",
+      "codes": [
+        "生C-I-2",
+        "生C-I-3"
+      ],
+      "puzzleLabel": "會浮的小船",
+      "prompt": "我是手作姊姊小芸！我想做一艘能浮在水上的小船，你猜用哪一種材料試試看？",
+      "options": [
+        {
+          "id": "wood",
+          "label": "木頭",
+          "art": "wood",
+          "correct": true
+        },
+        {
+          "id": "stone",
+          "label": "石頭",
+          "art": "stone",
+          "correct": false
+        },
+        {
+          "id": "nail",
+          "label": "鐵釘",
+          "art": "nail",
+          "correct": false
+        }
+      ],
+      "demoHint": "小芸把石頭、鐵釘放進水盆，咚——都沉下去了！木頭呢？再點點看。",
+      "successLine": "木頭浮起來了！先猜一猜，再放進水裡試試看，就知道答案。這就是動手探究的方法喔！"
+    },
+    {
+      "id": "blocks-char",
+      "type": "pic-choice",
+      "npc": "小芸",
+      "avatar": "👧",
+      "codes": [
+        "國Ab-I-3"
+      ],
+      "puzzleLabel": "字積木",
+      "prompt": "字也可以像積木一樣拼起來！一個「木」旁邊再放一個「木」，會變成哪個字？",
+      "options": [
+        {
+          "id": "lin",
+          "label": "林",
+          "correct": true
+        },
+        {
+          "id": "sen",
+          "label": "森",
+          "correct": false
+        },
+        {
+          "id": "ben",
+          "label": "本",
+          "correct": false
+        }
+      ],
+      "demoHint": "小芸說：兩個木並排站，就是一片小樹「林」；三個木疊起來才是「森」喔。再點點看！",
+      "successLine": "對！木＋木＝林。很多字都是由小積木（部件）拼起來的，看懂部件就更好記。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "「日」和「月」站在一起，會變成哪個字？",
+          "options": [
+            {
+              "id": "a",
+              "label": "明",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "晶",
+              "correct": false,
+              "oops": "三個日疊在一起才是「晶」，亮到阿堅要戴墨鏡！"
+            },
+            {
+              "id": "c",
+              "label": "朋",
+              "correct": false,
+              "oops": "兩個月站在一起是「朋」，是好朋友的朋喔！"
+            }
+          ],
+          "demoHint": "小芸說：太陽和[ㄏㄢˋ]月亮都亮亮的，日＋月就是很亮的那個字。再點點看！",
+          "successLine": "對！日＋月＝明，太陽和[ㄏㄢˋ]月亮都很明亮。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "三個「木」疊在一起，會變成哪個字？",
+          "options": [
+            {
+              "id": "a",
+              "label": "森",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "林",
+              "correct": false,
+              "oops": "兩個木才是「林」，還少一棵樹喔！"
+            },
+            {
+              "id": "c",
+              "label": "本",
+              "correct": false
+            }
+          ],
+          "demoHint": "小芸說：樹越多，就越像一大片樹林。三個木是哪個字？再點點看！",
+          "successLine": "對！三個木＝森，好多好多樹的森林。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "「小」在上面、「大」在下面，合起來是哪個字？",
+          "options": [
+            {
+              "id": "a",
+              "label": "尖",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "少",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "太",
+              "correct": false,
+              "oops": "「太」是大字多一點，不是上小下大喔！"
+            }
+          ],
+          "demoHint": "小芸說：上面小小的、下面大大的，像鉛筆的筆尖。再點點看！",
+          "successLine": "對！上小下大就是「尖」，尖尖的。"
+        }
+      ]
+    },
+    {
+      "id": "blocks-retry",
+      "type": "pic-choice",
+      "npc": "小鷗",
+      "avatar": "👧",
+      "codes": [
+        "生F-I-2"
+      ],
+      "puzzleLabel": "換個方法",
+      "prompt": "我是試玩員小鷗！我疊的城堡一直倒[ㄉㄠˇ]下來……怎麼辦？",
+      "options": [
+        {
+          "id": "change",
+          "label": "把大塊的積木放下面，換個方法再試",
+          "correct": true
+        },
+        {
+          "id": "quit",
+          "label": "生氣不玩了",
+          "correct": false
+        },
+        {
+          "id": "same",
+          "label": "一直用一樣的方法疊",
+          "correct": false
+        }
+      ],
+      "demoHint": "石匠阿堅說：同一個方法一直失敗，就換一個方法試試看！大塊的放下面，會比較穩喔。",
+      "successLine": "城堡站穩了！失敗的時候，想想別的方法再試一次，常常就成功了。"
+    },
+    {
+      "id": "blocks-mark",
+      "type": "pic-choice",
+      "npc": "小鷗",
+      "avatar": "👧",
+      "codes": [
+        "國Ac-I-1"
+      ],
+      "puzzleLabel": "加上標點",
+      "prompt": "我在玩具說明卡上寫：「你想一起玩城堡嗎＿」最後要放哪一個標點符號？",
+      "options": [
+        {
+          "id": "q",
+          "label": "？（問號）",
+          "correct": true
+        },
+        {
+          "id": "p",
+          "label": "。（句號）",
+          "correct": false
+        },
+        {
+          "id": "e",
+          "label": "！（驚嘆號）",
+          "correct": false
+        }
+      ],
+      "demoHint": "小鷗說：這句話是在問別人，問問題的句子，後面要放問號「？」喔！",
+      "successLine": "對！問問題用問號「？」，說完一件事用句號「。」，很驚訝、很開心用驚嘆號「！」。"
+    },
+    {
+      "id": "blocks-card",
+      "type": "sentence-build",
+      "npc": "小鷗",
+      "avatar": "👧",
+      "codes": [
+        "國Ac-I-2"
+      ],
+      "puzzleLabel": "寫說明卡",
+      "prompt": "幫每個玩具寫一張說明卡：點詞卡，拼出一句完整的話。",
+      "template": "這是{0}，它可以{1}。",
+      "slots": [
+        [
+          "小火箭",
+          "城堡",
+          "玩具車"
+        ],
+        [
+          "飛上天",
+          "讓小兵住",
+          "在地上跑"
+        ]
+      ],
+      "successLine": "「{sentence}」說明卡寫好了！一句話把東西說清楚，最後加上句號。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "哪一句是完整的一句話？",
+          "options": [
+            {
+              "id": "a",
+              "label": "「小火箭飛上天。」",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "「小火箭。」",
+              "correct": false,
+              "oops": "小火箭等了好久：然後呢？我要做什麼呀？"
+            },
+            {
+              "id": "c",
+              "label": "「飛上天。」",
+              "correct": false,
+              "oops": "誰飛上天？大家抬頭找了半天都找不到！"
+            }
+          ],
+          "demoHint": "小鷗說：一句完整的話，要說出「誰」和[ㄏㄢˋ]「做什麼」。再點點看！",
+          "successLine": "對！「小火箭」是誰，「飛上天」是做什麼，合起來就是完整的一句話。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "把詞卡「城堡」「很」「高」排成通順的句子，哪一個是對的？",
+          "options": [
+            {
+              "id": "a",
+              "label": "城堡很高。",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "很高城堡。",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "高很城堡。",
+              "correct": false,
+              "oops": "唸起來舌頭都打結了！"
+            }
+          ],
+          "demoHint": "小鷗說：先說「誰」，再說它「怎麼樣」。再點點看！",
+          "successLine": "對！「城堡很高。」先說是什麼，再說它怎麼樣，最後加句號。"
+        }
+      ]
+    },
+    {
+      "id": "drill-quake-where",
+      "type": "pic-choice",
+      "npc": "石匠阿堅",
+      "avatar": "🧔",
+      "codes": [],
+      "addedLater": true,
+      "puzzleLabel": "地震演練：躲哪裡",
+      "prompt": "今天工坊來做地震演練！假裝地板開始搖晃了，架子上的積木喀啦喀啦響。你要先去哪裡？",
+      "options": [
+        {
+          "id": "table",
+          "label": "躲到堅固的大桌子下面",
+          "correct": true
+        },
+        {
+          "id": "run",
+          "label": "馬上往門外跑",
+          "correct": false,
+          "oops": "石匠阿堅假裝邊跑邊搖，差點撞到門框：「哎呀，搖晃的時候跑，反而容易跌倒！」"
+        },
+        {
+          "id": "shelf",
+          "label": "站到積木架旁邊",
+          "correct": false,
+          "oops": "一塊積木「咚」地掉下來，落在阿堅腳邊。「架子上的東西會掉下來喔！」"
+        }
+      ],
+      "demoHint": "石匠阿堅說：搖晃的時候不要跑，離開會掉東西的架子和窗戶，躲到穩穩的桌子下面。再點點看！",
+      "successLine": "對！先躲到堅固的桌子下面，離架子和窗戶遠一點。"
+    },
+    {
+      "id": "drill-quake-steps",
+      "type": "order-cards",
+      "npc": "石匠阿堅",
+      "avatar": "🧔",
+      "codes": [],
+      "addedLater": true,
+      "puzzleLabel": "地震演練：三個動作",
+      "prompt": "地震來的時候，有三個保護自己的動作，最後要等大人說可以了再走。照順序點一點！",
+      "cards": [
+        "趴下",
+        "掩護頭和脖子",
+        "抓住桌腳穩住",
+        "等大人說可以再走"
+      ],
+      "demoHint": "石匠阿堅說：「{prev}」做完以後，第 {next} 個動作是什麼呢？",
+      "successLine": "{seq}。搖晃停下來了。剛剛有點害怕、有點緊張，現在躲好了，就安心了。"
+    },
+    {
+      "id": "drill-quake-after",
+      "type": "pic-choice",
+      "npc": "石匠阿堅",
+      "avatar": "🧔",
+      "codes": [],
+      "addedLater": true,
+      "puzzleLabel": "地震演練：搖完以後",
+      "prompt": "搖晃停了！你從桌子下面看出去。接下來要怎麼做？",
+      "options": [
+        {
+          "id": "adult",
+          "label": "先待著，聽石匠阿堅說怎麼走",
+          "correct": true
+        },
+        {
+          "id": "bag",
+          "label": "先回去拿書包和玩具",
+          "correct": false,
+          "oops": "石匠阿堅搖搖頭笑：「東西可以等，人比東西重要喔！」"
+        },
+        {
+          "id": "alone",
+          "label": "自己一個人跑回家",
+          "correct": false,
+          "oops": "阿堅說：「你跑走了，我會找不到你，好擔心呢！」"
+        }
+      ],
+      "demoHint": "石匠阿堅說：搖完先不要亂跑，也不要拿東西，聽身邊的大人說怎麼走。再點點看！",
+      "successLine": "演練完成！我們一起慢慢走到外面的空地。回家也可以和家人說說：家裡地震時要躲在哪裡？"
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "version": "1.0.0",
+  "gradeRange": [
+    1,
+    2
+  ],
+  "note": "一二年級島任務關聯圖：一年級 7 個小工程全部完成後，舉辦「升二年級小慶典」並解鎖二年級段。",
+  "quests": [
+    {
+      "id": "g1-sprout",
+      "grade": 1,
+      "kind": "scene",
+      "name": "小菜苗與數數家園",
+      "icon": "🌱",
+      "sceneFile": "g1_sprout.json",
+      "requires": [],
+      "npcs": [
+        "菜宅阿嬤",
+        "小鷗"
+      ],
+      "problem": "小菜苗口渴了，需要澆水、數種子、分類和做名牌",
+      "knowledge": [
+        "生A-I-1",
+        "生A-I-2",
+        "生B-I-1",
+        "數N-1-1",
+        "數D-1-1",
+        "數N-1-5",
+        "數S-1-1",
+        "國Aa-I-1",
+        "國Aa-I-3",
+        "國Aa-I-5"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g1-animals",
+      "grade": 1,
+      "kind": "scene",
+      "name": "小動物家園",
+      "icon": "🐣",
+      "sceneFile": "g1_animals.json",
+      "requires": [
+        "g1-sprout"
+      ],
+      "npcs": [
+        "菜宅阿嬤"
+      ],
+      "problem": "小牛、小雞、小鴨需要新家：鴨池靠水、雞舍放乾地；撿雞蛋、珍惜食物",
+      "knowledge": [
+        "數D-1-1",
+        "生C-I-1",
+        "數N-1-1",
+        "健Ea-I-1",
+        "生A-I-1"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g1-shop",
+      "grade": 1,
+      "kind": "scene",
+      "name": "小村柑仔店",
+      "icon": "🏪",
+      "sceneFile": "g1_shop.json",
+      "requires": [
+        "g1-sprout"
+      ],
+      "npcs": [
+        "春花嬤",
+        "阿明",
+        "阿雪姨"
+      ],
+      "problem": "柑仔店要開張，需要練習合十加減與台幣錢幣找錢",
+      "knowledge": [
+        "數N-1-2",
+        "數N-1-3",
+        "數N-1-4",
+        "數R-1-1",
+        "數R-1-2",
+        "國Ca-I-1",
+        "國Aa-I-4",
+        "國Ab-I-5",
+        "生E-I-4",
+        "健Ea-I-2",
+        "健Eb-I-1",
+        "國Ab-I-1"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g1-blocks",
+      "grade": 1,
+      "kind": "scene",
+      "name": "積木小屋與玩具工坊",
+      "icon": "🧱",
+      "sceneFile": "g1_blocks.json",
+      "requires": [
+        "g1-sprout"
+      ],
+      "npcs": [
+        "石匠阿堅",
+        "小芸",
+        "小鷗"
+      ],
+      "problem": "幫小鎮用立體積木和媒材做出新玩具",
+      "knowledge": [
+        "數S-1-2",
+        "生C-I-1",
+        "生F-I-1",
+        "生C-I-2",
+        "生C-I-3",
+        "國Ab-I-3",
+        "生F-I-2",
+        "國Ac-I-1",
+        "國Ac-I-2"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g1-clock",
+      "grade": 1,
+      "kind": "scene",
+      "name": "鐘塔與早睡早起村",
+      "icon": "⏰",
+      "sceneFile": "g1_clock.json",
+      "requires": [
+        "g1-sprout"
+      ],
+      "npcs": [
+        "石滬阿公",
+        "小鷗",
+        "泡泡姊姊"
+      ],
+      "problem": "大家分不清整點和半點，需要修好小鎮鐘塔",
+      "knowledge": [
+        "數N-1-6",
+        "生E-I-2",
+        "國Ba-I-1",
+        "生E-I-1",
+        "國Ab-I-2",
+        "國Aa-I-2",
+        "健Da-I-1",
+        "健Da-I-2"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g1-friends",
+      "grade": 1,
+      "kind": "scene",
+      "name": "鄰居廣場與好朋友樹",
+      "icon": "🌳",
+      "sceneFile": "g1_friends.json",
+      "requires": [
+        "g1-sprout"
+      ],
+      "npcs": [
+        "玉蘭姨",
+        "阿福",
+        "公園伯伯"
+      ],
+      "problem": "好朋友生氣或難過時，學習傾聽、安慰與安全守則",
+      "knowledge": [
+        "國Be-I-1",
+        "生D-I-1",
+        "健Fa-I-1",
+        "健Fa-I-3",
+        "生D-I-2",
+        "國Bb-I-1",
+        "生D-I-3",
+        "健Fa-I-2",
+        "健Ba-I-1",
+        "生B-I-3",
+        "國Bb-I-3",
+        "國Cb-I-1"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g1-playground",
+      "grade": 1,
+      "kind": "scene",
+      "name": "廣場溜滑梯",
+      "icon": "🎢",
+      "sceneFile": "g1_playground.json",
+      "requires": [
+        "g1-friends"
+      ],
+      "npcs": [
+        "小傑"
+      ],
+      "problem": "小傑霸佔溜滑梯，教他輪流、排隊，大家都能玩；之後可以自己去溜",
+      "knowledge": [
+        "健Fa-I-2",
+        "生D-I-3",
+        "健Ba-I-1"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g1-graduation",
+      "grade": 2,
+      "kind": "milestone",
+      "name": "升二年級小慶典",
+      "icon": "🎉",
+      "requires": [
+        "g1-sprout",
+        "g1-animals",
+        "g1-shop",
+        "g1-blocks",
+        "g1-clock",
+        "g1-friends",
+        "g1-playground"
+      ],
+      "problem": "一年級 7 個小工程全部完成！開通二年級新區域",
+      "knowledge": [],
+      "sceneFile": "g1_graduation.json",
+      "npcs": [
+        "石滬阿公",
+        "阿順船長",
+        "小鷗"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g2-harbor",
+      "grade": 2,
+      "kind": "scene",
+      "name": "碼頭貨倉",
+      "icon": "📦",
+      "sceneFile": "g2_harbor.json",
+      "requires": [
+        "g1-graduation"
+      ],
+      "npcs": [
+        "阿順船長",
+        "美珍",
+        "阿壯"
+      ],
+      "problem": "補給船帶回數百箱貨物，碼頭需要清點、整理和安全的貨倉。",
+      "knowledge": [
+        "數N-2-1",
+        "數R-2-1",
+        "數N-2-2",
+        "數R-2-2",
+        "數N-2-3",
+        "數R-2-4",
+        "國Ab-I-4",
+        "國Ab-I-6",
+        "生D-I-4",
+        "健Bb-I-2"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g2-party",
+      "grade": 2,
+      "kind": "scene",
+      "name": "菜園派對",
+      "icon": "🎈",
+      "sceneFile": "g2_party.json",
+      "requires": [
+        "g2-harbor"
+      ],
+      "npcs": [
+        "菜宅阿嬤",
+        "阿德叔",
+        "小鷗",
+        "阿蓮姊"
+      ],
+      "problem": "菜園收成很多，新鄰居還不熟悉；大家一起準備分享派對。",
+      "knowledge": [
+        "數N-2-6",
+        "數N-2-7",
+        "數N-2-9",
+        "數N-2-8",
+        "生C-I-4",
+        "國Bb-I-2",
+        "國Ad-I-3"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g2-repair",
+      "grade": 2,
+      "kind": "scene",
+      "name": "颱風後修房子",
+      "icon": "🪚",
+      "sceneFile": "g2_repair.json",
+      "requires": [
+        "g2-harbor"
+      ],
+      "npcs": [
+        "石匠阿堅",
+        "小石",
+        "紙藝阿姨"
+      ],
+      "problem": "颱風後窗框與圍籬需要修理，大家一起安全地測量、分類和製作。",
+      "knowledge": [
+        "數S-2-1",
+        "數S-2-2",
+        "數D-2-1",
+        "數N-2-11",
+        "數S-2-3",
+        "數S-2-4",
+        "健Ba-I-2",
+        "數N-2-10",
+        "生C-I-5",
+        "國Ad-I-1"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g2-post",
+      "grade": 2,
+      "kind": "scene",
+      "name": "小郵局",
+      "icon": "✉️",
+      "sceneFile": "g2_post.json",
+      "requires": [
+        "g2-harbor"
+      ],
+      "npcs": [
+        "郵差阿信",
+        "秤重站阿伯",
+        "小鷗"
+      ],
+      "problem": "郵件和包裹需要整理，居民也想知道郵差的出發時刻與送信程序。",
+      "knowledge": [
+        "數N-2-13",
+        "數N-2-14",
+        "生F-I-3",
+        "數N-2-12",
+        "數S-2-5",
+        "國Be-I-2",
+        "國Bb-I-4"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g2-clinic",
+      "grade": 2,
+      "kind": "scene",
+      "name": "保健站",
+      "icon": "🩹",
+      "sceneFile": "g2_clinic.json",
+      "requires": [
+        "g2-harbor"
+      ],
+      "npcs": [
+        "林護理師",
+        "藥師阿伯",
+        "救生員阿浪",
+        "玉蘭姨"
+      ],
+      "problem": "島上需要一處休息與健康諮詢的地方，並一起學習岸上的海邊安全。",
+      "knowledge": [
+        "健Fb-I-2",
+        "健Fb-I-1",
+        "健Aa-I-1",
+        "健Bb-I-1",
+        "健Gb-I-1",
+        "健Cb-I-1",
+        "健Ca-I-1",
+        "健Db-I-1",
+        "健Db-I-2",
+        "生E-I-3"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g2-market",
+      "grade": 2,
+      "kind": "scene",
+      "name": "週末市集",
+      "icon": "🧺",
+      "sceneFile": "g2_market.json",
+      "requires": [
+        "g2-harbor"
+      ],
+      "npcs": [
+        "阿明",
+        "春花嬤"
+      ],
+      "problem": "柑仔店門口要辦週末市集，大家一起估算貨品、使用大面額紙鈔和整理街道。",
+      "knowledge": [
+        "數N-2-4",
+        "數N-2-5",
+        "數R-2-3",
+        "國Ac-I-3",
+        "生B-I-2"
+      ],
+      "implemented": true
+    },
+    {
+      "id": "g2-birthday",
+      "grade": 2,
+      "kind": "scene",
+      "name": "島嶼生日慶典",
+      "icon": "🎂",
+      "sceneFile": "g2_birthday.json",
+      "requires": [
+        "g2-party",
+        "g2-repair",
+        "g2-post",
+        "g2-clinic",
+        "g2-market"
+      ],
+      "npcs": [
+        "石滬阿公",
+        "廟口阿公",
+        "全島鎮民"
+      ],
+      "problem": "小島滿一週年，大家整理共同回憶，也分享各自的家庭故事。",
+      "knowledge": [
+        "生A-I-3",
+        "生F-I-4",
+        "國Ad-I-2",
+        "國Cc-I-1",
+        "國Cb-I-2"
+      ],
+      "implemented": true
+    }
+  ]
+}

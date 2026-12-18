@@ -1,0 +1,32 @@
+{
+  "note": "兩島共用配件目錄（2026-12-12 Ryan：金幣在兩個島都能幫主角或小夥伴買配件；商店要賣不一樣的東西才有趣）。價格只寫級距 tier，金額在 src/engine/coinRates.ts 的 PRICE_TIERS（兩島同級同價）。islands：哪座島的店有賣（grade12＝一二年級島商店街、demo4＝四年級市集造型小舖）；買過的配件記在帳號層（learning-island-wardrobe-v1），在哪座島都能穿，所以另一座島才買得到的限定款是收集動機。audience: older＝只有四年級玩家（帳號起始島或已學過四年級課）在一二年級島商店看得到的大孩子限定款。wearer：player＝主角（engine/accessories.ts 的 makeAccessory）、companion＝外星小夥伴（engine/companion/companionAccessories.ts）。顏色一律查既有色票（engine/humanoid/palette.ts 的 CLOTH 等），不在模型裡寫死新色碼。",
+  "items": [
+    {"id": "voyager", "name": "海風領航帽", "icon": "🧢", "wearer": "player", "slot": "hat", "tier": "t180", "islands": ["grade12", "demo4"], "fact": "湊齊主角和小夥伴的同款海風領航帽，就能一起換裝。", "pair": "voyager"},
+    {"id": "c-voyager", "name": "小夥伴海風領航帽", "icon": "🧢", "wearer": "companion", "slot": "hat", "tier": "t180", "islands": ["grade12", "demo4"], "fact": "湊齊主角和小夥伴的同款海風領航帽，就能一起換裝。", "pair": "voyager"},
+    {"id": "tide", "name": "潮汐星領巾", "icon": "🧣", "wearer": "player", "slot": "neck", "tier": "t160", "islands": ["grade12", "demo4"], "fact": "湊齊主角和小夥伴的同款潮汐星領巾，就能一起換裝。", "pair": "tide"},
+    {"id": "c-tide", "name": "小夥伴潮汐星領巾", "icon": "🧣", "wearer": "companion", "slot": "neck", "tier": "t160", "islands": ["grade12", "demo4"], "fact": "湊齊主角和小夥伴的同款潮汐星領巾，就能一起換裝。", "pair": "tide"},
+    { "id": "strawhat", "name": "草帽", "icon": "👒", "wearer": "player", "slot": "hat", "tier": "t200", "islands": ["demo4", "grade12"], "fact": "夏天去田裡戴草帽，遮陽又通風。" },
+    { "id": "cap", "name": "藍色棒球帽", "icon": "🧢", "wearer": "player", "slot": "hat", "tier": "t180", "islands": ["demo4", "grade12"], "fact": "帽簷可以擋住刺眼的陽光。" },
+    { "id": "roundglasses", "name": "圓框眼鏡", "icon": "👓", "wearer": "player", "slot": "face", "tier": "t160", "islands": ["demo4", "grade12"], "fact": "戴上去好像很會讀書的樣子。" },
+    { "id": "sunglasses", "name": "太陽眼鏡", "icon": "🕶️", "wearer": "player", "slot": "face", "tier": "t180", "islands": ["demo4", "grade12"], "fact": "大太陽的時候可以保護眼睛。" },
+    { "id": "scarf", "name": "紅圍巾", "icon": "🧣", "wearer": "player", "slot": "neck", "tier": "t170", "islands": ["demo4", "grade12"], "fact": "冬天寒流來的時候最需要它。" },
+    { "id": "bow", "name": "蝴蝶結髮夾", "icon": "🎀", "wearer": "player", "slot": "hair", "tier": "t150", "islands": ["demo4", "grade12"], "fact": "粉紅色的蝴蝶結，夾在頭髮旁邊。" },
+
+    { "id": "crown", "name": "小皇冠", "icon": "👑", "wearer": "player", "slot": "hat", "tier": "t300", "islands": ["demo4"], "fact": "四年級市集限定！閃閃亮亮的，適合拍明信片。" },
+    { "id": "flowercrown", "name": "花環", "icon": "🌼", "wearer": "player", "slot": "hat", "tier": "t240", "islands": ["demo4"], "fact": "四年級市集限定！用小花編成的花環，戴起來好像春天來了。" },
+    { "id": "backpack", "name": "探險小背包", "icon": "🎒", "wearer": "player", "slot": "back", "tier": "t260", "islands": ["demo4"], "fact": "四年級市集限定！裝滿水壺和筆記本，背著去探險最方便。" },
+
+    { "id": "fisherhat", "name": "漁夫帽", "icon": "🎣", "wearer": "player", "slot": "hat", "tier": "t200", "islands": ["grade12"], "fact": "風島限定！帽簷一圈往下垂，海邊的大太陽和海風都擋得住。" },
+    { "id": "shellclip", "name": "貝殼髮夾", "icon": "🐚", "wearer": "player", "slot": "hair", "tier": "t150", "islands": ["grade12"], "fact": "風島限定！像海邊撿到的扇貝，夾在頭髮旁邊。真的貝殼要留在海邊給寄居蟹當家喔。" },
+    { "id": "sailorscarf", "name": "小船領巾", "icon": "⛵", "wearer": "player", "slot": "neck", "tier": "t170", "islands": ["grade12"], "fact": "風島限定！藍白色的水手領巾，跟碼頭的小船是一對。" },
+    { "id": "captainhat", "name": "船長帽", "icon": "⚓", "wearer": "player", "slot": "hat", "tier": "t240", "islands": ["grade12"], "audience": "older", "fact": "大孩子限定！阿順船長說：會看天氣、懂得照顧同伴的人，才戴得起船長帽。" },
+
+    { "id": "c-strawhat", "name": "小夥伴小草帽", "icon": "👒", "wearer": "companion", "slot": "hat", "tier": "t150", "islands": ["demo4", "grade12"], "fact": "迷你草帽，剛好卡在小夥伴兩排外鰓中間。" },
+    { "id": "c-bandana", "name": "小夥伴小領巾", "icon": "🧣", "wearer": "companion", "slot": "neck", "tier": "t150", "islands": ["demo4", "grade12"], "fact": "三角形的小領巾，小夥伴跑跳時會跟著晃。" },
+    { "id": "c-shellcrown", "name": "小夥伴貝殼小冠", "icon": "🐚", "wearer": "companion", "slot": "hat", "tier": "t180", "islands": ["grade12"], "fact": "風島限定！三片小貝殼排成的小冠。" },
+    { "id": "c-sailor", "name": "小夥伴水手領巾", "icon": "⛵", "wearer": "companion", "slot": "neck", "tier": "t170", "islands": ["grade12"], "fact": "風島限定！藍白水手領巾，和主角的小船領巾可以穿成一對。" },
+    { "id": "c-captain", "name": "小夥伴小船長帽", "icon": "⚓", "wearer": "companion", "slot": "hat", "tier": "t200", "islands": ["grade12"], "audience": "older", "fact": "大孩子限定！小小的船長帽，小夥伴戴起來特別神氣。" },
+    { "id": "c-leafhat", "name": "小夥伴葉子帽", "icon": "🍃", "wearer": "companion", "slot": "hat", "tier": "t180", "islands": ["demo4"], "fact": "四年級市集限定！像一片大葉子蓋在頭上，下雨也不怕。" },
+    { "id": "c-flowerscarf", "name": "小夥伴花花圍巾", "icon": "🌼", "wearer": "companion", "slot": "neck", "tier": "t170", "islands": ["demo4"], "fact": "四年級市集限定！圍巾上縫了小花，像剛從果園回來。" }
+  ]
+}

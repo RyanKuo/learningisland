@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- 學習島 App 圖示：海上的小島＋一棵樹（加到主畫面用，PNG 由 scripts/gen-app-icons.mjs 產生） -->
+  <rect width="512" height="512" fill="#7fd0e8"/>
+  <path d="M0 330 Q128 300 256 330 T512 330 V512 H0 Z" fill="#3a9fc8"/>
+  <path d="M0 372 Q128 344 256 372 T512 372 V512 H0 Z" fill="#2b86b0"/>
+  <ellipse cx="256" cy="336" rx="178" ry="52" fill="#f3dfa2"/>
+  <ellipse cx="256" cy="318" rx="150" ry="40" fill="#8ec965"/>
+  <rect x="244" y="196" width="24" height="122" rx="10" fill="#7a5233"/>
+  <circle cx="256" cy="178" r="70" fill="#4e9b3f"/>
+  <circle cx="214" cy="204" r="44" fill="#5aab48"/>
+  <circle cx="300" cy="206" r="42" fill="#5aab48"/>
+  <circle cx="392" cy="112" r="40" fill="#ffd45c"/>
+</svg>

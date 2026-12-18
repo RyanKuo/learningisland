@@ -1,0 +1,394 @@
+{
+  "note": "小鎮市集小舖（市集落成後開放）。買東西只用金幣，絕不用答題當門票；老闆的「小煩惱」以複習為主、低頻率隨機出現（trouble：每間店每天 15% 機率、整個市集一天最多 1 個（四間店都有複習題時，大約每兩天出現一次），只出已經學過的知識點，type: review）；幫忙後隨機獲得「當次馬上打折」或「下次折價券」，都存著、不會過期（coupon.percent，目前打 8 折），答錯不扣任何東西。老闆單純教新知識（chat：「💬 聽老闆聊聊」）不出題、不給折扣。所有東西都會一直回來賣，沒有限時限量。價格參考（2026-11-30 Ryan 回覆 OK）：認真收成一天大約 150～400 枚金幣、只做任務大約 100 枚（菜園、雞舍、鴨池各每 60～90 秒長一次，每次 2～6 枚，加上課程、複習）。配件和擺飾 150～300 枚，認真玩大約一天買得起一樣；水果 5～10、種子 30～40、童玩 40～60 枚。感謝折扣（2026-11-30 Ryan：幫店主解決問題就幫他打折）取代原本的通用折價券。",
+  "unlock": "market",
+  "coupon": { "percent": 20, "perOwnerPerDay": 1, "label": "感謝折扣" },
+  "trouble": { "chancePerDay": 0.15, "maxPerDay": 1 },
+  "text": {
+    "tagNear": "🏪 小鎮市集（點一下逛逛小舖）",
+    "tagNearTrouble": "🏪 小鎮市集 ❓ 今天有老闆需要幫忙（點一下逛逛小舖）",
+    "title": "🏪 小鎮市集",
+    "coins": "我的金幣：{n} 枚",
+    "coupons": "🎟️ {who}的感謝折扣 ×{n}：在這間店買東西打 {off} 折",
+    "discountPrice": "原價 {full} 枚，打 {off} 折 {p} 枚",
+    "buy": "買",
+    "owned": "已經有了",
+    "notEnough": "金幣還差 {n} 枚，再去收成或複習就有了！",
+    "bought": "買到「{name}」了！",
+    "useCoupon": "{who}：「謝謝你上次幫忙！這次打 {off} 折，便宜你 {v} 枚！」",
+    "helpBtn": "🙋 幫老闆想一想",
+    "helped": "老闆今天沒有煩惱，改天再來看看！",
+    "troubleLine": "唉呀，我有件事想不太起來……你能幫我想一想嗎？",
+    "chatBtn": "💬 聽老闆聊聊",
+    "helpThanks": "{who}：「謝謝你幫我解決問題！送你一張折價券，下次來我這裡買東西打 {off} 折，留著慢慢用！」",
+    "helpThanksNow": "{who}：「謝謝你幫我解決問題！現在買東西，馬上打 {off} 折給你！（沒買也沒關係，我幫你留著下次用）」",
+    "buyNow": "🛒 去挑東西",
+    "reviewCoins": "⭐ 複習答對，+{n} 枚金幣",
+    "helpWrong": "沒關係，再想想看！",
+    "basket": "🧺 我的水果籃",
+    "basketEmpty": "水果籃是空的，可以到水果攤買一些。",
+    "feedCow": "🐮 餵小牛",
+    "giveNpc": "🎁 送給附近的鎮民",
+    "noCow": "農場有小牛以後，就能拿水果餵牠喔！",
+    "noNpc": "附近沒有鎮民，走到鎮民旁邊再送吧！",
+    "cowAte": "小牛吃了{name}，開心地哞～了一聲！",
+    "npcThanks": "{who}：哇，是{name}耶！謝謝你，我最喜歡和朋友分享了！",
+    "wardrobe": "🎩 換造型",
+    "wear": "戴上",
+    "takeOff": "拿下來",
+    "wearing": "戴著",
+    "styleEmpty": "還沒有配件，可以到造型小舖逛逛。",
+    "seasonTag": "這個月盛產",
+    "rotateNote": "每天會換幾樣新貨，賣完的明天就回來，所有東西都會再出現。",
+    "seedBought": "放進菜園的種子包了，到菜園點一下就能種。",
+    "giftBought": "收進禮物盒了，打開禮物盒就能玩或擺在島上。",
+    "seedInSeason": "✅ 現在是種植的好季節",
+    "seedOffSeason": "⚠️ 現在種長不好，等{month}月再種",
+    "seedMonths": "種植月份：{text}",
+    "seedOwned": "菜園的種子包裡已經有了（可以一直重複種）",
+    "giftOwned": "禮物盒裡已經有了",
+    "seedLocked": "農場的菜園蓋好以後才能買種子喔！",
+    "souvenirTab": "🏡 我的紀念品",
+    "souvenirBought": "收進紀念品收藏了，到「🏡 我的紀念品」可以擺在島上。",
+    "souvenirHave": "收藏裡有 {n} 個",
+    "souvenirEmpty": "還沒有紀念品。兩座島的紀念品店買的都會收在這裡，可以擺在島上。",
+    "souvenirInfo": "共 {n} 個・這座島擺了 {here} 個・還能擺 {free} 個",
+    "souvenirPlace": "擺在面前",
+    "souvenirTake": "收起來",
+    "souvenirPlaced": "🏡 紀念品擺好了！想收起來再到「我的紀念品」。"
+  },
+  "fruitCalendar": {
+    "source": "農業部「115年臺灣水果月曆」每月代表水果：1月蓮霧、2月桔、3月香蕉、4月鳳梨、5月瓜、6月荔枝、7月芒果、8月紅龍果、9月文旦柚、10月甜柿、11月番石榴、12月釋迦（https://www.moa.gov.tw/ws.php?id=2516748）",
+    "months": { "1": "wax-apple", "2": "mandarin", "3": "banana", "4": "pineapple", "5": "watermelon", "6": "lychee", "7": "mango", "8": "pitaya", "9": "pomelo", "10": "persimmon", "11": "guava", "12": "sugar-apple" }
+  },
+  "shops": [
+    {
+      "id": "fruit",
+      "name": "大發叔的水果攤",
+      "icon": "🍉",
+      "owner": "wholesaler",
+      "ownerName": "大發叔",
+      "greeting": "來喔來喔！台灣一年四季都有好吃的水果，這個月盛產的最新鮮、也最便宜！",
+      "stock": "fruitCalendar",
+      "items": [
+        { "id": "wax-apple", "name": "蓮霧", "photo": "dex/wax-apple-1.jpg", "price": 8, "fact": "屏東的黑珍珠蓮霧很有名，冬天到春天最好吃。" },
+        { "id": "mandarin", "name": "桔子", "photo": "dex/mandarin-orange-1.jpg", "price": 6, "fact": "過年的時候常常會買桔子，象徵吉利。" },
+        { "id": "banana", "name": "香蕉", "photo": "shop/fruit-banana.jpg", "price": 5, "fact": "台灣以前出口很多香蕉，有「香蕉王國」的外號。" },
+        { "id": "pineapple", "name": "鳳梨", "photo": "shop/fruit-pineapple.jpg", "price": 10, "fact": "鳳梨的台語叫「旺來」，大家喜歡它的好兆頭。" },
+        { "id": "watermelon", "name": "西瓜", "photo": "shop/fruit-watermelon.jpg", "price": 10, "fact": "西瓜水分很多，熱天吃最消暑。" },
+        { "id": "lychee", "name": "荔枝", "photo": "shop/fruit-lychee.jpg", "price": 9, "fact": "荔枝剝開殼，裡面是白白透明的果肉。" },
+        { "id": "mango", "name": "芒果", "photo": "dex/mango-1.jpg", "price": 9, "fact": "台南和屏東的芒果夏天最好吃。" },
+        { "id": "pitaya", "name": "紅龍果", "photo": "shop/fruit-pitaya.jpg", "price": 8, "fact": "紅龍果是仙人掌家族的水果，果肉裡有好多小黑籽。" },
+        { "id": "pomelo", "name": "文旦柚", "photo": "shop/fruit-pomelo.jpg", "price": 10, "fact": "中秋節前後是文旦柚的季節，很多人家會一起吃柚子賞月。" },
+        { "id": "persimmon", "name": "甜柿", "photo": "shop/fruit-persimmon.jpg", "price": 8, "fact": "甜柿秋天成熟，脆脆甜甜的。" },
+        { "id": "guava", "name": "芭樂", "photo": "dex/guava-1.jpg", "price": 6, "fact": "芭樂又叫番石榴，維生素 C 很多。" },
+        { "id": "sugar-apple", "name": "釋迦", "photo": "shop/fruit-sugar-apple.jpg", "price": 10, "fact": "台東是釋迦的故鄉，外皮一顆一顆的很像佛陀的頭髮。" }
+      ],
+      "chat": ["台灣一年四季都有當令水果！照農業部的水果月曆：冬天有蓮霧、桔子、釋迦，春天有香蕉、鳳梨，夏天有西瓜、荔枝、芒果、紅龍果，秋天有文旦柚、甜柿、芭樂。", "這個月（{month} 月）的代表水果是{monthFruit}。當令的水果數量多、比較新鮮，價錢也比較便宜。", "水果要在對的季節、對的地方種：天氣溫暖、陽光多的南部，很適合種芒果、鳳梨。"],
+      "questions": [
+        {
+          "id": "fruit-region",
+          "type": "review",
+          "text": "大發叔：「鳳梨、芒果大多種在台灣南部，像屏東、台南。你覺得為什麼？」",
+          "options": ["南部天氣比較溫暖、陽光多，適合種這些水果", "因為南部的人比較喜歡吃水果", "因為水果不能坐車到北部"],
+          "answer": 0,
+          "explain": "各地的天氣和土地不一樣，適合種的作物也不一樣，就形成了「家鄉特產」。",
+          "codes": ["社Ab-Ⅱ-1", "社1b-Ⅱ-1"],
+          "knowledge": ["社Ab-Ⅱ-1"]
+        },
+        {
+          "id": "fruit-season-price",
+          "type": "review",
+          "text": "大發叔：「為什麼芒果在夏天特別便宜，冬天就很貴，甚至買不到？」",
+          "options": ["夏天是芒果盛產的季節，數量多，價格就比較便宜", "夏天大家都不喜歡吃芒果", "冬天的芒果比較大顆"],
+          "answer": 0,
+          "explain": "天氣和季節會影響作物收成，收成多寡又影響價格，這就是自然環境影響經濟。",
+          "codes": ["社Ab-Ⅱ-2"],
+          "knowledge": ["社Ab-Ⅱ-2"]
+        },
+        {
+          "id": "fruit-transport",
+          "type": "review",
+          "text": "大發叔：「屏東的水果要送到我們小島的市集，中間需要哪些人幫忙？」",
+          "options": ["果農、貨車司機、批發商、攤販一起分工合作", "只要果農自己就可以", "水果會自己跑到市集"],
+          "answer": 0,
+          "explain": "一顆水果從田裡到你手上，要靠很多行業分工合作，大家也因此互相需要。",
+          "codes": ["社Ad-Ⅱ-1"],
+          "knowledge": ["社Ad-Ⅱ-1"]
+        },
+        {
+          "id": "fruit-measure-word",
+          "type": "review",
+          "text": "大發叔：「來，幫我看一下價目牌！『香蕉一（　）二十元』，括號裡填哪個量詞最對？」",
+          "options": ["串", "條", "張"],
+          "answer": 0,
+          "explain": "香蕉長在一起成一串一串的，所以說「一串香蕉」。量詞要配合東西的樣子。",
+          "codes": ["國Ab-Ⅱ-9"],
+          "knowledge": ["國Ab-Ⅱ-9"]
+        },
+        {
+          "id": "fruit-polite",
+          "type": "review",
+          "text": "大發叔：「剛剛有客人問：『老闆，請問荔枝怎麼賣？』我要怎麼回答，聽起來最有禮貌？」",
+          "options": ["您好！一斤八十元，要不要先試吃一顆？", "自己看牌子啦！", "八十，快點決定。"],
+          "answer": 0,
+          "explain": "做生意和跟人說話一樣，先打招呼、清楚回答、語氣溫和，客人聽了就開心。",
+          "codes": ["國2-Ⅱ-5", "國Ac-Ⅱ-4"],
+          "knowledge": ["國Ac-Ⅱ-4"]
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "name": "小彩的造型小舖",
+      "icon": "🎀",
+      "owner": "painter",
+      "ownerName": "小彩",
+      "greeting": "歡迎光臨！帽子、眼鏡、圍巾、髮夾，戴上去馬上就有新造型，想換就換喔！",
+      "stock": "daily",
+      "dailyCount": 6,
+      "itemsNote": "2026-12-12 起造型小舖的商品由兩島共用配件目錄 public/shared/accessories.json 提供（islands 含 demo4 的項目：基本款、四年級限定款與小夥伴配件），價格級距在 src/engine/coinRates.ts 的 PRICE_TIERS；原有 9 樣價格不變。",
+      "items": [],
+      "chat": ["帽子有很多種：草帽通風，適合夏天下田；棒球帽的帽簷可以擋住刺眼的陽光。", "選配件要看天氣和場合：大太陽戴帽子、寒流來就圍上圍巾。", "我的招牌都是自己畫的，寫字前會先查字典，確定沒有寫錯字。"],
+      "questions": [
+        {
+          "id": "style-typo",
+          "type": "review",
+          "text": "小彩：「糟糕，我剛畫好的招牌寫著『新品上式』，好像有一個字寫錯了……是哪一個呢？」",
+          "options": ["「式」應該是「市」", "「新」應該是「心」", "「品」應該是「口」"],
+          "answer": 0,
+          "explain": "「上市」是開始賣的意思；「式」和「市」聲音很像，寫的時候要分清楚。",
+          "codes": ["國4-Ⅱ-4", "國6-Ⅱ-7", "國Ab-Ⅱ-1"],
+          "knowledge": ["國Ab-Ⅱ-1"]
+        },
+        {
+          "id": "style-word",
+          "type": "review",
+          "text": "小彩：「我想幫草帽寫介紹：『這頂草帽戴起來（　）又涼快』，填哪個詞最好呢？」",
+          "options": ["輕巧", "沉重", "悶熱"],
+          "answer": 0,
+          "explain": "介紹商品要選和後面「涼快」意思搭配、又說得出優點的詞，「輕巧」最合適。",
+          "codes": ["國Bc-Ⅱ-1", "國2-Ⅱ-2"],
+          "knowledge": ["國Bc-Ⅱ-1"]
+        },
+        {
+          "id": "style-punct",
+          "type": "review",
+          "text": "小彩：「我要貼公告：『今天特價（　）帽子、眼鏡、圍巾都打九折』，括號裡放哪個標點符號才對？」",
+          "options": ["冒號「：」", "問號「？」", "頓號「、」"],
+          "answer": 0,
+          "explain": "冒號用在後面要說明或列出內容的時候；帽子、眼鏡、圍巾之間才用頓號。",
+          "codes": ["國Ac-Ⅱ-1", "國6-Ⅱ-1"],
+          "knowledge": ["國Ac-Ⅱ-1"]
+        },
+        {
+          "id": "style-culture",
+          "type": "review",
+          "text": "小彩：「阿美族豐年祭的時候，大家會戴漂亮的傳統頭飾。要是看到和我們不一樣的服飾，你覺得該怎麼做呢？」",
+          "options": ["欣賞不同文化的特色，有興趣可以有禮貌地請教", "覺得奇怪就取笑", "叫別人都穿得跟我一樣"],
+          "answer": 0,
+          "explain": "各個族群有不同的節慶和服飾，欣賞並尊重不同文化，是好鎮民的態度。",
+          "codes": ["社Bc-Ⅱ-1", "社2b-Ⅱ-2"],
+          "knowledge": ["社Bc-Ⅱ-1"]
+        },
+        {
+          "id": "style-choose",
+          "type": "review",
+          "text": "小彩：「你想買新帽子，可是又想存金幣買種子……換作是你，怎麼做比較好？」",
+          "options": ["先想想哪一個比較需要，比較一下再決定", "看到什麼就全部買下來", "跟別人借金幣來買"],
+          "answer": 0,
+          "explain": "金幣有限，買東西前先想想需要和想要、比較一下再選，這就是聰明的消費。",
+          "codes": ["社Db-Ⅱ-1", "社Ad-Ⅱ-2"],
+          "knowledge": ["社Db-Ⅱ-1"]
+        }
+      ]
+    },
+    {
+      "id": "seeds",
+      "name": "阿市的種子行",
+      "icon": "🌱",
+      "owner": "manager",
+      "ownerName": "阿市",
+      "greeting": "這裡賣比較特別的種子和種苗！每一種都有它適合種的季節，看清楚再買喔。",
+      "sells": "seed",
+      "stock": "all",
+      "items": [
+        { "id": "strawberry", "name": "草莓苗", "photo": "dex/strawberry-1.jpg", "price": 40, "fact": "秋天種下，冬天到春天開白花、結紅紅的草莓。" },
+        { "id": "peanut", "name": "落花生種子", "photo": "dex/peanut-1.jpg", "price": 30, "fact": "花謝了以後，豆莢會鑽到土裡長大。" },
+        { "id": "sweet-potato", "name": "地瓜藤", "photo": "dex/sweet-potato-2.jpg", "price": 30, "fact": "剪一段藤插進土裡就會長，吃的是它的根。" },
+        { "id": "potato", "name": "馬鈴薯種薯", "photo": "dex/potato-1.jpg", "price": 30, "fact": "把帶芽眼的薯塊種下去，秋天涼了才好種。" }
+      ],
+      "chat": ["每一種作物都有適合種的季節：草莓、馬鈴薯喜歡涼爽，要等秋天再種；落花生一年可以春天、夏末各種一次。", "不當季也種得起來，只是長得比較慢、比較小。農業改良場會把各地適合種植的時間整理出來，給農民參考。", "地瓜不用種子，剪一段藤插進土裡就會長；馬鈴薯是把帶芽眼的薯塊種下去。"],
+      "questions": [
+        {
+          "id": "seeds-measure-word",
+          "type": "review",
+          "text": "阿市：「我要寫種子的價目牌：『落花生種子一（　）三十元』，括號裡填哪個量詞最合適？」",
+          "options": ["包", "條", "頭"],
+          "answer": 0,
+          "explain": "種子裝在小紙袋裡賣，所以說「一包種子」。量詞要配合東西的樣子。",
+          "codes": ["國Ab-Ⅱ-9"],
+          "knowledge": ["國Ab-Ⅱ-9"]
+        },
+        {
+          "id": "seeds-polyphone",
+          "type": "review",
+          "text": "阿市：「我寫價目牌常常卡住：『種子』和『種田』的『種』，讀音一樣嗎？」",
+          "options": ["不一樣：「種子」讀ㄓㄨㄥˇ，「種田」讀ㄓㄨㄥˋ", "一樣，都讀ㄓㄨㄥˋ", "一樣，都讀ㄓㄨㄥˇ"],
+          "answer": 0,
+          "explain": "「種」是多音字：當東西（種子、品種）讀ㄓㄨㄥˇ；當動作（種田、種菜）讀ㄓㄨㄥˋ。",
+          "codes": ["國Ab-Ⅱ-4"],
+          "knowledge": ["國Ab-Ⅱ-4"]
+        },
+        {
+          "id": "seeds-note",
+          "type": "review",
+          "text": "阿市：「我等一下要去開市集會議，想留張便條給來拿種子的阿土伯，你幫我看看哪一張寫得最清楚？」",
+          "options": ["阿土伯：您訂的番茄種子放在櫃子上，錢已經付過了。阿市 11/30", "東西在那裡。", "阿土伯，你的。"],
+          "answer": 0,
+          "explain": "便條要寫清楚給誰、什麼事、東西在哪裡，最後寫上自己的名字和日期，對方一看就懂。",
+          "codes": ["國Be-Ⅱ-2", "國6-Ⅱ-4"],
+          "knowledge": ["國Be-Ⅱ-2"]
+        },
+        {
+          "id": "seeds-climate",
+          "type": "review",
+          "text": "阿市說：「草莓喜歡涼涼的天氣。」苗栗大湖種很多草莓，最可能是因為什麼？",
+          "options": ["大湖在山邊，秋冬天氣比較涼，適合草莓生長", "大湖的人特別喜歡紅色", "草莓只能種在會下雪的地方"],
+          "answer": 0,
+          "explain": "各地的天氣和地形不一樣，適合種的作物也不同，慢慢就成了當地的特產。",
+          "codes": ["社Ab-Ⅱ-1", "社1b-Ⅱ-1"],
+          "knowledge": ["社Ab-Ⅱ-1"]
+        },
+        {
+          "id": "seeds-research",
+          "type": "review",
+          "text": "阿市：「聽說農業改良場培育出比較不容易生病的新草莓品種，你覺得這對大家有什麼好處？」",
+          "options": ["農民比較好種、收成比較穩定，我們也吃得到好吃的草莓", "以後大家都不用再吃水果了", "農民從此不用再工作了"],
+          "answer": 0,
+          "explain": "人們為了解決生活裡的問題做研究、發明新技術，讓生活和環境跟著改變。",
+          "codes": ["社Ae-Ⅱ-1"],
+          "knowledge": ["社Ae-Ⅱ-1"]
+        }
+      ]
+    },
+    {
+      "id": "gifts",
+      "name": "柑仔伯的禮品雜貨",
+      "icon": "🏪",
+      "owner": "grocer",
+      "ownerName": "柑仔伯",
+      "greeting": "童玩、小擺飾，柑仔店什麼都有！買回去可以玩，也可以擺在島上。",
+      "sells": "gift",
+      "stock": "daily",
+      "dailyCount": 4,
+      "items": [
+        { "id": "paperplane", "name": "紙飛機", "price": 40, "fact": "機翼摺得平平的，才飛得又穩又遠。" },
+        { "id": "pinwheel", "name": "小風車", "price": 60, "fact": "風吹過來就會轉，風越大轉越快。" },
+        { "id": "jianzi", "name": "毽子", "price": 50, "fact": "用腳一下一下往上踢，看誰踢得最多下。" },
+        { "id": "streetlamp", "name": "小路燈", "price": 220, "fact": "擺在島上，點它會亮起暖暖的光。" },
+        { "id": "flowerbed", "name": "小花圃", "price": 160, "fact": "種滿五顏六色小花的花圃。" },
+        { "id": "tent", "name": "草地小帳篷", "price": 280, "fact": "擺在草地上，好像在島上露營。" }
+      ],
+      "chat": ["以前的柑仔店什麼都賣一點：糖果、餅乾、文具、童玩，都放在玻璃罐和竹筐裡。", "竹蜻蜓、陀螺、毽子，都是以前小朋友自己動手做的童玩，現在也還玩得到喔！", "買東西前先想一想：這是我需要的，還是只是想要的？"],
+      "questions": [
+        {
+          "id": "gifts-radical",
+          "type": "review",
+          "text": "柑仔伯問：「毽子的「毽」是什麼部首？」",
+          "options": ["毛部", "建部", "足部"],
+          "answer": 0,
+          "explain": "毽子是用羽毛做的，所以是「毛」部；右邊的「建」提示它的讀音。部首常常和字的意思有關。",
+          "codes": ["國Ab-Ⅱ-3"],
+          "knowledge": ["國Ab-Ⅱ-3"]
+        },
+        {
+          "id": "gifts-word-class",
+          "type": "review",
+          "text": "柑仔伯：「我在價目牌上寫『小風車轉得好快。』這句話裡，哪一個是表示動作的詞？」",
+          "options": ["轉", "小", "快"],
+          "answer": 0,
+          "explain": "「轉」是動作；「小」說明風車的樣子，「快」說明轉的情形。分清楚詞的種類，句子就更好懂。",
+          "codes": ["國Ab-Ⅱ-8"],
+          "knowledge": ["國Ab-Ⅱ-8"]
+        },
+        {
+          "id": "gifts-then-now",
+          "type": "review",
+          "text": "柑仔伯說：「我小時候大家自己做竹蜻蜓、打陀螺；現在很多小朋友玩電子遊戲。」這說明了什麼？",
+          "options": ["大家的生活和遊戲方式，會隨著時代改變", "以前的小孩不喜歡玩", "現在不能再玩陀螺了"],
+          "answer": 0,
+          "explain": "社會在改變，大家生活、工作和遊戲的方式也跟著改變；老童玩現在還是可以玩喔！",
+          "codes": ["社Cc-Ⅱ-1", "社1a-Ⅱ-3"],
+          "knowledge": ["社Cc-Ⅱ-1"]
+        },
+        {
+          "id": "gifts-budget",
+          "type": "review",
+          "text": "柑仔伯：「你有 100 枚金幣，想買 60 枚的小風車，又想買 50 枚的毽子……你說，怎麼做比較好？」",
+          "options": ["兩樣加起來要 110 枚不夠，先選一樣最想要的，另一樣存夠再買", "吵著要柑仔伯兩樣都算便宜", "先跟別人借金幣兩樣都買"],
+          "answer": 0,
+          "explain": "金幣有限，要先想清楚哪一樣比較想要，做了選擇，另一樣可以存錢以後再買。",
+          "codes": ["社Da-Ⅱ-1", "社1c-Ⅱ-1"],
+          "knowledge": ["社Da-Ⅱ-1"]
+        },
+        {
+          "id": "gifts-culture",
+          "type": "review",
+          "text": "柑仔伯：「我店裡有從日本傳來的劍玉，也有大家熟悉的扯鈴。不同地方的童玩傳到台灣，你想會怎麼樣？」",
+          "options": ["大家互相學習，玩法變得更多、更有趣", "一定會吵架", "只有自己這裡的東西才可以玩"],
+          "answer": 0,
+          "explain": "不同文化接觸交流，常常帶來新玩法和新想法，也讓我們的生活更豐富。",
+          "codes": ["社Af-Ⅱ-1", "社2b-Ⅱ-2"],
+          "knowledge": ["社Af-Ⅱ-1"]
+        }
+      ]
+    },
+    {
+      "id": "souvenir",
+      "name": "小豬姊的小鎮紀念品店",
+      "icon": "🧸",
+      "owner": "banker",
+      "ownerName": "小豬姊",
+      "greeting": "工地的新房子蓋好以後，來小鎮玩的客人變多了，我就開了這間紀念品店！這些都是照小鎮的農場、市集和森林做的小擺飾，只有這裡買得到，買回去擺在哪座島都可以喔。",
+      "sells": "souvenir",
+      "stock": "all",
+      "unlockAfter": "construction",
+      "unlockNote": "2026-12-12 Ryan：「等市集好以後，再過一陣子解任務才會出現新的紀念品店」。市集落成後、工地造房子（construction，要市集＋造橋）完成才開；開店原因由小豬姊的招呼語說出來。擺放分頁（🏡 我的紀念品）不受限，禮物盒裡也有入口。",
+      "itemsNote": "2026-12-12 起紀念品店（Ryan：每座島加一間紀念品店）商品來自兩島共用紀念品目錄 public/shared/souvenirs.json（island: demo4 的項目），價格級距在 src/engine/coinRates.ts 的 PRICE_TIERS；收藏記在帳號（engine/souvenirs.ts），兩座島都能擺。",
+      "items": [],
+      "chat": ["稻草人是農夫做來嚇麻雀的，穿上舊衣服、戴頂草帽，遠遠看好像有人站在田裡。", "以前的市集，很多攤販推著木頭小推車，一邊走一邊叫賣。", "森林裡的小木屋要蓋在高一點、通風的地方，下雨才不會淹水、木頭才不容易爛。"],
+      "questions": [
+        {
+          "id": "souvenir-measure",
+          "type": "review",
+          "text": "小豬姊在寫進貨單：「稻草人擺飾三（　）」，括號裡填哪個量詞最合適？",
+          "options": ["個", "張", "條"],
+          "answer": 0,
+          "explain": "稻草人是一整個立起來的東西，用「個」；「張」用在平平的東西，「條」用在細長的東西。",
+          "codes": ["國Ab-Ⅱ-9"],
+          "knowledge": ["國Ab-Ⅱ-9"]
+        },
+        {
+          "id": "souvenir-choose",
+          "type": "review",
+          "text": "小豬姊：「你想買小木屋擺飾，可是也想留金幣買種子。怎麼做比較好？」",
+          "options": ["先想想哪個比較需要，比較以後再決定", "兩樣都先買，金幣不夠再說", "跟別人借金幣來買"],
+          "answer": 0,
+          "explain": "金幣有限，消費前先分清楚需要和想要，做了選擇，另一樣可以存錢以後再買。",
+          "codes": ["社Db-Ⅱ-1"],
+          "knowledge": ["社Db-Ⅱ-1"]
+        },
+        {
+          "id": "souvenir-place",
+          "type": "review",
+          "text": "小豬姊：「農場的稻草人、市集的推車、森林的小木屋，都和那個地方的環境、大家怎麼生活有關。」這說明了什麼？",
+          "options": ["居民的生活方式會配合當地的環境", "每個地方的東西都一模一樣", "紀念品和地方沒有關係"],
+          "answer": 0,
+          "explain": "大家會依照自己住的地方的自然環境來生活和工作，所以每個地方的特色都不一樣。",
+          "codes": ["社Ab-Ⅱ-1"],
+          "knowledge": ["社Ab-Ⅱ-1"]
+        }
+      ]
+    }
+  ]
+}

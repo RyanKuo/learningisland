@@ -1,0 +1,107 @@
+{
+  "note": "地標錨點與角色站位規則（資料化；改這裡就能調整位置，不用改程式）。座標單位是公尺，島形依種子產生，所以這裡寫的都是「相對於島上某個地點」的規則。",
+  "points": "可用的地點：hut＝福伯小屋；plaza＝廣場（沒有就跳過）；plazaOrHut＝廣場（沒有就用小屋）；clearing／clearings＝林間空地；reserve＝對岸預定地；pier＝碼頭；bridge＝橋中央；bridgeLand＝橋的東岸橋頭；bridgeWestEnd＝橋的西岸橋頭；lakeNorth＝山湖北岸；anchor＝這個場景的錨點；mountainFoot＝高山南緣西側山腳；trailhead＝登山口",
+  "anchors": {
+    "farm": { "from": "hut" },
+    "temple": { "from": "clearing", "index": 0, "fallback": { "at": "hut", "dx": -5.5, "dz": 2.5, "minCoast": 2.4, "side": "west" } },
+    "market": { "from": "clearing", "index": 1, "fallback": { "at": "plazaOrHut", "dx": 1.5, "dz": 4.5, "minCoast": 2.4, "side": "west" } },
+    "dock": { "from": "pier" },
+    "bridge": { "from": "bridge" },
+    "construction": { "from": "reserve", "index": 0, "fallback": { "at": "bridgeLand", "dx": 4.5, "dz": -2.5, "minCoast": 2.4, "side": "east" } },
+    "orchard": { "from": "reserve", "index": 1, "fallback": { "at": "bridgeLand", "dx": 5.0, "dz": 4.0, "minCoast": 2.4, "side": "east" } },
+    "reservoir": { "from": "lakeNorth", "dz": -0.6 },
+    "default": { "from": "hut" }
+  },
+  "anchorFallback": {
+    "offsets": [[0, 0], [-2.5, 1.5], [2.5, 1.5], [-2.5, -2], [2.5, -2], [-4, 0], [4, 0], [0, 3.5], [0, -3.5]],
+    "streamPad": 2.2,
+    "lakePad": 1.0,
+    "maxMountain": 0.8
+  },
+  "npc": {
+    "eastScenes": ["orchard", "construction", "reservoir"],
+    "ringSteps": 12,
+    "shuffleFirst": 8,
+    "avoid": {
+      "streamPad": 1.2,
+      "bridgeWestEndOffset": 2.1,
+      "bridgeSegPad": 2.4,
+      "bridgeEndPad": 2.6,
+      "hutPad": 2.8,
+      "buildingPad": 1.4,
+      "propPad": 1.9,
+      "colliderPad": 0.7
+    },
+    "default": {
+      "center": { "at": "anchor" },
+      "leadRings": [2.2, 3.0, 3.8, 4.8],
+      "otherRings": [2.8, 3.8, 4.8, 6.0],
+      "gaps": [3.8, 3.2, 2.6, 2.1, 1.6],
+      "minCoast": 1.8,
+      "maxMountain": 0.65,
+      "lakePad": 0.9,
+      "minRoad": 1.1
+    },
+    "scenes": {
+      "dock": {
+        "center": { "at": "anchor", "inland": 2.2 },
+        "leadRings": [1.8, 2.6, 3.4, 4.5],
+        "otherRings": [2.6, 3.6, 4.8, 6.0],
+        "minCoast": 1.05,
+        "minRoad": 0.85
+      },
+      "reservoir": {
+        "leadRings": [2.2, 3.2, 4.4, 5.6],
+        "otherRings": [3.0, 4.2, 5.4, 6.8],
+        "maxMountain": 1.15,
+        "lakePad": 0.45
+      },
+      "bridge": {
+        "minRoad": 1.6,
+        "gaps": [8, 7, 6.5, 6],
+        "minGap": 6,
+        "roles": {
+          "surveyor": [{ "type": "streamBank", "dz": [-9, 9, -7, 7, -11, 11, -5, 5, -13, 13], "off": [1.9, 2.6] }],
+          "engineer": [{ "type": "offsets", "at": "bridgeWestEnd", "dx": 2.1, "list": [[-2.5, 3.6], [-2.5, -3.6], [-4, 4.5], [-4, -4.5], [-3.2, 5.5], [-3.2, -5.5]] }],
+          "budgeter": [
+            { "type": "ring", "at": "bridgeWestEnd", "dx": -8, "dz": 0, "r": [1.5, 2.5, 3.5] },
+            { "type": "ring", "at": "bridgeWestEnd", "dx": -6, "dz": 4, "r": [1.5, 2.5] }
+          ],
+          "warden": [
+            { "type": "ring", "at": "plaza", "rPlusRadius": [1.2, 2.2] },
+            { "type": "ring", "at": "clearings", "rPlusRadius": [1.0, 2.0] },
+            { "type": "ring", "at": "hut", "r": [4.5, 6, 8] }
+          ]
+        },
+        "everyRole": [{ "type": "ring", "at": "anchor", "r": [6, 8, 10], "addIdx": [1, 1, 0] }],
+        "wide": [
+          { "type": "ring", "at": "bridgeWestEnd", "dx": -3, "dz": 0, "r": [5, 7, 9, 11, 13] },
+          { "type": "ring", "at": "anchor", "r": [12, 14, 16] }
+        ]
+      }
+    },
+    "lastResort": { "rFrom": 1.5, "rTo": 12, "rStep": 1.0, "steps": 16, "streamPad": 0.8, "minCoast": 1.2, "lakePad": 0.35, "maxMountain": 1.2 }
+  },
+  "props": {
+    "labEntrance": {
+      "footDz": 0.9,
+      "candidates": [
+        { "at": "mountainFoot", "dx": -5.2, "dz": 0 },
+        { "at": "mountainFoot", "dx": -7.0, "dz": 0.6 },
+        { "at": "mountainFoot", "dx": -3.8, "dz": 0.4 },
+        { "at": "mountainFoot", "dx": -8.5, "dz": 1.4 },
+        { "at": "trailhead", "dx": -4.5, "dz": 1.0 }
+      ],
+      "minCoast": 1.6,
+      "streamGap": 2.2,
+      "lakePad": 0.4,
+      "maxMountain": 1.35
+    },
+    "mathGuru": {
+      "offsets": [[-3.2, 1.8], [3.2, 2.0], [-2.8, -2.4], [2.8, -2.2], [-4.0, 0.4]],
+      "minCoast": 2.2,
+      "streamGap": 2.0,
+      "maxGround": 0.8
+    }
+  }
+}

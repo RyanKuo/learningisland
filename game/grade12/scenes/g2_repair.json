@@ -1,0 +1,388 @@
+{
+  "id": "g2-repair",
+  "title": "颱風後修房子",
+  "grade": 2,
+  "icon": "🪚",
+  "intro": {
+    "speaker": "石匠阿堅",
+    "avatar": "🧔",
+    "lines": [
+      "颱風過後，幾間小屋的窗框和圍籬需要修理。幸好大家都平安，現在可以慢慢整理。",
+      "我和學徒小石、紙藝阿姨想一起擴建工坊，用合適的材料修好窗戶和圍籬。"
+    ]
+  },
+  "doneToast": "🪚 修房子的小舖整理好了！",
+  "doneLine": "窗框、圍籬和紙窗花都完成了。用工具仔細量一量，修理起來更安心！",
+  "steps": [
+    {
+      "id": "repair-shapes",
+      "type": "pic-choice",
+      "npc": "石匠阿堅",
+      "avatar": "🧔",
+      "codes": [
+        "數S-2-1",
+        "數S-2-2"
+      ],
+      "puzzleLabel": "認認窗框和材料",
+      "prompt": "桌上有一片平平的方形窗花和一個立體石盒。哪個是立體物體？",
+      "options": [
+        {
+          "id": "box",
+          "label": "立體石盒",
+          "correct": true
+        },
+        {
+          "id": "paper",
+          "label": "平面的窗花",
+          "correct": false
+        },
+        {
+          "id": "line",
+          "label": "直尺上的一條線",
+          "correct": false
+        }
+      ],
+      "demoHint": "用眼睛看看、用手摸摸：哪一樣有厚度，能從不同方向看見？",
+      "successLine": "石盒有厚度，是立體物體；窗花是平面的圖形。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "哪一個是平面的圖形？",
+          "options": [
+            {
+              "id": "a",
+              "label": "畫在紙上的三角形",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "一顆皮球",
+              "correct": false,
+              "oops": "皮球滾過來說：我圓滾滾、鼓鼓的，是立體的喔！"
+            },
+            {
+              "id": "c",
+              "label": "一個紙箱",
+              "correct": false
+            }
+          ],
+          "demoHint": "石匠阿堅說：平面的圖形薄薄的，貼在紙上，沒有厚度。再點點看！",
+          "successLine": "對！畫在紙上的三角形是平面圖形；皮球和[ㄏㄢˋ]紙箱是立體的。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "哪一個東西，從哪一邊看都是圓圓的？",
+          "options": [
+            {
+              "id": "a",
+              "label": "一顆皮球",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "一塊正方體積木",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "一張圓形貼紙",
+              "correct": false,
+              "oops": "貼紙從旁邊看，薄薄的像一條線！"
+            }
+          ],
+          "demoHint": "石匠阿堅說：轉一轉、從旁邊看看，哪一個看起來都一樣圓？再點點看！",
+          "successLine": "對！皮球從哪邊看都是圓的，它是立體的球。"
+        }
+      ]
+    },
+    {
+      "id": "repair-classify",
+      "type": "pic-choice",
+      "npc": "小石",
+      "avatar": "👦",
+      "codes": [
+        "數D-2-1"
+      ],
+      "puzzleLabel": "整理修理清單",
+      "prompt": "小石把材料記下來：短石板 3 片、長石板 5 片。哪種記錄最方便大家一起查看？",
+      "options": [
+        {
+          "id": "table",
+          "label": "分成長石板、短石板兩列記錄",
+          "correct": true
+        },
+        {
+          "id": "mix",
+          "label": "全部放在同一堆，不做記號",
+          "correct": false
+        },
+        {
+          "id": "erase",
+          "label": "把清單擦掉",
+          "correct": false
+        }
+      ],
+      "demoHint": "先依照長短分類，再把每一類的數量記下來，大家就能一起查看。",
+      "successLine": "清單分好類了！把生活中的物品分類並記錄，合作時更清楚。"
+    },
+    {
+      "id": "repair-convert",
+      "type": "scene-tool",
+      "npc": "石匠阿堅",
+      "avatar": "🧔",
+      "codes": [
+        "數N-2-11"
+      ],
+      "puzzleLabel": "換算石料長度",
+      "prompt": "這根石料長 {meters} 公尺。1 公尺是 100 公分，請把 {meters} 公尺換成一樣長的公分數。",
+      "tool": {
+        "kind": "unit-convert",
+        "meters": 2
+      },
+      "toolRange": {
+        "metersRange": [
+          2,
+          6
+        ]
+      },
+      "demoHint": "每 1 公尺有 100 公分，{meters} 個 100 公分合起來是多少？",
+      "successLine": "{meters} 公尺和 {cm} 公分一樣長。量石料時也要確認單位。"
+    },
+    {
+      "id": "repair-ruler",
+      "type": "scene-tool",
+      "npc": "小石",
+      "avatar": "👦",
+      "codes": [
+        "數S-2-3"
+      ],
+      "puzzleLabel": "用直尺量石條",
+      "prompt": "把石條的一端對準 0，調整量尺到 {targetCm} 公分，再檢查刻度。",
+      "tool": {
+        "kind": "ruler",
+        "targetCm": 8,
+        "maxCm": 12
+      },
+      "toolRange": {
+        "targetCmRange": [
+          3,
+          11
+        ],
+        "maxCm": 12
+      },
+      "demoHint": "量之前先把石條的一端對準 0，再沿著刻度一格一格看。",
+      "successLine": "石條量到 {targetCm} 公分了。對準 0 再讀刻度，結果會更可靠。"
+    },
+    {
+      "id": "repair-perimeter",
+      "type": "scene-tool",
+      "npc": "石匠阿堅",
+      "avatar": "🧔",
+      "codes": [
+        "數S-2-4"
+      ],
+      "puzzleLabel": "實測窗框四邊長",
+      "prompt": "請先用直尺量出窗框的四條邊，再把四邊的長度連加起來，算出一圈有多長。",
+      "tool": {
+        "kind": "perimeter",
+        "sides": [
+          2,
+          3,
+          2,
+          3
+        ],
+        "unit": "公分"
+      },
+      "toolRange": {
+        "wRange": [
+          2,
+          6
+        ],
+        "hRange": [
+          2,
+          5
+        ]
+      },
+      "demoHint": "先把上、右、下、左四條邊都量出來，再一條一條加起來。",
+      "successLine": "四條邊加起來是 {total} 公分，這就是窗框一圈的長度。"
+    },
+    {
+      "id": "repair-fold",
+      "type": "scene-tool",
+      "npc": "紙藝阿姨",
+      "avatar": "👩",
+      "codes": [
+        "數N-2-10"
+      ],
+      "puzzleLabel": "摺出紙窗花",
+      "prompt": "用長方形紙摺半，再摺半，看看紙被分成幾個一樣大的部分。",
+      "tool": {
+        "kind": "fold",
+        "sections": 4
+      },
+      "demoHint": "每次都讓紙的兩邊對齊，摺出一半後再摺一次。",
+      "successLine": "長方形紙摺成 4 個一樣大的部分了。"
+    },
+    {
+      "id": "repair-first-aid",
+      "type": "pic-choice",
+      "npc": "石匠阿堅",
+      "avatar": "🧔",
+      "codes": [
+        "健Ba-I-2"
+      ],
+      "puzzleLabel": "石粉跑進眼睛怎麼辦",
+      "prompt": "小石覺得眼睛不舒服，可能有石粉。哪個做法比較安全？",
+      "options": [
+        {
+          "id": "adult",
+          "label": "不揉眼睛，立刻告訴大人",
+          "correct": true
+        },
+        {
+          "id": "rub",
+          "label": "用力揉一揉",
+          "correct": false
+        },
+        {
+          "id": "tool",
+          "label": "自己拿工具把石粉挑出來",
+          "correct": false
+        }
+      ],
+      "demoHint": "眼睛不舒服時先不要揉，也不要自己拿工具處理，請大人協助。",
+      "successLine": "先停下手邊工作並告訴大人，是保護眼睛的安全做法。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "小石的手指被紙割到，流了一點點血。先怎麼做？",
+          "options": [
+            {
+              "id": "a",
+              "label": "告訴大人，用乾淨的水沖一沖，再貼上膠布",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "假裝沒事，繼續做",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "在傷口上抹泥巴",
+              "correct": false,
+              "oops": "傷口大叫：我不要蓋泥巴被子，我要乾淨的膠布！"
+            }
+          ],
+          "demoHint": "石匠阿堅說：小傷口也要先清乾淨，請大人幫忙處理。再點點看！",
+          "successLine": "對！告訴大人、沖乾淨、貼好，小傷口很快就會好。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "地上有一根釘子，尖尖的朝上。怎麼做最安全？",
+          "options": [
+            {
+              "id": "a",
+              "label": "不要用手亂撿，告訴大人來處理",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "光著腳去踩踩看",
+              "correct": false,
+              "oops": "「哎喲！」單腳跳了好幾圈，還好只是想像！"
+            },
+            {
+              "id": "c",
+              "label": "撿起來當玩具",
+              "correct": false
+            }
+          ],
+          "demoHint": "石匠阿堅說：尖尖的東西很危險，交給大人處理最安全。再點點看！",
+          "successLine": "對！看到危險的東西先遠離，再告訴大人。"
+        }
+      ]
+    },
+    {
+      "id": "repair-creative",
+      "type": "action",
+      "npc": "紙藝阿姨",
+      "avatar": "👩",
+      "codes": [
+        "生C-I-5"
+      ],
+      "puzzleLabel": "做一片紙窗花",
+      "prompt": "把紙張、石框和剩下的材料搭配起來，做一片新的窗花。",
+      "actionLabel": "完成窗花",
+      "successLine": "紙窗花完成了！把材料和方法組合起來，就能做出新的作品。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "窗花的紙不夠了，只剩下舊報紙和[ㄏㄢˋ]彩色碎紙。可以怎麼做？",
+          "options": [
+            {
+              "id": "a",
+              "label": "把碎紙拼起來，做成新的彩色窗花",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "全部丟掉，什麼都不做",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "把窗戶也拆掉",
+              "correct": false,
+              "oops": "窗戶拆掉，風呼呼吹進來，紙藝阿姨的頭髮都豎起來了！"
+            }
+          ],
+          "demoHint": "紙藝阿姨說：手邊的材料組合一下，說不定能變出新東西！再點點看。",
+          "successLine": "對！把碎紙拼成新窗花，又漂亮又不浪費。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "學過「對摺再剪」，可以剪出左右一樣的兩邊。用這個方法可以做什麼？",
+          "options": [
+            {
+              "id": "a",
+              "label": "左右一樣的蝴蝶卡片",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "一張揉成一團的紙",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "一碗湯",
+              "correct": false,
+              "oops": "用剪刀剪湯？紙藝阿姨笑到剪刀都掉了！"
+            }
+          ],
+          "demoHint": "紙藝阿姨說：對摺剪出來的形狀，左邊和[ㄏㄢˋ]右邊會一模一樣。再點點看！",
+          "successLine": "對！把學過的方法用在新作品上，就能做出漂亮的蝴蝶卡片。"
+        }
+      ]
+    },
+    {
+      "id": "repair-paragraph",
+      "type": "order-cards",
+      "npc": "小石",
+      "avatar": "👦",
+      "codes": [
+        "國Ad-I-1"
+      ],
+      "puzzleLabel": "排好修理小記",
+      "prompt": "小石要把修理過程寫成一段話，請照事情發生的順序排列。",
+      "cards": [
+        "颱風過後，窗框鬆了。",
+        "石匠阿堅量好石條，小石一起修理。",
+        "大家檢查窗框，謝謝彼此幫忙。"
+      ],
+      "demoHint": "先發生的事情放前面，接著寫大家怎麼修理，最後寫結果。",
+      "successLine": "修理小記排好了！一段話可以把一件事情依順序說清楚。"
+    }
+  ]
+}

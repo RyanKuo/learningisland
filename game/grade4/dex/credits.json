@@ -1,0 +1,1583 @@
+{
+  "note": "島嶼圖鑑與望遠鏡用的照片，皆取自 Wikimedia Commons，下載 Commons 縮圖後縮到寬 480 px 以內並重新壓縮為 JPG（modified: resized）。 每種的 photos 陣列列出所有照片（第一張與舊的單張欄位相同，程式不用改也能繼續用）。",
+  "photos": {
+    "mikado-pheasant": {
+      "name": "帝雉（黑長尾雉） Syrmaticus mikado",
+      "zone": "high",
+      "file": "mikado-pheasant.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mikado_Pheasant_398.jpg",
+      "author": "Snowyowls",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "mikado-pheasant.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mikado_Pheasant_398.jpg",
+          "author": "Snowyowls",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed",
+          "crops": [
+            {
+              "x": 0.125,
+              "y": 0.27,
+              "zoom": 3.5,
+              "part": "紅色的臉",
+              "scopeFile": "mikado-pheasant-c0.jpg"
+            },
+            {
+              "x": 0.3,
+              "y": 0.47,
+              "zoom": 3,
+              "part": "翅膀上的白色條紋",
+              "scopeFile": "mikado-pheasant-c1.jpg"
+            },
+            {
+              "x": 0.63,
+              "y": 0.62,
+              "zoom": 2.2,
+              "part": "黑白相間的長尾羽",
+              "scopeFile": "mikado-pheasant-c2.jpg"
+            },
+            {
+              "x": 0.3,
+              "y": 0.76,
+              "zoom": 3,
+              "part": "灰色的腳",
+              "scopeFile": "mikado-pheasant-c3.jpg"
+            }
+          ]
+        },
+        {
+          "file": "mikado-pheasant-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Male_Mikado_Pheasant.jpg",
+          "author": "Robert tdc",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed",
+          "crops": [
+            {
+              "x": 0.25,
+              "y": 0.17,
+              "zoom": 4,
+              "part": "紅臉和眼睛",
+              "scopeFile": "mikado-pheasant-2-c0.jpg"
+            },
+            {
+              "x": 0.56,
+              "y": 0.46,
+              "zoom": 3,
+              "part": "藍黑色、會反光的羽毛",
+              "scopeFile": "mikado-pheasant-2-c1.jpg"
+            },
+            {
+              "x": 0.79,
+              "y": 0.46,
+              "zoom": 3.5,
+              "part": "白色條紋",
+              "scopeFile": "mikado-pheasant-2-c2.jpg"
+            },
+            {
+              "x": 0.62,
+              "y": 0.82,
+              "zoom": 4,
+              "part": "腳爪",
+              "scopeFile": "mikado-pheasant-2-c3.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    "formosan-black-bear": {
+      "name": "台灣黑熊 Ursus thibetanus formosanus",
+      "zone": "high",
+      "file": "formosan-black-bear.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Formosan_Black_Bear.JPG",
+      "author": "Abu0804",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "formosan-black-bear.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Formosan_Black_Bear.JPG",
+          "author": "Abu0804",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed",
+          "crops": [
+            {
+              "x": 0.45,
+              "y": 0.47,
+              "zoom": 2.5,
+              "part": "胸前的 V 字白毛",
+              "scopeFile": "formosan-black-bear-c0.jpg"
+            },
+            {
+              "x": 0.41,
+              "y": 0.41,
+              "zoom": 3.5,
+              "part": "鼻子和嘴巴",
+              "scopeFile": "formosan-black-bear-c1.jpg"
+            },
+            {
+              "x": 0.58,
+              "y": 0.11,
+              "zoom": 4,
+              "part": "圓圓的耳朵",
+              "scopeFile": "formosan-black-bear-c2.jpg"
+            },
+            {
+              "x": 0.88,
+              "y": 0.83,
+              "zoom": 4,
+              "part": "彎彎的爪子",
+              "scopeFile": "formosan-black-bear-c3.jpg"
+            }
+          ]
+        },
+        {
+          "file": "formosan-black-bear-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ursus_thibetanus_formosanus_cub_on_tree.jpg",
+          "author": "Abu0804",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed",
+          "crops": [
+            {
+              "x": 0.58,
+              "y": 0.34,
+              "zoom": 3,
+              "part": "黑黑的臉",
+              "scopeFile": "formosan-black-bear-2-c0.jpg"
+            },
+            {
+              "x": 0.45,
+              "y": 0.45,
+              "zoom": 4,
+              "part": "抓住樹枝的爪子",
+              "scopeFile": "formosan-black-bear-2-c1.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    "formosan-sambar": {
+      "name": "台灣水鹿 Rusa unicolor swinhoii",
+      "zone": "high",
+      "file": "formosan-sambar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rusa_unicolor_swinhoii_64310424.jpg",
+      "author": "呂一起 (Lu i-chi)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "formosan-sambar.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Rusa_unicolor_swinhoii_64310424.jpg",
+          "author": "呂一起 (Lu i-chi)",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "modified": "resized and recompressed",
+          "crops": [
+            {
+              "x": 0.53,
+              "y": 0.33,
+              "zoom": 4,
+              "part": "分叉的鹿角",
+              "scopeFile": "formosan-sambar-c0.jpg"
+            },
+            {
+              "x": 0.49,
+              "y": 0.44,
+              "zoom": 4,
+              "part": "頭和耳朵",
+              "scopeFile": "formosan-sambar-c1.jpg"
+            },
+            {
+              "x": 0.53,
+              "y": 0.54,
+              "zoom": 3,
+              "part": "毛茸茸的身體",
+              "scopeFile": "formosan-sambar-c2.jpg"
+            }
+          ]
+        },
+        {
+          "file": "formosan-sambar-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Rusa_unicolor_swinhoii_137292437.jpg",
+          "author": "Redbird Wu",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "modified": "resized and recompressed",
+          "crops": [
+            {
+              "x": 0.44,
+              "y": 0.5,
+              "zoom": 6,
+              "part": "頭和大耳朵",
+              "scopeFile": "formosan-sambar-2-c0.jpg"
+            },
+            {
+              "x": 0.51,
+              "y": 0.71,
+              "zoom": 5,
+              "part": "細長的腿和蹄",
+              "scopeFile": "formosan-sambar-2-c1.jpg"
+            },
+            {
+              "x": 0.51,
+              "y": 0.61,
+              "zoom": 4.5,
+              "part": "棕色的身體",
+              "scopeFile": "formosan-sambar-2-c2.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    "formosan-landlocked-salmon": {
+      "name": "櫻花鉤吻鮭 Oncorhynchus masou formosanus",
+      "zone": "high",
+      "file": "formosan-landlocked-salmon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:DSC08243_%E6%AB%BB%E8%8A%B1%E9%89%A4%E5%90%BB%E9%AE%AD%E7%9A%84%E5%84%AA%E6%B8%B8%E8%87%AA%E5%9C%A8.jpg",
+      "author": "邱文強",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "formosan-landlocked-salmon.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:DSC08243_%E6%AB%BB%E8%8A%B1%E9%89%A4%E5%90%BB%E9%AE%AD%E7%9A%84%E5%84%AA%E6%B8%B8%E8%87%AA%E5%9C%A8.jpg",
+          "author": "邱文強",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed; telescope close-ups cropped from the 1977px original",
+          "crops": [
+            {
+              "x": 0.74,
+              "y": 0.29,
+              "zoom": 4,
+              "part": "眼睛和嘴巴",
+              "scopeFile": "formosan-landlocked-salmon-c0.jpg"
+            },
+            {
+              "x": 0.6,
+              "y": 0.57,
+              "zoom": 3,
+              "part": "身上一塊塊的斑紋",
+              "scopeFile": "formosan-landlocked-salmon-c1.jpg"
+            },
+            {
+              "x": 0.26,
+              "y": 0.74,
+              "zoom": 3.5,
+              "part": "尾鰭",
+              "scopeFile": "formosan-landlocked-salmon-c2.jpg"
+            },
+            {
+              "x": 0.43,
+              "y": 0.36,
+              "zoom": 4,
+              "part": "魚鰭",
+              "scopeFile": "formosan-landlocked-salmon-c3.jpg"
+            }
+          ]
+        },
+        {
+          "file": "formosan-landlocked-salmon-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Oncorhynchus_masou_formosanus.jpg",
+          "author": "kaedium",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed",
+          "crops": [
+            {
+              "x": 0.53,
+              "y": 0.53,
+              "zoom": 2,
+              "part": "一小群魚",
+              "scopeFile": "formosan-landlocked-salmon-2-c0.jpg"
+            },
+            {
+              "x": 0.54,
+              "y": 0.45,
+              "zoom": 4.5,
+              "part": "魚頭和眼睛",
+              "scopeFile": "formosan-landlocked-salmon-2-c1.jpg"
+            },
+            {
+              "x": 0.7,
+              "y": 0.5,
+              "zoom": 4,
+              "part": "身上的小斑點",
+              "scopeFile": "formosan-landlocked-salmon-2-c2.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    "pine": {
+      "name": "台灣二葉松 Pinus taiwanensis",
+      "zone": "high",
+      "file": "pine.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pinus_taiwanensis_on_east-west_highway_Taiwan.jpg",
+      "author": "Chris Hoare",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "pine.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pinus_taiwanensis_on_east-west_highway_Taiwan.jpg",
+          "author": "Chris Hoare",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "modified": "resized and recompressed",
+          "crops": [
+            {
+              "x": 0.79,
+              "y": 0.32,
+              "zoom": 2.5,
+              "part": "一層一層的枝葉",
+              "scopeFile": "pine-c0.jpg"
+            },
+            {
+              "x": 0.7,
+              "y": 0.8,
+              "zoom": 3,
+              "part": "筆直的樹幹",
+              "scopeFile": "pine-c1.jpg"
+            },
+            {
+              "x": 0.73,
+              "y": 0.12,
+              "zoom": 3.5,
+              "part": "樹梢",
+              "scopeFile": "pine-c2.jpg"
+            }
+          ]
+        },
+        {
+          "file": "pine-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pinus_taiwanensis,_Guanwu,_Miaoli,_Taiwan_01.jpg",
+          "author": "leaf0605",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "modified": "resized and recompressed",
+          "crops": [
+            {
+              "x": 0.57,
+              "y": 0.44,
+              "zoom": 4,
+              "part": "毬果",
+              "scopeFile": "pine-2-c0.jpg"
+            },
+            {
+              "x": 0.42,
+              "y": 0.25,
+              "zoom": 3.5,
+              "part": "細長的針葉",
+              "scopeFile": "pine-2-c1.jpg"
+            },
+            {
+              "x": 0.79,
+              "y": 0.75,
+              "zoom": 4,
+              "part": "樹枝的紋路",
+              "scopeFile": "pine-2-c2.jpg"
+            },
+            {
+              "x": 0.51,
+              "y": 0.54,
+              "zoom": 4.5,
+              "part": "另一顆毬果",
+              "scopeFile": "pine-2-c3.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    "yushania": {
+      "name": "玉山箭竹 Yushania niitakayamensis",
+      "zone": "high",
+      "file": "yushania.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Yushania_niitakayamensis_near_Yuanfeng,_Taiwan.jpg",
+      "author": "石川 Shihchuan",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "yushania.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Yushania_niitakayamensis_near_Yuanfeng,_Taiwan.jpg",
+          "author": "石川 Shihchuan",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed",
+          "crops": [
+            {
+              "x": 0.46,
+              "y": 0.64,
+              "zoom": 3,
+              "part": "細細的竹稈",
+              "scopeFile": "yushania-c0.jpg"
+            },
+            {
+              "x": 0.79,
+              "y": 0.67,
+              "zoom": 3.5,
+              "part": "尖尖的竹葉",
+              "scopeFile": "yushania-c1.jpg"
+            },
+            {
+              "x": 0.5,
+              "y": 0.45,
+              "zoom": 1.6,
+              "part": "一大片矮竹叢",
+              "scopeFile": "yushania-c2.jpg"
+            }
+          ]
+        },
+        {
+          "file": "yushania-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Yushania_niitakayamensis_in_Hehuanshan_07-03-2008.JPG",
+          "author": "Latinboy",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed",
+          "crops": [
+            {
+              "x": 0.6,
+              "y": 0.81,
+              "zoom": 3,
+              "part": "從石縫長出來",
+              "scopeFile": "yushania-2-c0.jpg"
+            },
+            {
+              "x": 0.56,
+              "y": 0.25,
+              "zoom": 3.5,
+              "part": "竹葉",
+              "scopeFile": "yushania-2-c1.jpg"
+            },
+            {
+              "x": 0.56,
+              "y": 0.59,
+              "zoom": 4,
+              "part": "竹稈和竹節",
+              "scopeFile": "yushania-2-c2.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    "chicken": {
+      "name": "雞 Gallus gallus domesticus",
+      "zone": "farm",
+      "usedIn": "農場雞舍、牧場阿姨的課",
+      "file": "chicken-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:20160303_-_Gallus_gallus_domesticus_8.jpg",
+      "author": "Emőke Dénes",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "chicken-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:20160303_-_Gallus_gallus_domesticus_8.jpg",
+          "author": "Emőke Dénes",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "chicken-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:20160303_-_Gallus_gallus_domesticus_4.jpg",
+          "author": "Emőke Dénes",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "duck": {
+      "name": "家鴨 Anas platyrhynchos domesticus",
+      "zone": "farm",
+      "usedIn": "農場鴨池、牧場阿姨的課",
+      "file": "duck-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_domesticus_Palo_Alto_May_2011_003.jpg",
+      "author": "King of Hearts",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "duck-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_domesticus_Palo_Alto_May_2011_003.jpg",
+          "author": "King of Hearts",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "duck-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_domesticus_Palo_Alto_May_2011_004.jpg",
+          "author": "King of Hearts",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "cattle": {
+      "name": "牛（黃牛） Bos taurus",
+      "zone": "farm",
+      "usedIn": "農場小牛（牽牛散步）、量詞課「一頭牛」",
+      "file": "cattle-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%80%80%E4%BC%91%E7%9A%84%E9%BB%83%E7%89%9B_Retired_yellow_cow_(_Bos_taurus)_-_panoramio.jpg",
+      "author": "lienyuan lee",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "cattle-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%E9%80%80%E4%BC%91%E7%9A%84%E9%BB%83%E7%89%9B_Retired_yellow_cow_(_Bos_taurus)_-_panoramio.jpg",
+          "author": "lienyuan lee",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "cattle-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%B0%D0%B2%D0%B0,_Bos_taurus_Bovidae.jpg",
+          "author": "Делфина",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "black-kite": {
+      "name": "黑鳶（老鷹） Milvus migrans",
+      "zone": "eco",
+      "usedIn": "生態突發事件：黑鳶盤旋",
+      "file": "black-kite-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Black_Kite_in_Rabindra_Sarobar_October_2024_by_Tisha_Mukherjee_02.jpg",
+      "author": "Tisha Mukherjee",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "black-kite-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Black_Kite_in_Rabindra_Sarobar_October_2024_by_Tisha_Mukherjee_02.jpg",
+          "author": "Tisha Mukherjee",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "black-kite-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Black_kite_flying_at_Keoladeo_national_park_(Jan,2023)_04.jpg",
+          "author": "Rohit Sharma",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "king-ratsnake": {
+      "name": "黑眉錦蛇 Elaphe taeniura（台灣亞種 E. t. friesi）",
+      "zone": "eco",
+      "usedIn": "生態突發事件：雞舍少了一顆蛋",
+      "file": "king-ratsnake-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Elaphe_taeniura_friesi_(Wroclaw_zoo)-2.JPG",
+      "author": "Guérin Nicolas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "king-ratsnake-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Elaphe_taeniura_friesi_(Wroclaw_zoo)-2.JPG",
+          "author": "Guérin Nicolas",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "king-ratsnake-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Elaphe_taeniura_friesi_(Wroclaw_zoo)-1.JPG",
+          "author": "Guérin Nicolas",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "clownfish": {
+      "name": "公子小丑魚 Amphiprion ocellaris",
+      "zone": "ocean",
+      "usedIn": "海洋觀察（半水上／半水下）",
+      "file": "clownfish-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_by_Nick_Hobgood.jpg",
+      "author": "Nick Hobgood",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "clownfish-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_by_Nick_Hobgood.jpg",
+          "author": "Nick Hobgood",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "clownfish-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Amphiprion_ocellaris_(Clown_anemonefish)_Nemo.jpg",
+          "author": "Nhobgood Nick Hobgood",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "green-sea-turtle": {
+      "name": "綠蠵龜 Chelonia mydas",
+      "zone": "ocean",
+      "usedIn": "海洋觀察",
+      "file": "green-sea-turtle-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Green_turtle_swimming_over_coral_reefs_in_Kona.jpg",
+      "author": "Brocken Inaglory",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "green-sea-turtle-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Green_turtle_swimming_over_coral_reefs_in_Kona.jpg",
+          "author": "Brocken Inaglory",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "green-sea-turtle-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Chelonia_mydas_is_going_for_the_air_edit.jpg",
+          "author": "Brocken Inaglory",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "sapphire-damselfish": {
+      "name": "藍雀鯛 Chrysiptera cyanea",
+      "zone": "ocean",
+      "usedIn": "海洋觀察",
+      "file": "sapphire-damselfish-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aquarium_de_Dunkerque_Chrysiptera_cyanea_08102017_1.jpg",
+      "author": "Vassil",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "sapphire-damselfish-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Aquarium_de_Dunkerque_Chrysiptera_cyanea_08102017_1.jpg",
+          "author": "Vassil",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "sapphire-damselfish-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Chrysipteracyanea2.JPG",
+          "author": "Glmory",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "fiddler-crab": {
+      "name": "招潮蟹（清白招潮蟹） Austruca lactea（= Uca lactea）",
+      "zone": "ocean",
+      "usedIn": "海洋觀察：沙灘潮間帶",
+      "file": "fiddler-crab-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Uca_lactea-male-600-450.jpg",
+      "author": "ふうけ",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "fiddler-crab-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Uca_lactea-male-600-450.jpg",
+          "author": "ふうけ",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "fiddler-crab-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E7%99%BD%E6%8B%9B%E6%BD%AE%E8%9F%B9_Uca_lactea.jpg",
+          "author": "Rick888chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "coral-reef": {
+      "name": "珊瑚（淺海珊瑚礁） Acropora 等造礁珊瑚",
+      "zone": "ocean",
+      "usedIn": "海洋觀察",
+      "file": "coral-reef-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Coral_(Acropora_hemprichii),_Ras_Katy,_Sharm_el-Sheij,_Egipto,_2022-03-26,_DD_108.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "coral-reef-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Coral_(Acropora_hemprichii),_Ras_Katy,_Sharm_el-Sheij,_Egipto,_2022-03-26,_DD_108.jpg",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "coral-reef-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Acropora_palmata_02_Pickles_Reef_20230713.jpg",
+          "author": "Jstuby",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "carrot": {
+      "name": "紅蘿蔔 Daucus carota subsp. sativus",
+      "zone": "farm",
+      "usedIn": "農場菜園名牌（紅蘿蔔 CARROT）",
+      "file": "carrot-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresh_orange_carrots.jpg",
+      "author": "congerdesign",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "carrot-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Fresh_orange_carrots.jpg",
+          "author": "congerdesign",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "carrot-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Carrot_Plants_Kulisholai_Sep25_A7CR_07580.jpg",
+          "author": "Timothy A. Gonsalves",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "eggplant": {
+      "name": "茄子 Solanum melongena",
+      "zone": "farm",
+      "usedIn": "農場菜園名牌（茄子 EGGPLANT）、寫名牌的課",
+      "file": "eggplant-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG",
+      "author": "Joydeep",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "eggplant-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_(1).JPG",
+          "author": "Joydeep",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "eggplant-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Eggplant_Flower_in_Hong_Kong.JPG",
+          "author": "Earth100",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "common-bean": {
+      "name": "豆子（菜豆） Phaseolus vulgaris",
+      "zone": "farm",
+      "usedIn": "農場菜園名牌（豆子 BEAN）、英文菜牌",
+      "file": "common-bean-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hoa_v%C3%A0_qu%E1%BA%A3_%C4%91%E1%BA%ADu_c%C3%B4_ve-_Phaseolus_vulgaris.JPG",
+      "author": "Hungda",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "common-bean-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hoa_v%C3%A0_qu%E1%BA%A3_%C4%91%E1%BA%ADu_c%C3%B4_ve-_Phaseolus_vulgaris.JPG",
+          "author": "Hungda",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "common-bean-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Four_Different_Varieties_of_Green_Beans_(Phaseolus_vulgaris).jpg",
+          "author": "Christopher Franz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "potato": {
+      "name": "馬鈴薯 Solanum tuberosum",
+      "zone": "farm",
+      "usedIn": "農夫阿土伯的課「馬鈴薯是莖」",
+      "file": "potato-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Solanum_tuberosum_15-p.bot-solana.tuber-24.jpg",
+      "author": "Ayotte, Gilles, 1948-",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "potato-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Solanum_tuberosum_15-p.bot-solana.tuber-24.jpg",
+          "author": "Ayotte, Gilles, 1948-",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "potato-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Solanum_tuberosum_15-p.bot-solana.tuber-23.jpg",
+          "author": "Ayotte, Gilles, 1948-",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "sweet-potato": {
+      "name": "地瓜（甘藷） Ipomoea batatas",
+      "zone": "farm",
+      "usedIn": "農夫阿土伯的課「地瓜是根」",
+      "file": "sweet-potato-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_-_Tubers.jpg",
+      "author": "Filo gèn'",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "sweet-potato-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_-_Tubers.jpg",
+          "author": "Filo gèn'",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "sweet-potato-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_%27reka_rawa%27_20211227_100736.jpg",
+          "author": "Prosperosity",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "strawberry": {
+      "name": "草莓 Fragaria × ananassa",
+      "zone": "farm",
+      "usedIn": "市集種子行：草莓 strawberry",
+      "file": "strawberry-1.jpg",
+      "author": "Kenrick95",
+      "license": "CC BY-SA 3.0",
+      "photos": [
+        {
+          "file": "strawberry-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Strawberry_plant,_Tongging,_Karo.jpg",
+          "author": "Kenrick95",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized (Commons 480px thumbnail)"
+        },
+        {
+          "file": "strawberry-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Fragaria_%C3%97_ananassa_%27Korona%27_flower.jpg",
+          "author": "Rasbak",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized (Commons 480px thumbnail)"
+        }
+      ]
+    },
+    "peanut": {
+      "name": "落花生 Arachis hypogaea",
+      "zone": "farm",
+      "usedIn": "市集種子行：落花生 peanut",
+      "file": "peanut-1.jpg",
+      "author": "Abhay iari",
+      "license": "CC BY-SA 4.0",
+      "photos": [
+        {
+          "file": "peanut-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Groundnut_Harvest.jpg",
+          "author": "Abhay iari",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized (Commons 480px thumbnail)"
+        },
+        {
+          "file": "peanut-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Starr-130221-1608-Arachis_hypogaea-leaves_and_flower-Waihee-Maui_(24838171459).jpg",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 US",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/",
+          "modified": "resized (Commons 480px thumbnail)"
+        },
+        {
+          "file": "peanut-3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Arachis_hypogaea_003.JPG",
+          "author": "H. Zell",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized (Commons 480px thumbnail)"
+        }
+      ]
+    },
+    "mandarin-orange": {
+      "name": "橘子（椪柑） Citrus reticulata",
+      "zone": "orchard",
+      "usedIn": "果園場景的主要果樹",
+      "file": "mandarin-orange-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mandarins_in_my_Garden_Sochi.JPG",
+      "author": "SKas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "mandarin-orange-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mandarins_in_my_Garden_Sochi.JPG",
+          "author": "SKas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "mandarin-orange-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ponkan_tree_in_Florida.jpg",
+          "author": "User:Remember",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "mango": {
+      "name": "芒果 Mangifera indica",
+      "zone": "orchard",
+      "usedIn": "果園場景",
+      "file": "mango-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+      "author": "Ivar Leidus",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "mango-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+          "author": "Ivar Leidus",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "mango-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mangifera_indica_var._Jos%C3%A9.JPG",
+          "author": "B.navez",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "guava": {
+      "name": "芭樂 Psidium guajava",
+      "zone": "orchard",
+      "usedIn": "果園場景",
+      "file": "guava-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Starr-130201-1657-Psidium_guajava-fruit_and_leaves-Hawea_Pl_Olinda-Maui_(25087039462).jpg",
+      "author": "Forest and Kim Starr",
+      "license": "CC BY 3.0 us",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "guava-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Starr-130201-1657-Psidium_guajava-fruit_and_leaves-Hawea_Pl_Olinda-Maui_(25087039462).jpg",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 us",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "guava-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Myrtaceae-_Psidium_guajava_(guava)_flower.jpg",
+          "author": "Kristof Zyskowski & Yulia Bereshpolova",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "wax-apple": {
+      "name": "蓮霧 Syzygium samarangense",
+      "zone": "orchard",
+      "usedIn": "果園場景",
+      "file": "wax-apple-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Syzygium_fruit_(2).jpg",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "wax-apple-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Syzygium_fruit_(2).jpg",
+          "author": "Basile Morin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "wax-apple-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Syzygium_samarangense_(3).jpg",
+          "author": "Prenn",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "papaya": {
+      "name": "木瓜 Carica papaya",
+      "zone": "orchard",
+      "usedIn": "果園場景",
+      "file": "papaya-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Carica_papaya_22_08_2012.JPG",
+      "author": "Joydeep",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "papaya-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Carica_papaya_22_08_2012.JPG",
+          "author": "Joydeep",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "papaya-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Papaya_-_longitudinal_section.jpg",
+          "author": "Ivar Leidus",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "taiwan-shovel-jaw-carp": {
+      "name": "臺灣鏟頷魚（苦花） Onychostoma barbatulum",
+      "zone": "stream",
+      "usedIn": "釣魚人阿溪伯的溪魚知識",
+      "file": "taiwan-shovel-jaw-carp-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Onychostoma_barbatulum.jpg",
+      "author": "Empyrean Jiang",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "taiwan-shovel-jaw-carp-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Onychostoma_barbatulum.jpg",
+          "author": "Empyrean Jiang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "taiwan-stream-barb": {
+      "name": "臺灣石𩼧（石賓） Acrossocheilus paradoxus",
+      "zone": "stream",
+      "usedIn": "釣魚人阿溪伯的溪魚知識",
+      "file": "taiwan-stream-barb-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Taiwan_Torrent_Carp,_%E9%A3%9F%E6%B0%B4%E5%B5%99%E6%BA%AA,_%E7%9F%B3%E5%B2%A1%E5%8D%80,_TXG,_TW_imported_from_iNaturalist_photo_298360133_(cropped).jpg",
+      "author": "謝鈞諭",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "taiwan-stream-barb-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Taiwan_Torrent_Carp,_%E9%A3%9F%E6%B0%B4%E5%B5%99%E6%BA%AA,_%E7%9F%B3%E5%B2%A1%E5%8D%80,_TXG,_TW_imported_from_iNaturalist_photo_298360133_(cropped).jpg",
+          "author": "謝鈞諭",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "taiwan-stream-barb-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Acrossocheilus_paradoxus_418335789.jpg",
+          "author": "Yung-Lun Lin",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "paradise-fish": {
+      "name": "蓋斑鬥魚（三斑） Macropodus opercularis",
+      "zone": "stream",
+      "usedIn": "釣魚人阿溪伯的溪魚知識",
+      "file": "paradise-fish-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Macropodus_opercularis_-_side_(aka)_edit.jpg",
+      "author": "André Karwath aka Aka, edited by Muhammad",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+      "modified": "resized and recompressed",
+      "photos": [
+        {
+          "file": "paradise-fish-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Macropodus_opercularis_-_side_(aka)_edit.jpg",
+          "author": "André Karwath aka Aka, edited by Muhammad",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "paradise-fish-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Macropodus_opercularis_fish.png",
+          "author": "Matthias Kloszczyk",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "leopard-cat": {
+      "name": "石虎 Prionailurus bengalensis（台灣族群 P. b. chinensis）",
+      "zone": "eco",
+      "usedIn": "生態突發事件：淺山的神秘精靈石虎",
+      "file": "leopard-cat-1.jpg",
+      "author": "Ian Dugdale",
+      "license": "CC BY 4.0",
+      "photos": [
+        {
+          "file": "leopard-cat-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Prionailurus_bengalensis_Thailand1.jpg",
+          "author": "Ian Dugdale",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "leopard-cat-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Prionailurus_bengalensis_544774625.jpg",
+          "author": "Ian Dugdale",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "chinese-pangolin": {
+      "name": "臺灣穿山甲 Manis pentadactyla pentadactyla",
+      "zone": "eco",
+      "usedIn": "生態突發事件：森林裡的小推土機",
+      "file": "chinese-pangolin-1.jpg",
+      "author": "氏子",
+      "license": "CC BY-SA 4.0",
+      "photos": [
+        {
+          "file": "chinese-pangolin-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E7%A9%BF%E5%B1%B1%E7%94%B2%E8%87%BA%E7%81%A3%E4%BA%9E%E7%A8%AE%E6%A8%99%E6%9C%AC.jpg",
+          "author": "氏子",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "chinese-pangolin-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Manis_pentadactyla_pentadactyla_131662773.jpg",
+          "author": "Licheng Shih",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "rhinoceros-beetle": {
+      "name": "獨角仙 Trypoxylus dichotomus",
+      "zone": "eco",
+      "usedIn": "生態突發事件：夏夜的甲蟲訪客（趨光性）",
+      "file": "rhinoceros-beetle-1.jpg",
+      "author": "Lintepei",
+      "license": "CC BY-SA 4.0",
+      "photos": [
+        {
+          "file": "rhinoceros-beetle-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Trypoxylus_dichotomus_tsunobosonis.LTP.png",
+          "author": "Lintepei",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "rhinoceros-beetle-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Trypoxylus_dichotomus_135465060.jpg",
+          "author": "Cheng Te Hsu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "taiwan-blue-magpie": {
+      "name": "臺灣藍鵲 Urocissa caerulea",
+      "zone": "high",
+      "usedIn": "高山與島上 3D 活體生態、登山客阿岳的山林飛鳥",
+      "file": "taiwan-blue-magpie-1.jpg",
+      "author": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "photos": [
+        {
+          "file": "taiwan-blue-magpie-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Taiwan_blue_magpie_(Urocissa_caerulea)_Xindian.jpg",
+          "author": "Charles J. Sharp",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "taiwan-blue-magpie-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Urocissa_caerulea.jpg",
+          "author": "wagtail",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "collared-scops-owl": {
+      "name": "領角鴞 Otus lettia",
+      "zone": "eco",
+      "usedIn": "達成今天學習目標後的夜晚：發現夜行動物",
+      "file": "collared-scops-owl-1.jpg",
+      "author": "lonelyshrimp",
+      "license": "CC0",
+      "photos": [
+        {
+          "file": "collared-scops-owl-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Collared_scops_owl_(Otus_lettia).jpg",
+          "author": "lonelyshrimp",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "collared-scops-owl-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Collared_Scops-Owl.jpg",
+          "author": "Mildeep",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "masked-palm-civet": {
+      "name": "白鼻心 Paguma larvata taivana",
+      "zone": "eco",
+      "usedIn": "達成今天學習目標後的夜晚：發現夜行動物",
+      "file": "masked-palm-civet-1.jpg",
+      "author": "Laika ac",
+      "license": "CC BY-SA 2.0",
+      "photos": [
+        {
+          "file": "masked-palm-civet-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Taipei_Zoo_(24301625776).jpg",
+          "author": "Laika ac",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "masked-palm-civet-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E9%BC%BB%E5%BF%83%E5%89%9D%E8%A3%BD%E6%A8%99%E6%9C%AC.jpg",
+          "author": "氏子",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "tomato": {
+      "name": "番茄 Solanum lycopersicum",
+      "zone": "farm",
+      "usedIn": "菜園新種子：番茄 tomato",
+      "file": "tomato-1.jpg",
+      "author": "Clintacc",
+      "license": "CC0",
+      "photos": [
+        {
+          "file": "tomato-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ripe_tomato_on_tomato_plant_in_home_garden.jpg",
+          "author": "Clintacc",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "tomato-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:TOMATO_(38265207126).jpg",
+          "author": "Dorian Wallender from Lake Havasu City, Arizona, USA",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "tomato-3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Tomato_flower_8K.jpg",
+          "author": "Yosef Ben Melamed",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "pumpkin": {
+      "name": "南瓜 Cucurbita moschata",
+      "zone": "farm",
+      "usedIn": "菜園新種子：南瓜 pumpkin",
+      "file": "pumpkin-1.jpg",
+      "author": "Evelyn Simak",
+      "license": "CC BY-SA 2.0",
+      "photos": [
+        {
+          "file": "pumpkin-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pumpkins_-_flowers_and_fruit_-_geograph.org.uk_-_538572.jpg",
+          "author": "Evelyn Simak",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "pumpkin-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Fruits_and_Vegetables_(20161021-AMS-LSC-0159).jpg",
+          "author": "USDAgov",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "pumpkin-3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Starr-130504-4396-Cucurbita_moschata-vine_getting_going-Hawea_Pl_Olinda-Maui_(24579959794).jpg",
+          "author": "Forest and Kim Starr",
+          "license": "CC BY 3.0 us",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/deed.en/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "sweet-corn": {
+      "name": "甜玉米 Zea mays convar. saccharata",
+      "zone": "farm",
+      "usedIn": "菜園新種子：甜玉米 corn",
+      "file": "sweet-corn-1.jpg",
+      "author": "Wilfredor",
+      "license": "CC0",
+      "photos": [
+        {
+          "file": "sweet-corn-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Corn_blooming.jpg",
+          "author": "Wilfredor",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "sweet-corn-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Young_ear_of_corn_in_the_Jardin_botanique_Roger-Van_den_Hende,_Quebec_City.jpg",
+          "author": "Wilfredor",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "bok-choy": {
+      "name": "小白菜 Brassica rapa subsp. chinensis",
+      "zone": "farm",
+      "usedIn": "菜園新種子：小白菜 bok choy",
+      "file": "bok-choy-1.jpg",
+      "author": "Jon Sullivan",
+      "license": "CC BY 4.0",
+      "photos": [
+        {
+          "file": "bok-choy-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Brassica_rapa_chinensis_4610994.jpg",
+          "author": "Jon Sullivan",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "bok-choy-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Obelix_Village_-_Kebun_Sayur_20.jpg",
+          "author": "Indonesiagood",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "bok-choy-3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Pak_Choy_(3697978780).jpg",
+          "author": "The Marmot",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "water-spinach": {
+      "name": "空心菜（蕹菜）Ipomoea aquatica",
+      "zone": "farm",
+      "usedIn": "菜園新種子：空心菜 water spinach",
+      "file": "water-spinach-1.jpg",
+      "author": "Salim_Khandoker",
+      "license": "CC BY-SA 3.0",
+      "photos": [
+        {
+          "file": "water-spinach-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ipomoea_aquatica_in_Bangladesh.jpg",
+          "author": "Salim_Khandoker",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "water-spinach-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:H%C3%ACnh_d%E1%BA%A1ng_rau_mu%E1%BB%91ng.jpg",
+          "author": "Bùi Thụy Đào Nguyên",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "water-spinach-3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Arya-Water_spinach_flower-kangkung-graha_nuansa-2019-1.jpg",
+          "author": "Aris riyanto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "sunflower": {
+      "name": "向日葵 Helianthus annuus",
+      "zone": "farm",
+      "usedIn": "菜園新種子：向日葵 sunflower",
+      "file": "sunflower-1.jpg",
+      "author": "Anna Anichkova",
+      "license": "CC BY-SA 3.0",
+      "photos": [
+        {
+          "file": "sunflower-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sunflower_2009_07_25_4436.jpg",
+          "author": "Anna Anichkova",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "sunflower-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Helianthus_annuus_00065.jpg",
+          "author": "Vengolis",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "sunflower-3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Sunflower_head_2015_G2.jpg",
+          "author": "George Chernilevsky",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "cosmos": {
+      "name": "大波斯菊 Cosmos bipinnatus",
+      "zone": "farm",
+      "usedIn": "菜園新種子：大波斯菊 cosmos",
+      "file": "cosmos-1.jpg",
+      "author": "Kryesmin",
+      "license": "CC0",
+      "photos": [
+        {
+          "file": "cosmos-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cosmos_bipinnatus_(flowers)_03.jpg",
+          "author": "Kryesmin",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "cosmos-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cosmos_bipinnatus_flower_with_prominent_disk_florets,_Dhaka_08.jpg",
+          "author": "A S M Jobaer",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "cosmos-3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Cosmos_bipinnatus_(flowers)_01.jpg",
+          "author": "Kryesmin",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    }
+  },
+  "cropsNote": "望遠鏡局部特寫：photos 裡每張照片的 crops 是「看局部」的位置。x、y 是中心點（0～1，相對於照片寬高），zoom 是放大倍數：圓形望遠鏡裡顯示以 (x, y) 為中心、邊長＝照片短邊 ÷ zoom 的正方形範圍。part 是這個局部是什麼（只給大人看，遊戲裡不顯示名字）。"
+}

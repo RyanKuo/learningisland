@@ -1,0 +1,68 @@
+{
+  "id": "g1-graduation",
+  "title": "升二年級小慶典",
+  "grade": 2,
+  "icon": "🎉",
+  "intro": {
+    "speaker": "石滬阿公",
+    "avatar": "👴",
+    "lines": [
+      "一年級的七個小工程都完成了！我們一起辦一場小慶典，謝謝每位幫忙的鎮民。",
+      "阿順船長剛剛聽見遠方傳來汽笛聲，好像有一艘熟悉的船回來了！"
+    ]
+  },
+  "doneToast": "🎉 升二年級小慶典結束！",
+  "doneLine": "慶典結束了。往碼頭走，找找汽笛聲從哪裡來！",
+  "steps": [
+    {
+      "id": "g1-grad-flags",
+      "type": "action",
+      "npc": "石滬阿公",
+      "avatar": "👴",
+      "codes": [],
+      "puzzleLabel": "掛上慶典彩旗",
+      "prompt": "大家一起把彩旗掛起來，讓廣場變得熱鬧！",
+      "actionLabel": "掛上彩旗",
+      "successLine": "彩旗飄起來了！每個人一起幫忙，廣場一下子就變漂亮了。"
+    },
+    {
+      "id": "g1-grad-boat",
+      "type": "pic-choice",
+      "npc": "阿順船長",
+      "avatar": "⚓",
+      "codes": [],
+      "puzzleLabel": "迎接補給船",
+      "prompt": "汽笛聲越來越近了！阿順船長問：大家要怎麼迎接回來的補給船？",
+      "options": [
+        {
+          "id": "welcome",
+          "label": "一起揮手歡迎",
+          "correct": true
+        },
+        {
+          "id": "hide",
+          "label": "把廣場的彩旗收起來",
+          "correct": false
+        },
+        {
+          "id": "leave",
+          "label": "請船再開走一次",
+          "correct": false
+        }
+      ],
+      "demoHint": "船上有大家等待的補給，也有新朋友。一起揮手說歡迎吧！",
+      "successLine": "補給船回來了！船上的人也向大家揮手，碼頭又熱鬧起來。"
+    },
+    {
+      "id": "g1-grad-gate",
+      "type": "action",
+      "npc": "小鷗",
+      "avatar": "👧",
+      "codes": [],
+      "puzzleLabel": "掛上碼頭指路牌",
+      "prompt": "最後一起掛上指路牌，讓大家知道往哪裡走！",
+      "actionLabel": "掛上門牌",
+      "successLine": "走吧，去碼頭看看補給船停在哪裡！"
+    }
+  ]
+}

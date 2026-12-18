@@ -1,0 +1,574 @@
+{
+  "note": "島嶼圖鑑的季節洄游魚、雲豹與考古彩蛋、生態事件現象、月亮星座與行星照片。全部取自 Wikimedia Commons（只用 PD／CC0／CC BY／CC BY-SA），縮到寬 480 px 以內並重新壓縮。每項的 photos 陣列列出所有照片。",
+  "photos": {
+    "migratory-flying-fish": {
+      "name": "飛魚 Cheilopogon（燕鰩魚屬）",
+      "zone": "migratory",
+      "usedIn": "島嶼圖鑑：季節洄游魚（春）",
+      "file": "migratory-flying-fish-1.jpg",
+      "author": "Dr. Raju Kasambe",
+      "license": "CC BY-SA 4.0",
+      "photos": [
+        {
+          "file": "migratory-flying-fish-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Glider_Flyingfish_Cheilopogon_atrisignis_IMG_20231031_(1)_02.jpg",
+          "author": "Dr. Raju Kasambe",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "migratory-flying-fish-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Glider_Flyingfish_Cheilopogon_atrisignis_IMG_20231031_(1)_04.jpg",
+          "author": "Dr. Raju Kasambe",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "migratory-tuna": {
+      "name": "太平洋黑鮪 Thunnus orientalis",
+      "zone": "migratory",
+      "usedIn": "島嶼圖鑑：季節洄游魚（夏）",
+      "file": "migratory-tuna-1.jpg",
+      "author": "Laika ac",
+      "license": "CC BY-SA 2.0",
+      "photos": [
+        {
+          "file": "migratory-tuna-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Laika_ac_Tuna_Tank_(7472071434).jpg",
+          "author": "Laika ac",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "migratory-tuna-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Tunas_in_Kasai_Auarium_20180204.jpg",
+          "author": "Hal 0005",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "migratory-mahi": {
+      "name": "鬼頭刀 Coryphaena hippurus＋白腹鯖 Scomber japonicus",
+      "zone": "migratory",
+      "usedIn": "島嶼圖鑑：季節洄游魚（秋）",
+      "file": "migratory-mahi-1.jpg",
+      "author": "iNaturalist user (CC0)",
+      "license": "CC0",
+      "photos": [
+        {
+          "file": "migratory-mahi-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Common_Dolphinfish,_886_Cannery_Row,_Monterey,_CA_93940,_USA_imported_from_iNaturalist_photo_254881589.jpg",
+          "author": "iNaturalist user (CC0)",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "migratory-mahi-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Coryphaenahippurus.JPG",
+          "author": "Citron",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "migratory-mahi-3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:MontereyBayAquarium.jpg",
+          "author": "Dragan Maksimovic",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "migratory-mullet": {
+      "name": "烏魚 Mugil cephalus",
+      "zone": "migratory",
+      "usedIn": "島嶼圖鑑：季節洄游魚（冬）",
+      "file": "migratory-mullet-1.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "photos": [
+        {
+          "file": "migratory-mullet-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:M%C3%BAjol_(Mugil_cephalus),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2021-09-09,_DD_25.jpg",
+          "author": "Diego Delso",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "migratory-mullet-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Mugil_cephalus_(Flathead_grey_mullet)_(74759).jpg",
+          "author": "Afsarnayakkan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "clouded-leopard": {
+      "name": "臺灣雲豹 Neofelis nebulosa brachyura",
+      "zone": "heritage",
+      "usedIn": "島嶼圖鑑彩蛋：雲豹的迷霧剪影",
+      "file": "clouded-leopard-1.jpg",
+      "author": "SSR2000",
+      "license": "CC BY-SA 3.0",
+      "photos": [
+        {
+          "file": "clouded-leopard-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Specimen_of_Neofelis_nebulosa_brachyura_in_National_Taiwan_Museum.JPG",
+          "author": "SSR2000",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "clouded-leopard-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%E8%87%BA%E7%81%A3%E9%9B%B2%E8%B1%B9%E6%A8%99%E6%9C%AC.jpg",
+          "author": "丘崈",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "clouded-leopard-3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Neofelis_nebulosa_brachyura.jpg",
+          "author": "Joseph Wolf",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "archaeologist-ruins": {
+      "name": "史前遺址：圓山貝塚、十三行陶片與石器",
+      "zone": "heritage",
+      "usedIn": "島嶼圖鑑彩蛋：考古學家的田野筆記",
+      "file": "archaeologist-ruins-1.jpg",
+      "author": "林高志",
+      "license": "CC BY-SA 4.0",
+      "photos": [
+        {
+          "file": "archaeologist-ruins-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:%E5%9C%93%E5%B1%B1%E9%81%BA%E5%9D%802.jpg",
+          "author": "林高志",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "archaeologist-ruins-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Shisanhang_incised_and_impressed_figurative_patterns.SSH_Museum.jpg",
+          "author": "Ismoon",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "archaeologist-ruins-3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Shisanhang_Pot_with_engravings_H10.2x_W10.8_cm._SSH_Museum.jpg",
+          "author": "Ismoon",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "archaeologist-ruins-4.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Stone_tools.Shisanhang_Museum._Taiwan.jpg",
+          "author": "Ismoon",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "algae": {
+      "name": "池塘優養化（藻類大量繁殖）",
+      "zone": "phenomenon",
+      "usedIn": "生態突發事件：池塘變綠了",
+      "file": "algae-1.jpg",
+      "author": "F. Lamiot",
+      "license": "CC BY-SA 2.5",
+      "photos": [
+        {
+          "file": "algae-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:EutrophicationEutrophisationEutrophierung.jpg",
+          "author": "F. Lamiot",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "algae-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Spirogyra-bgiu.jpg",
+          "author": "Bogdan",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "plastic-beach": {
+      "name": "海邊的塑膠垃圾",
+      "zone": "phenomenon",
+      "usedIn": "生態突發事件：守護蔚藍海岸",
+      "file": "plastic-beach-1.jpg",
+      "author": "Bob Jones",
+      "license": "CC BY-SA 2.0",
+      "photos": [
+        {
+          "file": "plastic-beach-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Flotsam_on_beach_at_Spanish_Point_-_geograph.org.uk_-_1088710.jpg",
+          "author": "Bob Jones",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "plastic-beach-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Plastic_beach_-_geograph.org.uk_-_798994.jpg",
+          "author": "Doug Lee",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "moon": {
+      "name": "月亮（眉月、上弦月、滿月、下弦月）",
+      "zone": "sky",
+      "usedIn": "天文望遠鏡：月亮盈虧觀察（四年級 INc-Ⅱ-10）",
+      "file": "moon-1.jpg",
+      "author": "Paramanu Sarkar",
+      "license": "CC BY-SA 4.0",
+      "photos": [
+        {
+          "file": "moon-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Waxing_Crescent_Moon_in_Kurseong_September_2026_by_Paramanu_Sarkar.jpg",
+          "author": "Paramanu Sarkar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "moon-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Logro%C3%B1o_moon_waxing_half_moon.jpg",
+          "author": "Artistosteles",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "moon-3.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:2019-01-20_21-58MEZ_Vollmond_LRGB.jpg",
+          "author": "Rolf-Hempel",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "moon-4.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:HolgerVaga_-_Waning_Moon_IV_(by).jpg",
+          "author": "Holger Vaga from Tallinn, Estonia",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "ursa-major": {
+      "name": "北斗七星（大熊座）",
+      "zone": "sky",
+      "usedIn": "天文望遠鏡：春季星座",
+      "file": "ursa-major-1.jpg",
+      "author": "W.carter",
+      "license": "CC BY-SA 4.0",
+      "photos": [
+        {
+          "file": "ursa-major-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Big_Dipper_and_some_electricity_pylons_in_Tuntorp,_Brastad.jpg",
+          "author": "W.carter",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "ursa-major-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Big_Dipper_-_Signpost.jpg",
+          "author": "Fabien Chéreau, Rob Spearman, Johan Meuris et al. (Stellarium)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ],
+      "showFirst": "ursa-major-2.jpg"
+    },
+    "leo": {
+      "name": "獅子座",
+      "zone": "sky",
+      "usedIn": "天文望遠鏡：春季星座",
+      "file": "leo-1.jpg",
+      "author": "Till Credner",
+      "license": "CC BY-SA 3.0",
+      "photos": [
+        {
+          "file": "leo-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:LeoCC.jpg",
+          "author": "Till Credner",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "leo-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Leo_constellation_map_negative.png",
+          "author": "Bronger",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "summer-triangle": {
+      "name": "夏季大三角",
+      "zone": "sky",
+      "usedIn": "天文望遠鏡：夏季星座",
+      "file": "summer-triangle-1.jpg",
+      "author": "Nasa",
+      "license": "Public domain",
+      "photos": [
+        {
+          "file": "summer-triangle-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Wide-field_view_of_the_Summer_Triangle_modifi%C3%A9.jpg",
+          "author": "Nasa",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "summer-triangle-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Summer_triangle_map_zh-hant.png",
+          "author": "Yejianfei",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "scorpius": {
+      "name": "天蠍座",
+      "zone": "sky",
+      "usedIn": "天文望遠鏡：夏季星座",
+      "file": "scorpius-1.jpg",
+      "author": "Till Credner",
+      "license": "CC BY-SA 3.0",
+      "photos": [
+        {
+          "file": "scorpius-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:ScorpiusCC.jpg",
+          "author": "Till Credner",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "scorpius-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Scorpius_(Annotated)_(scorpius-ann).tiff",
+          "author": "E. Slawik/NOIRLab/NSF/AURA/M. Zamani",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "cassiopeia": {
+      "name": "仙后座",
+      "zone": "sky",
+      "usedIn": "天文望遠鏡：秋季星座",
+      "file": "cassiopeia-1.jpg",
+      "author": "Till Credner",
+      "license": "CC BY-SA 3.0",
+      "photos": [
+        {
+          "file": "cassiopeia-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:CassiopeiaCC.jpg",
+          "author": "Till Credner",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "cassiopeia-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:2012-08-11_23-56-28-Cassiopeia-ann-2c-27f-28d.jpg",
+          "author": "Thomas Bresson",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "pegasus": {
+      "name": "飛馬座（秋季四邊形）",
+      "zone": "sky",
+      "usedIn": "天文望遠鏡：秋季星座",
+      "file": "pegasus-1.jpg",
+      "author": "Till Credner",
+      "license": "CC BY-SA 3.0",
+      "photos": [
+        {
+          "file": "pegasus-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:PegasusCC.jpg",
+          "author": "Till Credner",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "pegasus-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Great_Square_of_Pegasus.jpg",
+          "author": "Kovayashi",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "orion": {
+      "name": "獵戶座",
+      "zone": "sky",
+      "usedIn": "天文望遠鏡：冬季星座",
+      "file": "orion-1.jpg",
+      "author": "Till Credner",
+      "license": "CC BY-SA 3.0",
+      "photos": [
+        {
+          "file": "orion-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:OrionCC.jpg",
+          "author": "Till Credner",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "orion-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
+          "author": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Sp",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "canis-major": {
+      "name": "大犬座（天狼星）",
+      "zone": "sky",
+      "usedIn": "天文望遠鏡：冬季星座",
+      "file": "canis-major-1.jpg",
+      "author": "Till Credner",
+      "license": "CC BY-SA 3.0",
+      "photos": [
+        {
+          "file": "canis-major-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:CanisMajorCC.jpg",
+          "author": "Till Credner",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "canis-major-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Canis_Major_charta_(big_names).png",
+          "author": "Roberto Mura (derivative work: Kadellar)",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "venus": {
+      "name": "金星",
+      "zone": "sky",
+      "usedIn": "天文望遠鏡：行星",
+      "file": "venus-1.jpg",
+      "author": "Rüdiger Stehn from Kiel, Deutschland",
+      "license": "CC BY-SA 2.0",
+      "photos": [
+        {
+          "file": "venus-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Abendstern_-_Evening_star_-_Flickr_-_R%C3%BCdiger_Stehn.jpg",
+          "author": "Rüdiger Stehn from Kiel, Deutschland",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "venus-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Evening_Star_a_Double_Take_(2859183621).jpg",
+          "author": "RidingWithRobots",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "jupiter": {
+      "name": "木星",
+      "zone": "sky",
+      "usedIn": "天文望遠鏡：行星",
+      "file": "jupiter-1.jpg",
+      "author": "NASA",
+      "license": "Public domain",
+      "photos": [
+        {
+          "file": "jupiter-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Jupiter_in_true_color.jpg",
+          "author": "NASA",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "jupiter-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Ganymede_and_Jupiter_seen_by_Cassini_-_PIA02862.tif",
+          "author": "NASA/JPL/University of Arizona",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        }
+      ]
+    },
+    "saturn": {
+      "name": "土星",
+      "zone": "sky",
+      "usedIn": "天文望遠鏡：行星",
+      "file": "saturn-1.jpg",
+      "author": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
+      "license": "Public domain",
+      "photos": [
+        {
+          "file": "saturn-1.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png",
+          "author": "NASA / JPL-Caltech / SSI / color composite by Gordan Ugarkovic",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        },
+        {
+          "file": "saturn-2.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Top_view_of_the_rings_of_Saturn_by_Cassini_-_October_10,_2013.jpg",
+          "author": "NASA/JPL-Caltech/SSI/Cornell",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "modified": "resized and recompressed"
+        }
+      ]
+    }
+  }
+}

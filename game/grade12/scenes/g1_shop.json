@@ -1,0 +1,604 @@
+{
+  "id": "g1-shop",
+  "title": "小村柑仔店",
+  "grade": 1,
+  "curriculumSource": "十二年國教國小課綱_Markdown版/01_一五六年級共同領域(第一及第三學習階段)/02_數學領域_課程綱要.md：數N-1-2（加法和減法的意義與應用，含添加型、拿走型；一年級不做加數、被加數、減數、被減數未知題型）、數R-1-1（算式與符號：加號、減號、等號）、數R-1-2（兩數相加的順序不影響其和；不出現「加法交換律」一詞）、數N-1-3（1到10之數的加法及反向減法）、數N-1-4（1元、5元、10元、50元、100元，數錢、換錢、找錢；容許多元策略）。國Ca-I-1、國Aa-I-4、國Ab-I-5、生E-I-4、健Ea-I-2、健Eb-I-1 等 Ryan 決定一二年級分段後再加。",
+  "intro": {
+    "speaker": "春花嬤",
+    "avatar": "👵",
+    "lines": [
+      "你好呀！我是春花嬤。菜園收成了，大家想用菜換東西，我想讓柑仔店重新開張！",
+      "可是我老花眼，看不清楚貨，也看不清楚錢……你可以幫幫我嗎？"
+    ]
+  },
+  "doneToast": "🎉 柑仔店開張了！",
+  "doneLine": "柑仔店開張囉！謝謝你幫春花嬤看貨、算錢，有空常來坐坐～",
+  "steps": [
+    {
+      "id": "shop-add",
+      "type": "math-story",
+      "mode": "add",
+      "npc": "春花嬤",
+      "avatar": "👵",
+      "codes": [
+        "數N-1-2",
+        "數R-1-1"
+      ],
+      "puzzleLabel": "又送來幾包",
+      "item": "cookie",
+      "itemName": "餅乾",
+      "unit": "包",
+      "aRange": [
+        3,
+        9
+      ],
+      "bRange": [
+        2,
+        6
+      ],
+      "prompt": "貨架上原本有 {a} 包餅乾，阿明又搬來 {b} 包。先按「搬上架」把新的餅乾放上去，再數[ㄕㄨˇ]數[ㄕㄨˋ]看！",
+      "demoHint": "春花嬤一包一包數[ㄕㄨˇ]給你看：原本的 {a} 包，再接著數[ㄕㄨˇ]新來的 {b} 包，一共是 {ans} 包喔！你再點一次。",
+      "successLine": "對！{eq}。又送來，東西變多了，用「＋」！"
+    },
+    {
+      "id": "shop-take",
+      "type": "math-story",
+      "mode": "take",
+      "npc": "春花嬤",
+      "avatar": "👵",
+      "codes": [
+        "數N-1-2",
+        "數R-1-1"
+      ],
+      "puzzleLabel": "買走了幾顆",
+      "item": "candy",
+      "itemName": "糖果",
+      "unit": "顆",
+      "aRange": [
+        6,
+        12
+      ],
+      "bRange": [
+        2,
+        5
+      ],
+      "prompt": "架上有 {a} 顆糖果，小鷗要買 {b} 顆。請你點糖果，把小鷗買的 {b} 顆拿下來！",
+      "demoHint": "春花嬤指著還亮亮的糖果一顆一顆數[ㄕㄨˇ]：拿走 {b} 顆以後，還剩下 {ans} 顆喔！你再點一次。",
+      "successLine": "對！{eq}。被買走，東西變少了，用「－」！"
+    },
+    {
+      "id": "shop-swap",
+      "type": "swap-sum",
+      "npc": "春花嬤",
+      "avatar": "👵",
+      "codes": [
+        "數R-1-2"
+      ],
+      "puzzleLabel": "換個順序加",
+      "item": "marble",
+      "aRange": [
+        2,
+        6
+      ],
+      "bRange": [
+        3,
+        7
+      ],
+      "prompt": "紅盒子有 {a} 顆彈珠、藍盒子有 {b} 顆。阿明先倒紅盒再倒藍盒，小鷗先倒藍盒再倒紅盒。兩個人的罐子，彈珠會一樣多嗎？",
+      "demoHint": "春花嬤幫你數[ㄕㄨˇ]：阿明是 {a}＋{b}＝{s}，小鷗是 {b}＋{a}＝{s}。換個順序加，答案還是一樣喔！再選一次。",
+      "successLine": "答對了！{a}＋{b}＝{s}，{b}＋{a} 也是 {s}。兩盒彈珠不管先倒哪一盒，加起來都一樣多！"
+    },
+    {
+      "id": "shop-oldtoy",
+      "type": "pic-choice",
+      "npc": "春花嬤",
+      "avatar": "👵",
+      "codes": [
+        "國Ca-I-1"
+      ],
+      "puzzleLabel": "古早味玩具",
+      "prompt": "柑仔店裡有阿嬤小時候就有的古早味玩具和零食！哪一個是用繩子捲起來、甩出去會在地上轉[ㄓㄨㄢˋ]圈圈的玩具？",
+      "options": [
+        {
+          "id": "top",
+          "label": "陀螺",
+          "art": "top",
+          "correct": true
+        },
+        {
+          "id": "marble",
+          "label": "彈珠",
+          "art": "marble",
+          "correct": false
+        },
+        {
+          "id": "malt",
+          "label": "麥芽糖",
+          "art": "malt",
+          "correct": false
+        }
+      ],
+      "demoHint": "春花嬤笑著說：會在地上轉[ㄓㄨㄢˋ]呀轉[ㄓㄨㄢˋ]的，叫做「陀螺」喔！再點點看。",
+      "successLine": "答對了！陀螺要用繩子捲好再甩出去。彈珠、麥芽糖、陀螺，都是阿公阿嬤小時候的回憶喔！"
+    },
+    {
+      "id": "shop-ten",
+      "type": "make-ten",
+      "npc": "阿明",
+      "avatar": "👦",
+      "codes": [
+        "數N-1-3"
+      ],
+      "puzzleLabel": "補滿 10 瓶",
+      "item": "soda",
+      "unit": "瓶",
+      "aRange": [
+        3,
+        8
+      ],
+      "prompt": "我是阿明！貨架一排要擺滿 10 瓶汽水，現在只有 {n} 瓶。點空[ㄎㄨㄥˋ]格補上汽水，補到滿！",
+      "demoHint": "阿明數[ㄕㄨˇ]給你聽：原本 {n} 瓶，接著數[ㄕㄨˇ]補上去的，{n} 再加 {m} 就是 10，所以補了 {m} 瓶喔！再選一次。",
+      "successLine": "對！{n}＋{m}＝10。看到 {n}，就想到再 {m} 個湊成 10，排貨架一下就排好了！"
+    },
+    {
+      "id": "shop-sign",
+      "type": "pic-choice",
+      "npc": "阿明",
+      "avatar": "👦",
+      "codes": [
+        "國Aa-I-4"
+      ],
+      "puzzleLabel": "拼商品名牌",
+      "prompt": "商品名牌掉了！聽聽看「ㄊㄤˊ ㄍㄨㄛˇ」是哪一個？「ㄍㄨㄛˇ」要把 ㄍ、ㄨㄛ 連起來拼喔！",
+      "speakText": "ㄊㄤˊ ㄍㄨㄛˇ，糖果",
+      "options": [
+        {
+          "id": "candy",
+          "label": "ㄊㄤˊ ㄍㄨㄛˇ",
+          "art": "candy",
+          "correct": true
+        },
+        {
+          "id": "soda",
+          "label": "ㄑㄧˋ ㄕㄨㄟˇ",
+          "art": "soda",
+          "correct": false
+        },
+        {
+          "id": "cookie",
+          "label": "ㄅㄧㄥˇ ㄍㄢ",
+          "art": "cookie",
+          "correct": false
+        }
+      ],
+      "demoHint": "阿明慢慢唸：ㄍ—ㄨㄛˇ→果，糖—果，是一顆一顆甜甜的「糖果」喔！再點點看。",
+      "successLine": "對！ㄍ 加 ㄨㄛ 拼成 ㄍㄨㄛ，再加三聲就是「果」。糖果的名牌掛回去了！",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "聽聽看「ㄑㄧˋ ㄕㄨㄟˇ」是哪一個？「ㄕㄨㄟˇ」要把 ㄕ、ㄨㄟ 連起來拼喔！",
+          "speakText": "ㄑㄧˋ ㄕㄨㄟˇ，汽水",
+          "autoSpeak": true,
+          "options": [
+            {
+              "id": "a",
+              "label": "ㄑㄧˋ ㄕㄨㄟˇ",
+              "correct": true,
+              "art": "soda"
+            },
+            {
+              "id": "b",
+              "label": "ㄊㄤˊ ㄍㄨㄛˇ",
+              "correct": false,
+              "art": "candy",
+              "oops": "糖果在罐子裡跳：我是甜甜的 ㄊㄤˊ ㄍㄨㄛˇ 啦！"
+            },
+            {
+              "id": "c",
+              "label": "ㄅㄧㄥˇ ㄍㄢ",
+              "correct": false,
+              "art": "cookie"
+            }
+          ],
+          "demoHint": "阿明慢慢唸：ㄕ—ㄨㄟˇ → 水，汽—水，是冒泡泡的「汽水」！再點點看。",
+          "successLine": "對！ㄕ 加 ㄨㄟ 拼成 ㄕㄨㄟ，再加三聲就是「水」。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "「餅」的注音裡，ㄧ 和 ㄥ 黏在一起變成 ㄧㄥ。哪一個是「餅」的注音？點「🔊 聽聽看」再選！",
+          "speakText": "餅，餅乾的餅",
+          "options": [
+            {
+              "id": "a",
+              "label": "ㄅㄧㄥˇ",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "ㄅㄥˇ",
+              "correct": false,
+              "oops": "少了 ㄧ，餅乾變成「ㄅㄥˇ」，咬下去好像在敲鼓！"
+            },
+            {
+              "id": "c",
+              "label": "ㄅㄧˇ",
+              "correct": false
+            }
+          ],
+          "demoHint": "阿明說：ㄅ 加上 ㄧㄥ，拼成 ㄅㄧㄥˇ。ㄧ 和 ㄥ 要一起出現喔！再點點看。",
+          "successLine": "對！ㄅ 加 ㄧㄥ，拼成 ㄅㄧㄥˇ，餅乾的餅。"
+        }
+      ]
+    },
+    {
+      "id": "shop-word",
+      "type": "pic-choice",
+      "addedLater": true,
+      "npc": "阿明",
+      "avatar": "👦",
+      "codes": [
+        "國Ab-I-1"
+      ],
+      "puzzleLabel": "認識貨架上的字",
+      "prompt": "冰箱上的牌子寫著一個字：「水」。這個字說的是哪一個？",
+      "options": [
+        {
+          "id": "a",
+          "label": "一瓶喝的水",
+          "correct": true,
+          "art": "water"
+        },
+        {
+          "id": "b",
+          "label": "甜甜的糖果",
+          "correct": false,
+          "art": "candy",
+          "oops": "糖果說：我是「糖」，不是「水」喔！"
+        },
+        {
+          "id": "c",
+          "label": "脆脆的餅乾",
+          "correct": false,
+          "art": "cookie",
+          "oops": "餅乾咔滋一聲：我乾乾的，一滴水都沒有！"
+        }
+      ],
+      "demoHint": "阿明說：「水」的樣子，像中間一條小河在流，兩邊濺起水花。口渴時喝的就是它！再點點看。",
+      "successLine": "對！「水」就是澆菜、喝的水。認識一個字，要知道它長[ㄓㄤˇ]什麼樣子、怎麼唸、是什麼意思。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "玩具架上有兩個牌子：「木」和「本」。哪一個是「木頭玩具」的「木」？",
+          "options": [
+            {
+              "id": "a",
+              "label": "木",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "本",
+              "correct": false,
+              "oops": "「本」的身體下面多了一橫，那是書本的「本」喔！"
+            },
+            {
+              "id": "c",
+              "label": "大",
+              "correct": false
+            }
+          ],
+          "demoHint": "阿明說：「木」像一棵樹，上面是樹枝，下面是樹根。再點點看！",
+          "successLine": "對！「木」就像一棵小樹。看字的樣子，就能認出它。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "聽聽看，阿明唸的是哪一個字？點「🔊 聽聽看」可以再聽一次。",
+          "speakText": "日，太陽的日",
+          "autoSpeak": true,
+          "options": [
+            {
+              "id": "a",
+              "label": "日",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "月",
+              "correct": false,
+              "oops": "月亮聽了搖搖頭：我是晚上才出來的「月」喔！"
+            },
+            {
+              "id": "c",
+              "label": "山",
+              "correct": false
+            }
+          ],
+          "demoHint": "阿明再唸一次：日，太陽的日。圓圓的太陽，畫成方方的就是「日」。再點點看！",
+          "successLine": "對！「日」就是太陽。會認、會唸，還知道意思，這個字就學會了。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "「大」的相反，是哪一個字？",
+          "options": [
+            {
+              "id": "a",
+              "label": "小",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "多",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "上",
+              "correct": false,
+              "oops": "「上」的相反是「下」，不是「大」喔！"
+            }
+          ],
+          "demoHint": "阿明說：大大的西瓜、小小的葡萄，「大」的相反就是……再點點看！",
+          "successLine": "對！大和小意思相反。知道字的意思，說話寫字都更清楚。"
+        }
+      ]
+    },
+    {
+      "id": "shop-area",
+      "type": "pic-choice",
+      "npc": "阿明",
+      "avatar": "👦",
+      "codes": [
+        "國Ab-I-5",
+        "數D-1-1"
+      ],
+      "puzzleLabel": "貨架分一區",
+      "prompt": "貨架要分區擺！「文具」這一區，應該放哪一樣東西？",
+      "options": [
+        {
+          "id": "pencil",
+          "label": "鉛筆",
+          "art": "pencil",
+          "correct": true
+        },
+        {
+          "id": "cookie2",
+          "label": "餅乾",
+          "art": "cookie",
+          "correct": false
+        },
+        {
+          "id": "brush",
+          "label": "牙刷",
+          "art": "toothbrush",
+          "correct": false
+        }
+      ],
+      "demoHint": "阿明說：「文具」是寫字、畫畫會用到的東西，像鉛筆、橡皮擦。再點點看！",
+      "successLine": "對！鉛筆是文具；餅乾放「零食」區，牙刷放「日用品」區。分好區，客人一下就找到了！"
+    },
+    {
+      "id": "shop-pay",
+      "type": "coins",
+      "mode": "pay",
+      "npc": "春花嬤",
+      "avatar": "👵",
+      "codes": [
+        "數N-1-4"
+      ],
+      "puzzleLabel": "剛好付錢",
+      "priceRange": [
+        16,
+        39
+      ],
+      "prompt": "菜宅阿嬤要買一把小鏟子，{price} 元。請你從錢盒拿錢，剛好放 {price} 元在櫃檯上！",
+      "demoHint": "春花嬤說：先放大的錢，10 元、10 元……快到了再用 5 元、1 元補。",
+      "successLine": "剛好 {price} 元！你可以用不同的硬幣湊出一樣的錢，菜宅阿嬤開心地買到鏟子了！"
+    },
+    {
+      "id": "shop-change",
+      "type": "coins",
+      "mode": "change",
+      "npc": "春花嬤",
+      "avatar": "👵",
+      "codes": [
+        "數N-1-4"
+      ],
+      "puzzleLabel": "找錢給顧客",
+      "priceRange": [
+        31,
+        46
+      ],
+      "payWith": 50,
+      "prompt": "小鷗買一本小筆記本 {price} 元，她給了 50 元硬幣。要找她多少錢呢？請你從錢盒拿出要找的錢！",
+      "demoHint": "春花嬤用「往上數[ㄕㄨˇ]」找錢：從 {price} 元開始數[ㄕㄨˇ]，數[ㄕㄨˇ]到 50 元，中間差的就是要找的錢。",
+      "successLine": "找了 {goal} 元，{price} 元加上 {goal} 元剛好是 50 元！柑仔店可以開張囉！"
+    },
+    {
+      "id": "shop-thanks",
+      "type": "sentence-build",
+      "npc": "春花嬤",
+      "avatar": "👵",
+      "codes": [
+        "生E-I-4"
+      ],
+      "puzzleLabel": "謝謝光臨",
+      "prompt": "菜宅阿嬤買完東西要走了，幫春花嬤說一句有禮貌的話送客人。",
+      "template": "{0}，{1}！",
+      "slots": [
+        [
+          "謝謝光臨",
+          "謝謝您"
+        ],
+        [
+          "歡迎再來",
+          "慢走喔",
+          "下次見"
+        ]
+      ],
+      "successLine": "「{sentence}」菜宅阿嬤笑咪咪地揮手。說謝謝、幫忙顧店，大家都喜歡來柑仔店！",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "阿明幫春花嬤把貨架排得[˙ㄉㄜ]整整齊齊。春花嬤可以怎麼說？",
+          "options": [
+            {
+              "id": "a",
+              "label": "「謝謝你幫忙，辛苦了！」",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "「哼，本來就該做。」",
+              "correct": false,
+              "oops": "阿明的嘴巴噘得[˙ㄉㄜ]好高，高到可以掛一包糖果！"
+            },
+            {
+              "id": "c",
+              "label": "什麼都不說",
+              "correct": false
+            }
+          ],
+          "demoHint": "春花嬤說：別人幫了忙，要記得說謝謝喔。再點點看！",
+          "successLine": "對！說出謝謝，幫忙的人會覺得[˙ㄉㄜ]好開心。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "客人的零錢掉在地上了，你就在旁邊。可以怎麼做？",
+          "options": [
+            {
+              "id": "a",
+              "label": "幫忙撿起來，還給客人",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "偷偷放進自己的口袋",
+              "correct": false,
+              "oops": "口袋裡的零錢叮噹響，好像在說：我不是你的！"
+            },
+            {
+              "id": "c",
+              "label": "假裝沒看到",
+              "correct": false
+            }
+          ],
+          "demoHint": "春花嬤說：看到別人需要幫忙，可以主動伸出手。再點點看！",
+          "successLine": "對！主動幫忙，就是為[ㄨㄟˋ]大家服務。客人連說了三次謝謝呢！"
+        }
+      ]
+    },
+    {
+      "id": "shop-meal",
+      "type": "pic-choice",
+      "npc": "阿雪姨",
+      "avatar": "👩",
+      "codes": [
+        "健Ea-I-2"
+      ],
+      "puzzleLabel": "零食不當飯",
+      "prompt": "我是隔壁麵攤的阿雪姨。阿明說他想用零食當午餐，你覺得[˙ㄉㄜ]怎麼吃比較好？",
+      "options": [
+        {
+          "id": "meal",
+          "label": "吃一份有菜有飯的午餐",
+          "correct": true
+        },
+        {
+          "id": "snack",
+          "label": "吃三包餅乾就好",
+          "correct": false
+        },
+        {
+          "id": "skip",
+          "label": "不吃午餐，晚上再吃",
+          "correct": false
+        }
+      ],
+      "demoHint": "阿雪姨說：零食只能偶爾吃一點，三餐要好好吃，身體才有力氣長[ㄓㄤˇ]大喔！再點點看。",
+      "successLine": "對！三餐要按時吃、有菜有飯，零食只是偶爾的小點心。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "早上起床好匆忙，早餐要怎麼辦？",
+          "options": [
+            {
+              "id": "a",
+              "label": "坐下來吃一份早餐，再出門",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "不吃早餐，直接跑去上學",
+              "correct": false,
+              "oops": "上課時肚子咕嚕咕嚕叫，全班都轉頭看！"
+            },
+            {
+              "id": "c",
+              "label": "只喝一瓶汽水",
+              "correct": false
+            }
+          ],
+          "demoHint": "阿雪姨說：早餐是一天的第一餐，吃飽了才有力氣上課喔。再點點看！",
+          "successLine": "對！早餐要好好吃，一整個早上都有精神。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "吃飯的時候，怎麼吃對身體比較好？",
+          "options": [
+            {
+              "id": "a",
+              "label": "慢慢咬、慢慢吞，青菜也要吃",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "三口就把一碗飯吞完",
+              "correct": false,
+              "oops": "吞太快噎到了，阿雪姨趕快遞一杯水！"
+            },
+            {
+              "id": "c",
+              "label": "只挑肉吃，青菜都留下",
+              "correct": false
+            }
+          ],
+          "demoHint": "阿雪姨說：慢慢吃才好消化，青菜、飯和肉都要吃一點。再點點看！",
+          "successLine": "對！細嚼慢嚥、什麼都吃一點，身體就會健康長[ㄓㄤˇ]大。"
+        }
+      ]
+    },
+    {
+      "id": "shop-expire",
+      "type": "pic-choice",
+      "npc": "阿雪姨",
+      "avatar": "👩",
+      "codes": [
+        "健Eb-I-1"
+      ],
+      "puzzleLabel": "買東西先看看",
+      "prompt": "買一瓶牛奶的時候，要先看看什麼？",
+      "options": [
+        {
+          "id": "check",
+          "label": "有沒有過期、包裝有沒有破",
+          "art": "milkCheck",
+          "correct": true
+        },
+        {
+          "id": "color",
+          "label": "包裝的顏色漂不漂亮",
+          "art": "milkColor",
+          "correct": false
+        },
+        {
+          "id": "front",
+          "label": "哪一瓶放在最前面",
+          "art": "milkFront",
+          "correct": false
+        }
+      ],
+      "demoHint": "阿雪姨說：過期或破掉的食物，吃了會肚子[˙ㄗ]痛。買之前要先看日期和包裝喔！再點點看。",
+      "successLine": "對！先看有沒有過期、包裝有沒有破，買到安全的食物，吃了才健康。"
+    }
+  ]
+}

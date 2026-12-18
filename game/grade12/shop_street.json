@@ -1,0 +1,74 @@
+{
+  "note": "一二年級島商店街（2026-12-12 Ryan：一年級（＝一二年級島）也要有商店街道任務；四年級也會玩這座島，所以商店在一四年級要略微不同）。開放條件 unlockScene（小村柑仔店完成）。規則照四年級市集：買東西只用金幣、題目絕不當門票；老闆的「小煩惱」只出玩家學過的知識點當複習（trouble：每間店每天約 15%、整條街一天最多 1 個），幫忙後得到那位老闆的感謝折扣（當次或下次，打 8 折，存著不過期），答錯不扣任何東西；「聽老闆聊聊」只聊天不出題。young＝一二年級玩家：題目取自 設計文件/知識點/一二年級知識點清單.json（一年級段＋二年級段），只出他在這座島做過的步驟所涵蓋的代碼。older＝四年級玩家（判斷在 src/engine/shopAudience.ts）：題目改出他在四年級島學過的課（g4Lessons 對到複習卡 g4-<lessonId>），沒有可複習的就只聊天；口氣對大孩子、不強制注音字型。選項能畫的都有圖：art＝picArt 圖卡、coins＝硬幣組合（renderCoin）、items＝幾個小圖（renderSmallArt）。價格與金幣匯率在 src/engine/coinRates.ts（兩島相同）。",
+  "unlockScene": "g1-shop",
+  "coupon": { "percent": 20 },
+  "trouble": { "chancePerDay": 0.15, "maxPerDay": 1 },
+  "shops": [
+    {
+      "id": "style",
+      "kind": "accessory",
+      "wearer": "player",
+      "name": "阿明的海風造型屋",
+      "icon": "🎩",
+      "owner": "阿明",
+      "greeting": { "young": "歡迎光臨！帽子、眼鏡、髮夾，戴上去就有新造型，想換就換喔！", "older": "嘿，大朋友！有幾樣只有風島才有的款式，戴回你的島上一定很特別。" },
+      "chat": {
+        "young": ["海邊太陽很大，戴帽子可以遮陽。", "漁夫帽的帽簷一圈往下垂，海風吹也不容易掉。"],
+        "older": ["風島的東北季風很強，所以這裡的帽子都要能綁緊或壓低帽簷。", "貝殼髮夾是照扇貝的樣子做的；真的貝殼要留在海邊，那是寄居蟹的家。"]
+      }
+    },
+    {
+      "id": "pal",
+      "kind": "accessory",
+      "wearer": "companion",
+      "name": "玉蘭姨的小夥伴裝扮鋪",
+      "icon": "✨",
+      "owner": "玉蘭姨",
+      "greeting": { "young": "小夥伴也想打扮嗎？小草帽、小領巾都剛好合牠的頭喔！", "older": "你的小夥伴跟著你跑了好多座島吧？給牠挑一件紀念一下。" },
+      "chat": {
+        "young": ["小夥伴頭上有一排一排的外鰓，帽子要做小小的才不會壓到。", "跑跳的時候，領巾會跟著晃來晃去，好可愛。"],
+        "older": ["小夥伴的外鰓會跟著心情擺動，帽子做得小，牠才舒服。", "水手領巾是照碼頭船員的制服做的。"]
+      }
+    },
+    {
+      "id": "souvenir",
+      "kind": "souvenir",
+      "unlockScene": "g1-blocks",
+      "unlockNote": "2026-12-12 Ryan：「等市集好以後，再過一陣子解任務才會出現新的紀念品店」。比照四年級：商店街（g1-shop）開放後，再做完下一幕積木工坊（g1-blocks）才開；開店原因由春花嬤的招呼語說出來。擺放清單另有 HUD「🏡 我的紀念品」入口，不用等店開。",
+      "name": "春花嬤的風島紀念品店",
+      "icon": "🪨",
+      "owner": "春花嬤",
+      "greeting": { "young": "積木工坊蓋好以後，來島上玩的客人變多了，春花嬤就把島上的寶貝做成小擺飾，開了這間店！買回去擺在家門口吧！", "older": "積木工坊蓋好以後，來島上的客人變多了，我就開了這間紀念品店。風島的紀念品只有這裡買得到，帶回四年級的島上擺，大家都會問你去過哪裡。" },
+      "chat": {
+        "young": ["海邊黑黑的石柱叫玄武岩，摸起來有點粗粗的。", "石滬是用石頭圍在海邊的，退潮時魚就留在裡面。"],
+        "older": ["柱狀玄武岩是火山熔岩冷卻收縮時裂開形成的，所以常常是六角形。", "雙心石滬是老祖先用石頭疊的捕魚陷阱，利用漲潮退潮抓魚。"]
+      }
+    }
+  ],
+  "questions": {
+    "young": [
+      { "id": "y-coins-6", "shop": "souvenir", "codes": ["數N-1-4"], "text": "一包餅乾 6 元，要給哪些錢剛[ㄍㄤ]好？", "options": [{ "label": "5 元和 1 元", "coins": [5, 1] }, { "label": "5 元和 5 元", "coins": [5, 5] }, { "label": "10 元和 1 元", "coins": [10, 1] }], "answer": 0, "explain": "5 元加 1 元是 6 元，剛[ㄍㄤ]剛好！" },
+      { "id": "y-change-3", "shop": "souvenir", "codes": ["數N-1-4"], "text": "糖果 7 元，客人給我 10 元，我要找回哪些錢？", "options": [{ "label": "3 個 1 元", "coins": [1, 1, 1] }, { "label": "1 個 5 元", "coins": [5] }, { "label": "2 個 1 元", "coins": [1, 1] }], "answer": 0, "explain": "從 7 往上數到 10：8、9、10，要找 3 元。" },
+      { "id": "y-make-ten", "shop": "style", "codes": ["數N-1-3"], "text": "糖果罐裡有 7 顆糖果，還要再放幾顆，才會剛[ㄍㄤ]好 10 顆？", "options": [{ "label": "3 顆", "items": { "art": "candy", "n": 3 } }, { "label": "2 顆", "items": { "art": "candy", "n": 2 } }, { "label": "4 顆", "items": { "art": "candy", "n": 4 } }], "answer": 0, "explain": "7 和 3 合起來是 10。" },
+      { "id": "y-add-story", "shop": "pal", "codes": ["數N-1-2"], "text": "早上賣出 4 顆彈珠，下午又賣出 3 顆，今天一共賣出幾顆？", "options": [{ "label": "7 顆", "items": { "art": "marble", "n": 7 } }, { "label": "6 顆", "items": { "art": "marble", "n": 6 } }, { "label": "1 顆", "items": { "art": "marble", "n": 1 } }], "answer": 0, "explain": "4 加 3 等於 7，是「添加」的加法。" },
+      { "id": "y-thanks", "shop": "souvenir", "codes": ["生E-I-4"], "text": "客人幫我把掉在地上的小擺飾撿起來，我應該說什麼？", "options": [{ "label": "謝謝你！" }, { "label": "快放下啦！" }, { "label": "（假裝沒看見）" }], "answer": 0, "explain": "別人幫忙的時候，說一聲「謝謝」，大家都會很開心。" },
+      { "id": "y-milk", "shop": "souvenir", "codes": ["健Eb-I-1"], "text": "我要幫店裡買鮮奶，先看哪裡最重要？", "options": [{ "label": "看保存期限", "art": "milkCheck" }, { "label": "看盒子漂不漂亮", "art": "milkColor" }, { "label": "拿最前面那一盒", "art": "milkFront" }], "answer": 0, "explain": "買吃的東西，先看有沒有過期，才安全。" },
+      { "id": "y-meal", "shop": "pal", "codes": ["健Ea-I-2"], "text": "快吃午餐了，肚子有一點餓，怎麼做比較好？", "options": [{ "label": "等一下好好吃正餐", "art": "breakfast" }, { "label": "先吃一大把糖果", "art": "candy" }, { "label": "先喝一大瓶汽水", "art": "soda" }], "answer": 0, "explain": "正餐吃得好，身體才有力氣；糖果、汽水不能代替吃飯。" },
+      { "id": "y-wash", "shop": "style", "codes": ["健Da-I-1"], "text": "摸完錢，要吃點心之前，要先做什麼？", "options": [{ "label": "用肥皂洗手", "art": "soap" }, { "label": "直接拿起來吃", "art": "cookie" }, { "label": "先去玩陀螺", "art": "top" }], "answer": 0, "explain": "錢被很多人摸過，吃東西前要先洗手。" },
+      { "id": "y-sort", "shop": "souvenir", "codes": ["數D-1-1"], "text": "我在整理貨架，哪一樣和另外兩樣不是同一類？", "options": [{ "label": "釘子", "art": "nail" }, { "label": "糖果", "art": "candy" }, { "label": "餅乾", "art": "cookie" }], "answer": 0, "explain": "糖果和餅乾都是零食，釘子是工具，要放在別的地方。" },
+      { "id": "y-old-toy", "shop": "style", "codes": ["國Ca-I-1"], "text": "春花嬤小時候常玩的古早味玩具是哪一個？", "options": [{ "label": "陀螺", "art": "top" }, { "label": "麥芽糖", "art": "malt" }, { "label": "汽水", "art": "soda" }], "answer": 0, "explain": "陀螺是古早味的玩具；麥芽糖和汽水是吃的、喝的。" },
+      { "id": "y2-change-500", "shop": "souvenir", "codes": ["數N-2-5"], "text": "小燈塔擺飾賣 350 元，客人給我 500 元，我要找多少錢？", "options": [{ "label": "150 元" }, { "label": "250 元" }, { "label": "850 元" }], "answer": 0, "explain": "500 減 350 等於 150。" },
+      { "id": "y2-estimate", "shop": "style", "codes": ["數N-2-4"], "text": "一頂帽子 198 元、一條領巾 103 元，兩樣大約要準備幾百元？", "options": [{ "label": "大約 300 元" }, { "label": "大約 200 元" }, { "label": "大約 400 元" }], "answer": 0, "explain": "198 大約是 200，103 大約是 100，合起來大約 300 元。" },
+      { "id": "y2-missing", "shop": "pal", "codes": ["數N-2-3"], "text": "小領巾賣掉 25 條以後，還剩下 40 條。本來有幾條？", "options": [{ "label": "65 條" }, { "label": "15 條" }, { "label": "55 條" }], "answer": 0, "explain": "剩下的 40 條加上賣掉的 25 條，就是本來的 65 條。" },
+      { "id": "y2-swap", "shop": "souvenir", "codes": ["數R-2-3"], "text": "一盒有 4 顆彈珠，買 3 盒；一盒有 3 顆，買 4 盒。哪一種比較多？", "options": [{ "label": "一樣多" }, { "label": "4 顆裝的比較多" }, { "label": "3 顆裝的比較多" }], "answer": 0, "explain": "4 個 3 和 3 個 4 都是 12，一樣多。" }
+    ],
+    "older": [
+      { "id": "o-rounding", "shop": "style", "codes": ["數N-4-4"], "g4Lessons": ["market-rounding"], "text": "漁夫帽 248 枚、貝殼髮夾 152 枚。用四捨五入取概數到百位，兩樣大約要準備幾枚金幣？", "options": [{ "label": "大約 400 枚" }, { "label": "大約 300 枚" }, { "label": "大約 500 枚" }], "answer": 0, "explain": "248 ≈ 200、152 ≈ 200，合起來大約 400 枚。" },
+      { "id": "o-multiply", "shop": "souvenir", "codes": ["數N-4-2"], "g4Lessons": ["market-big-mul-div"], "text": "碼頭的風鈴一串 125 元，船長要訂 8 串掛在船上，一共要多少元？", "options": [{ "label": "1000 元" }, { "label": "900 元" }, { "label": "1250 元" }], "answer": 0, "explain": "125 × 8 = 1000。" },
+      { "id": "o-24h", "shop": "souvenir", "codes": ["數N-4-13"], "g4Lessons": ["farm-24h"], "text": "商店街晚上 7 點半打烊，用 24 小時制要怎麼寫？", "options": [{ "label": "19:30" }, { "label": "7:30" }, { "label": "17:30" }], "answer": 0, "explain": "晚上的時刻加 12：7 點半就是 19:30。" },
+      { "id": "o-measure", "shop": "pal", "codes": ["國Ab-Ⅱ-9"], "g4Lessons": ["farm-measure-words"], "text": "阿順船長在寫清單：「補一（　）漁網」，括號裡填哪個量詞最合適？", "options": [{ "label": "張" }, { "label": "條" }, { "label": "匹" }], "answer": 0, "explain": "漁網是一大片可以攤開的東西，用「張」。" },
+      { "id": "o-choose", "shop": "style", "codes": ["社Db-Ⅱ-1"], "g4Lessons": ["market-save-spend"], "text": "你想買船長帽，可是也想存錢買紀念品帶回自己的島。怎麼做比較好？", "options": [{ "label": "先想想哪個比較需要，比較後再決定" }, { "label": "兩樣都先買，金幣不夠再說" }, { "label": "跟別人借金幣來買" }], "answer": 0, "explain": "資源有限，消費前先評估需要和想要，再做選擇。" },
+      { "id": "o-tone", "shop": "pal", "codes": ["國Ac-Ⅱ-4"], "g4Lessons": ["market-trade-talk"], "text": "客人問：「請問小領巾還有藍色的嗎？」哪一句回答的語氣最有禮貌？", "options": [{ "label": "有喔！我幫您找找看，請稍等一下。" }, { "label": "自己找啦。" }, { "label": "沒有，下一位。" }], "answer": 0, "explain": "語氣溫和、說清楚，聽的人感覺被尊重。" }
+    ]
+  }
+}

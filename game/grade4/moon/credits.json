@@ -1,0 +1,22 @@
+{
+  "note": "天文望遠鏡月亮的真實照片（放大看坑洞時淡入，並依今天的月相遮出亮面）與月亮背面照片。取自 Wikimedia Commons，縮小並重新壓縮。",
+  "photos": {
+    "moon-full": {
+      "file": "moon-full.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "author": "Gregory H. Revera",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "modified": "resized (1280 px)",
+      "disk": { "cx": 640, "cy": 620, "r": 530, "w": 1280, "h": 1216 }
+    },
+    "moon-farside": {
+      "file": "moon-farside.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Moon_farside_LRO_5000.jpg",
+      "author": "NASA",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "modified": "resized (960 px)"
+    }
+  }
+}

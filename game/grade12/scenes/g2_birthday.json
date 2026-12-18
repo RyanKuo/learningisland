@@ -1,0 +1,295 @@
+{
+  "id": "g2-birthday",
+  "title": "島嶼生日慶典",
+  "grade": 2,
+  "icon": "🎂",
+  "intro": {
+    "speaker": "石滬阿公",
+    "avatar": "👴",
+    "lines": [
+      "小島從剛開始的空地，慢慢變成大家一起生活的地方，今天正好滿一週年。",
+      "我們把照片和故事整理起來，再邀請每個家庭分享自己喜歡的慶祝方式。"
+    ]
+  },
+  "doneToast": "🎂 島嶼生日慶典開始了！",
+  "doneLine": "小島生日慶典完成了！這本相簿記下每個人一起生活、一起幫忙的故事。阿順船長說他在海上遇到新的島，去碼頭聽他說說吧！",
+  "steps": [
+    {
+      "id": "birthday-reflect",
+      "type": "action",
+      "npc": "石滬阿公",
+      "avatar": "👴",
+      "codes": [
+        "生A-I-3"
+      ],
+      "puzzleLabel": "挑一張成長照片",
+      "prompt": "看看島嶼相簿，挑一張最想放進生日紀念頁的照片，想想自己做過哪些事。",
+      "actionLabel": "放進相簿",
+      "successLine": "照片放進去了！回想自己做過的事情，可以看見一路上的成長。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "看相簿時，小鷗發現自己以前不敢跟別人打招呼，現在會了。這代表什麼？",
+          "options": [
+            {
+              "id": "a",
+              "label": "我長[ㄓㄤˇ]大了，也進步了",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "照片拍錯了",
+              "correct": false,
+              "oops": "阿公把照片拿近看：沒錯呀，就是你！"
+            },
+            {
+              "id": "c",
+              "label": "什麼都沒有變",
+              "correct": false
+            }
+          ],
+          "demoHint": "石滬阿公說：比一比以前和[ㄏㄢˋ]現在，就能看見自己的改變。再點點看！",
+          "successLine": "對！回頭看看自己，就會發現一路上的成長。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "做完一件事，想一想「哪裡做得[˙ㄉㄜ]好、哪裡可以更好」。這樣做有什麼好處？",
+          "options": [
+            {
+              "id": "a",
+              "label": "下次可以做得[˙ㄉㄜ]更好",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "可以少做一點事",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "以後都不用再做了",
+              "correct": false,
+              "oops": "阿公摸摸鬍子：想一想就不用做？那阿公也要來想一想！"
+            }
+          ],
+          "demoHint": "石滬阿公說：想一想自己做過的事，是為[ㄨㄟˋ]了下一次更進步。再點點看！",
+          "successLine": "對！常常想一想自己，下次就會做得[˙ㄉㄜ]更好。"
+        }
+      ]
+    },
+    {
+      "id": "birthday-improve",
+      "type": "pic-choice",
+      "npc": "小鷗",
+      "avatar": "👧",
+      "codes": [
+        "生F-I-4"
+      ],
+      "puzzleLabel": "想想下次可以怎麼做",
+      "prompt": "大家準備慶典時發現邀請卡送得太晚。下次可以怎麼調整做法？",
+      "options": [
+        {
+          "id": "plan",
+          "label": "提早排好步驟，留時間送卡片",
+          "correct": true
+        },
+        {
+          "id": "forget",
+          "label": "下次不邀請任何人",
+          "correct": false
+        },
+        {
+          "id": "rush",
+          "label": "等到最後一刻再開始",
+          "correct": false
+        }
+      ],
+      "demoHint": "想一想這次遇到的小困難，下次可以在哪一步提早準備。",
+      "successLine": "提早安排時間，下次就能更從容地送出邀請卡。"
+    },
+    {
+      "id": "birthday-summary",
+      "type": "order-cards",
+      "npc": "石滬阿公",
+      "avatar": "👴",
+      "codes": [
+        "國Ad-I-2"
+      ],
+      "puzzleLabel": "整理一週年故事",
+      "prompt": "把相簿裡的三張照片排好，說出島嶼故事的大意。",
+      "cards": [
+        "大家來到小島，開始一起生活。",
+        "鎮民分工完成菜園、貨倉和郵局。",
+        "大家在一週年慶典分享回憶。"
+      ],
+      "demoHint": "先說故事開始，再說大家做了什麼，最後說現在的慶典。",
+      "successLine": "故事排好了！用幾句話說出事情的重點，就是故事的大意。"
+    },
+    {
+      "id": "birthday-culture",
+      "type": "pic-choice",
+      "npc": "廟口阿公",
+      "avatar": "👴",
+      "codes": [
+        "國Cc-I-1"
+      ],
+      "puzzleLabel": "聽聽不同的慶祝故事",
+      "prompt": "廟口阿公分享舞獅對他家的特別回憶。聽到別人分享自己的節慶習慣時，可以怎麼做？",
+      "options": [
+        {
+          "id": "listen",
+          "label": "專心聽，也尊重每個家庭不同的故事",
+          "correct": true
+        },
+        {
+          "id": "judge",
+          "label": "說別人的慶祝方式一定不對",
+          "correct": false
+        },
+        {
+          "id": "interrupt",
+          "label": "不等他說完就換話題",
+          "correct": false
+        }
+      ],
+      "demoHint": "每個家庭都有自己的回憶和喜歡的方式，可以先聽聽看。",
+      "successLine": "阿公很開心有人願意聽他的故事。不同家庭的慶祝回憶都值得尊重。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "端午節的時候，大家常常吃什麼？",
+          "options": [
+            {
+              "id": "a",
+              "label": "粽子",
+              "art": "zongzi",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "月餅",
+              "art": "mooncake",
+              "correct": false,
+              "oops": "月餅說：我是中秋節才出場的啦！"
+            },
+            {
+              "id": "c",
+              "label": "湯圓",
+              "art": "tangyuan",
+              "correct": false
+            }
+          ],
+          "demoHint": "廟口阿公說：端午節會划龍舟，也會吃包得[˙ㄉㄜ]尖尖的……再點點看！",
+          "successLine": "對！端午節吃粽子、划龍舟。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "中秋節的晚上，很多家庭會一起做什麼？",
+          "options": [
+            {
+              "id": "a",
+              "label": "賞月、吃月餅",
+              "correct": true,
+              "art": "moon"
+            },
+            {
+              "id": "b",
+              "label": "堆雪人",
+              "art": "snowman",
+              "correct": false,
+              "oops": "中秋節的台灣沒有雪啦，雪人會熱到融化！"
+            },
+            {
+              "id": "c",
+              "label": "放鞭炮拜年",
+              "art": "firecracker",
+              "correct": false
+            }
+          ],
+          "demoHint": "廟口阿公說：中秋節的月亮又圓又亮，大家會一起抬頭看……再點點看！",
+          "successLine": "對！中秋節一家人賞月、吃月餅。"
+        }
+      ]
+    },
+    {
+      "id": "birthday-community",
+      "type": "sentence-build",
+      "npc": "石滬阿公",
+      "avatar": "👴",
+      "codes": [
+        "國Cb-I-2"
+      ],
+      "puzzleLabel": "寫下小島的共同回憶",
+      "prompt": "挑選詞卡，把家人、鄰居和小島的關係寫進相簿。",
+      "template": "島上的家人和鄰居一起{0}，廟口阿公分享{1}，大家把回憶放進{2}。",
+      "slots": [
+        [
+          "生活和幫忙",
+          "各自忙自己的事",
+          "躲起來"
+        ],
+        [
+          "他家的節慶故事",
+          "一張空白紙",
+          "窗戶尺寸"
+        ],
+        [
+          "小島相簿",
+          "貨物清單",
+          "郵差的郵袋"
+        ]
+      ],
+      "successLine": "相簿記下了大家的故事：「{sentence}」小島因為彼此照顧而更熱鬧。",
+      "reviews": [
+        {
+          "type": "pic-choice",
+          "prompt": "颱風過後，鄰居們一起清理街道。這件事讓你知道什麼？",
+          "options": [
+            {
+              "id": "a",
+              "label": "鄰居會互相幫忙，大家一起照顧小島",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "每個人只要管自己的家",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "清理街道是別人的事",
+              "correct": false,
+              "oops": "大家都說是別人的事，結果樹枝堆到比房子還高！"
+            }
+          ],
+          "demoHint": "石滬阿公說：小島上的人，就像一個大家庭。再點點看！",
+          "successLine": "對！鄰居互相幫忙，小島才會越來越好。"
+        },
+        {
+          "type": "pic-choice",
+          "prompt": "故事裡，阿嬤每天幫全家人煮飯。小鷗可以怎麼回應家人的照顧？",
+          "options": [
+            {
+              "id": "a",
+              "label": "幫忙擺碗筷，跟阿嬤說謝謝",
+              "correct": true
+            },
+            {
+              "id": "b",
+              "label": "嫌飯菜不好吃",
+              "correct": false
+            },
+            {
+              "id": "c",
+              "label": "吃完就跑去玩",
+              "correct": false,
+              "oops": "碗筷沒收，阿嬤一個人洗到月亮都出來了……"
+            }
+          ],
+          "demoHint": "石滬阿公說：家人照顧我們，我們也可以幫家人做一點事。再點點看！",
+          "successLine": "對！幫忙做家事、說謝謝，家人會覺得[˙ㄉㄜ]好溫暖。"
+        }
+      ]
+    }
+  ]
+}

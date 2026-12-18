@@ -1,0 +1,15 @@
+{
+  "note": "各島紀念品店目錄（2026-12-12 Ryan：每個島有賣自己島的紀念品店，未來跨島可以去別的島拿回來擺）。island＝哪座島的紀念品店才買得到（只賣該島特色）；價格只寫級距 tier（金額在 src/engine/coinRates.ts 的 PRICE_TIERS，兩島同級同價）。買到的紀念品存在帳號層收藏 learning-island-souvenirs-v1（engine/souvenirs.ts），擺放位置依島分開記，所以任何一座島都能擺。assetId：涉及真實地景／文化的紀念品，指向 public/assets/catalog/assets.json 已登錄的素材（說明與授權照片沿用那裡，點擺好的紀念品會開素材卡）。模型在 engine/souvenirs.ts 的 makeSouvenirModel，顏色查 engine/humanoid/palette.ts 的 CLOTH，不寫新色碼。audience: older＝只有四年級玩家在一二年級島看得到。",
+  "items": [
+    { "id": "sv-basalt", "name": "玄武岩柱小擺飾", "icon": "🪨", "island": "grade12", "tier": "t150", "assetId": "landform/columnar-basalt", "fact": "風島海邊一根一根的黑色石柱，是很久以前火山岩漿冷卻後裂開形成的。" },
+    { "id": "sv-weir", "name": "雙心石滬小模型", "icon": "💞", "island": "grade12", "tier": "t200", "assetId": "culture/twin-heart-weir", "fact": "用石頭在海邊圍成兩顆心，漲潮魚游進來、退潮就留在裡面，是島上老祖先抓魚的智慧。" },
+    { "id": "sv-windmill", "name": "海風小風車", "icon": "🌬️", "island": "grade12", "tier": "t180", "assetId": "facility/wind-turbine", "fact": "東北季風吹來，小風車就呼呼轉，和島上的大風車一樣。" },
+    { "id": "sv-lighthouse", "name": "港口小燈塔", "icon": "🗼", "island": "grade12", "tier": "t240", "fact": "晚上亮燈，幫海上的船找到回港的路。" },
+    { "id": "sv-boat", "name": "碼頭小漁船", "icon": "⛵", "island": "grade12", "tier": "t260", "audience": "older", "fact": "大孩子限定！阿順船長的小漁船模型，船頭漆著一雙眼睛。" },
+
+    { "id": "sv-scarecrow", "name": "農場小稻草人", "icon": "🌾", "island": "demo4", "tier": "t150", "fact": "四年級島農場的守護者，戴著草帽站在菜園邊。" },
+    { "id": "sv-cart", "name": "市集小攤車", "icon": "🛒", "island": "demo4", "tier": "t200", "fact": "小鎮市集的水果攤車，上面堆滿當季水果。" },
+    { "id": "sv-cabin", "name": "山林小木屋", "icon": "🛖", "island": "demo4", "tier": "t240", "fact": "淺山步道旁的小木屋，登山客阿岳常在這裡休息。" },
+    { "id": "sv-mailbox", "name": "鎮公所小郵筒", "icon": "📮", "island": "demo4", "tier": "t180", "fact": "綠色寄平信、紅色寄限時，寫封信寄給朋友吧。" }
+  ]
+}
