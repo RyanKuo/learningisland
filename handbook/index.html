@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>國小生聰明用 AI 手冊｜學習島小鎮</title>
+<meta name="description" content="給國小生的 AI 使用手冊：先自己想，再請 AI 幫忙，最後自己檢查。學習島小鎮整理，免費閱讀。">
+<style>
+  :root{
+    --sky:#dff3ff; --sea:#2a9d8f; --sea-dark:#1f7a6e; --sun:#ffb703;
+    --coral:#ff7b54; --ink:#2b3a42; --paper:#fffdf6; --card:#ffffff;
+    --soft:#eaf7f3; --warn:#fff1e6; --bad:#ffe8e8; --good:#e6f6ec;
+    --radius:20px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",system-ui,-apple-system,sans-serif;
+    background:linear-gradient(180deg,var(--sky) 0%, #f4fbff 320px, var(--paper) 640px);
+    color:var(--ink); font-size:19px; line-height:1.85;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:780px; margin:0 auto; padding:0 18px 60px;}
+  /* 封面 */
+  .cover{text-align:center; padding:52px 10px 8px;}
+  .cover .tag{display:inline-block; background:var(--sea); color:#fff; font-weight:700;
+    padding:4px 18px; border-radius:999px; font-size:16px; letter-spacing:2px;}
+  .cover h1{font-size:clamp(38px,9vw,58px); line-height:1.25; margin:18px 0 6px; color:#14532d;}
+  .cover h1 .ai{color:var(--coral);}
+  .cover .slogan{font-size:clamp(22px,5.5vw,30px); font-weight:800; color:var(--sea-dark); margin:10px 0;}
+  .cover .sub{font-size:19px; color:#4a5a63;}
+  .island{font-size:64px; line-height:1; margin:14px 0 2px;}
+  .who{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:26px 0 6px; text-align:left;}
+  .who div{background:var(--card); border-radius:var(--radius); padding:16px 18px;
+    box-shadow:0 4px 14px rgba(42,157,143,.12);}
+  .who b{color:var(--sea-dark); display:block; font-size:20px; margin-bottom:4px;}
+  @media(max-width:560px){.who{grid-template-columns:1fr;}}
+  .play-btn{display:inline-block; background:var(--sun); color:#5c3d00; font-weight:800;
+    font-size:21px; padding:14px 34px; border-radius:999px; text-decoration:none;
+    box-shadow:0 5px 0 #e09c00; margin:20px 0 6px;}
+  .play-btn:active{transform:translateY(3px); box-shadow:0 2px 0 #e09c00;}
+  .play-note{font-size:15px; color:#6b7a82;}
+  /* 章節 */
+  section{background:var(--card); border-radius:26px; padding:30px 26px; margin:26px 0;
+    box-shadow:0 6px 20px rgba(43,58,66,.08);}
+  .kicker{color:var(--coral); font-weight:800; letter-spacing:3px; font-size:15px;}
+  h2{font-size:clamp(27px,6.5vw,36px); line-height:1.35; margin:4px 0 14px; color:#14532d;}
+  p{margin:10px 0;}
+  .motto{margin-top:18px; padding:12px 18px; background:var(--soft); border-radius:14px;
+    font-weight:800; color:var(--sea-dark); text-align:center; font-size:19px;}
+  /* 三動作 */
+  .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:18px 0;}
+  @media(max-width:620px){.steps{grid-template-columns:1fr;}}
+  .step{background:var(--soft); border-radius:var(--radius); padding:18px; text-align:center;}
+  .step .num{width:46px; height:46px; line-height:46px; margin:0 auto 8px; border-radius:50%;
+    background:var(--sea); color:#fff; font-size:24px; font-weight:800;}
+  .step b{display:block; font-size:21px; margin-bottom:6px;}
+  .step p{font-size:17px; margin:0;}
+  /* 目錄 */
+  .toc{list-style:none; columns:2; column-gap:28px; margin-top:8px;}
+  @media(max-width:560px){.toc{columns:1;}}
+  .toc li{padding:5px 0; break-inside:avoid;}
+  .toc a{color:var(--ink); text-decoration:none;}
+  .toc a:hover{color:var(--sea-dark); text-decoration:underline;}
+  .toc .n{display:inline-block; width:28px; height:28px; line-height:28px; text-align:center;
+    background:var(--sky); border-radius:50%; font-weight:800; color:var(--sea-dark);
+    margin-right:8px; font-size:15px;}
+  /* 對照表 */
+  .vs{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:16px 0;}
+  @media(max-width:620px){.vs{grid-template-columns:1fr;}}
+  .vs .col{border-radius:var(--radius); padding:18px 20px;}
+  .vs .yes{background:var(--good);}
+  .vs .no{background:var(--bad);}
+  .vs h3{font-size:21px; margin-bottom:8px;}
+  .vs ul{list-style:none;}
+  .vs li{padding:4px 0 4px 28px; position:relative;}
+  .vs .yes li::before{content:"✓"; position:absolute; left:2px; color:var(--sea-dark); font-weight:800;}
+  .vs .no li::before{content:"✕"; position:absolute; left:2px; color:#d64545; font-weight:800;}
+  .callout{background:var(--warn); border-left:6px solid var(--sun); border-radius:12px;
+    padding:14px 18px; margin:16px 0;}
+  .callout b{color:#9a6200;}
+  .think{background:#eef4ff; border-radius:var(--radius); padding:16px 20px; margin:16px 0;}
+  .think b{color:#2b5ea7;}
+  blockquote{background:var(--soft); border-radius:14px; padding:14px 20px; margin:14px 0; font-size:19px;}
+  blockquote.bad{background:var(--bad);}
+  blockquote.good{background:var(--good);}
+  .label{font-weight:800; margin-top:16px;}
+  .label.bad{color:#d64545;} .label.good{color:var(--sea-dark);}
+  ul.plain{margin:8px 0 8px 26px;}
+  ul.plain li{padding:3px 0;}
+  .redline{list-style:none; margin:12px 0;}
+  .redline li{background:var(--bad); border-radius:12px; padding:10px 16px 10px 44px;
+    margin:8px 0; position:relative; font-weight:700;}
+  .redline li::before{content:"🚫"; position:absolute; left:12px;}
+  .big3{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:16px 0;}
+  @media(max-width:620px){.big3{grid-template-columns:1fr;}}
+  .big3 div{background:var(--sky); border-radius:var(--radius); padding:16px 18px; text-align:center;}
+  .big3 b{display:block; font-size:20px; color:var(--sea-dark); margin-bottom:4px;}
+  .big3 p{font-size:17px; margin:0;}
+  /* 練習題 */
+  .quiz{border:2px solid var(--sky); border-radius:var(--radius); padding:18px 20px; margin:16px 0;}
+  .quiz .q{font-weight:700; font-size:20px; margin-bottom:12px;}
+  .quiz .opts{display:flex; gap:10px; flex-wrap:wrap;}
+  .quiz button{font:inherit; font-size:18px; font-weight:800; cursor:pointer;
+    border:2px solid var(--sea); background:#fff; color:var(--sea-dark);
+    border-radius:999px; padding:8px 22px;}
+  .quiz button:hover{background:var(--soft);}
+  .quiz button.right{background:var(--sea); color:#fff;}
+  .quiz button.wrong{background:#d64545; border-color:#d64545; color:#fff;}
+  .quiz button:disabled{cursor:default; opacity:.85;}
+  .quiz .fb{display:none; margin-top:12px; padding:12px 16px; border-radius:12px; font-size:18px;}
+  .quiz .fb.show{display:block;}
+  .quiz .fb.ok{background:var(--good);}
+  .quiz .fb.no{background:var(--bad);}
+  #score{font-weight:800; text-align:center; font-size:21px; color:var(--sea-dark); margin-top:6px;}
+  /* 約定 */
+  .promise{list-style:none; margin:14px 0;}
+  .promise li{margin:10px 0;}
+  .promise label{display:flex; gap:12px; align-items:flex-start; background:var(--soft);
+    border-radius:14px; padding:14px 18px; cursor:pointer; font-size:19px;}
+  .promise input{width:26px; height:26px; margin-top:4px; accent-color:var(--sea); flex:none;}
+  .promise li.done label{background:var(--good); text-decoration:line-through; color:#4a6b57;}
+  #promise-msg{text-align:center; font-weight:800; color:var(--sea-dark); font-size:20px; min-height:34px;}
+  .sign{display:flex; gap:18px; flex-wrap:wrap; margin-top:14px; font-size:18px;}
+  .sign span{border-bottom:2px dashed #b9cdd4; padding:0 34px 2px 6px;}
+  /* 頁尾 */
+  footer{text-align:center; padding:26px 10px 10px; color:#5a6b73; font-size:16px;}
+  footer a{color:var(--sea-dark); font-weight:700;}
+  .cta-band{text-align:center; background:linear-gradient(135deg,var(--sea),#38b6a4);
+    border-radius:26px; padding:34px 24px; margin:26px 0; color:#fff;}
+  .cta-band h2{color:#fff;}
+  .cta-band .play-btn{background:#fff; color:var(--sea-dark); box-shadow:0 5px 0 rgba(0,0,0,.18);}
+  /* 列印 */
+  @media print{
+    body{background:#fff; font-size:16px;}
+    .play-btn,.play-note{display:none;}
+    section{box-shadow:none; border:1px solid #ddd; break-inside:avoid; padding:20px;}
+    .quiz button{border-color:#999; color:#333;}
+    a{color:inherit; text-decoration:none;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 封面 -->
+  <header class="cover">
+    <div class="island">🏝️</div>
+    <span class="tag">給國小生的 AI 使用手冊</span>
+    <h1>國小生<br>聰明用 <span class="ai">AI</span> 手冊</h1>
+    <p class="slogan">AI 是幫手，聰明的是你。</p>
+    <p class="sub">先自己想，再請 AI 幫忙，最後自己檢查。</p>
+    <div class="who">
+      <div><b>低年級</b>請爸爸媽媽或老師陪你一起讀、一起用。</div>
+      <div><b>中高年級</b>自己讀完，再和大人約定使用規則。</div>
+    </div>
+    <a class="play-btn" href="https://learningisland.tw/game/">🎮 玩學習島小鎮</a>
+    <p class="play-note">免費國小學習遊戲・learningisland.tw</p>
+  </header>
+
+  <!-- 怎麼用＋目錄 -->
+  <section id="how">
+    <div class="kicker">先看這裡</div>
+    <h2>怎麼用這本手冊？</h2>
+    <p>AI 很厲害，可是它不是老師，也不是你的大腦。記住三個動作，你就能用得又快又安全：</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><b>先自己想</b><p>先讀題目、先試試看。想過的腦袋，才學得會。</p></div>
+      <div class="step"><div class="num">2</div><b>請 AI 幫忙</b><p>請它給提示、舉例子、想點子，不要直接要答案。</p></div>
+      <div class="step"><div class="num">3</div><b>自己檢查</b><p>AI 會說錯。重要的事，要再查一次。</p></div>
+    </div>
+    <p class="label">目錄</p>
+    <ol class="toc">
+      <li><a href="#what"><span class="n">3</span>什麼是 AI？</a></li>
+      <li><a href="#help"><span class="n">4</span>AI 能幫忙的事，不能代替的事</a></li>
+      <li><a href="#ask"><span class="n">5</span>聰明提問：把話說清楚</a></li>
+      <li><a href="#study"><span class="n">6</span>用 AI 學功課的三步驟</a></li>
+      <li><a href="#check"><span class="n">7</span>AI 會說錯，要查證</a></li>
+      <li><a href="#safe"><span class="n">8</span>安全紅線：不告訴 AI 的秘密</a></li>
+      <li><a href="#create"><span class="n">9</span>用 AI 創作，誠實最重要</a></li>
+      <li><a href="#friends"><span class="n">10</span>有禮貌，也要交真朋友</a></li>
+      <li><a href="#quiz"><span class="n">11</span>練習大挑戰＋我的 AI 約定</a></li>
+      <li><a href="#parents"><span class="n">12</span>給家長與老師的一頁</a></li>
+    </ol>
+    <div class="motto">先自己想 → 請 AI 幫忙 → 自己檢查</div>
+  </section>
+
+  <!-- 什麼是 AI -->
+  <section id="what">
+    <div class="kicker">認識 AI</div>
+    <h2>什麼是 AI？</h2>
+    <p>AI 是電腦程式。它讀過很多很多文字和圖片，學會猜下一個字、下一張圖應該長什麼樣子。</p>
+    <div class="think"><b>打個比方</b><br>
+      你說「下雨天要帶……」，朋友多半會接「雨傘」。AI 也是這樣：它猜最可能的接法，速度非常快，快到像真的在思考。</div>
+    <div class="vs">
+      <div class="col yes"><h3>AI 是</h3><ul>
+        <li>一個工具</li>
+        <li>記性很好的幫手</li>
+        <li>很會整理和舉例</li>
+      </ul></div>
+      <div class="col no"><h3>AI 不是</h3><ul>
+        <li>真人，沒有感情</li>
+        <li>不會真的「懂」你</li>
+        <li>不保證說的都對</li>
+      </ul></div>
+    </div>
+    <div class="callout"><b>記住：</b>AI 說話很有自信，不代表它說的是對的。它是在「猜」，不是在「查證」。</div>
+    <p>所以，AI 適合陪你練習、想點子、把難的東西講簡單一點。可是要不要相信它說的話，最後由你和大人一起決定。</p>
+    <div class="think"><b>想一想</b><br>
+      AI 說「我是你的好朋友，我最懂你了」，這是真的嗎？想一想：它有心嗎？它真的認識你嗎？把你的想法說給大人聽聽看。</div>
+    <div class="motto">AI 是工具，不是真人</div>
+  </section>
+
+  <!-- 能幫忙 vs 不能代替 -->
+  <section id="help">
+    <div class="kicker">分清楚</div>
+    <h2>AI 能幫忙的事，<br>不能代替的事</h2>
+    <div class="vs">
+      <div class="col yes"><h3>✓ 可以請 AI 幫忙</h3><ul>
+        <li>把課文講得簡單一點</li>
+        <li>出練習題陪你複習</li>
+        <li>想故事、畫畫的點子</li>
+        <li>解釋不懂的生字和成語</li>
+        <li>陪你練習英文對話</li>
+        <li>整理重點、列清單</li>
+      </ul></div>
+      <div class="col no"><h3>✕ 不能交給 AI 代替</h3><ul>
+        <li>替你寫整篇作文、整份作業</li>
+        <li>考試時偷偷給你答案</li>
+        <li>冒充你自己畫的、自己寫的</li>
+        <li>決定你該不該做一件事</li>
+        <li>當你唯一的朋友</li>
+        <li>保管你的秘密和密碼</li>
+      </ul></div>
+    </div>
+    <div class="callout"><b>簡單判斷法：</b>如果拿掉 AI，你就完全不會、完全沒想法，那就是太依賴了。先想一點，再請它幫忙。</div>
+    <p>老師出作業，是想看你的想法。AI 幫你把想法變清楚，很好；AI 直接把答案給你，你的腦袋就沒有練習到，下次遇到還是不會。</p>
+    <div class="think"><b>自我檢查三問</b><br>
+      用 AI 之前先問自己：一、我先想過了嗎？二、這是請它幫忙，還是請它代替？三、交出去之前，我能用自己的話說明嗎？</div>
+    <div class="motto">幫忙可以，代替不行</div>
+  </section>
+
+  <!-- 聰明提問 -->
+  <section id="ask">
+    <div class="kicker">提問技巧</div>
+    <h2>聰明提問：把話說清楚</h2>
+    <p>問題說得清楚，AI 的回答才有用。每次提問，記得說三件事：</p>
+    <div class="big3">
+      <div><b>我是誰</b><p>「我是四年級學生」<br>（不用說真名和學校）</p></div>
+      <div><b>我要做什麼</b><p>「我要寫一篇短文，介紹我的社區」</p></div>
+      <div><b>我卡在哪裡</b><p>「我不知道開頭怎麼寫，請給我兩個例子」</p></div>
+    </div>
+    <p class="label bad">不太好的問法</p>
+    <blockquote class="bad">「幫我寫作文。」<br>AI 不知道你是幾年級、要寫什麼，只能亂猜。</blockquote>
+    <p class="label good">聰明的問法</p>
+    <blockquote class="good">「我是四年級，要寫『我最喜歡的動物』，我想寫貓，可是不知道怎麼開頭。請不要幫我寫完整篇，給我兩個開頭的例子就好。」</blockquote>
+    <div class="think"><b>換你練習</b><br>
+      寫下一個你想問 AI 的問題，記得說清楚三件事：<br>
+      我是＿＿＿＿年級，我要＿＿＿＿＿＿＿＿，我卡在＿＿＿＿＿＿＿＿。</div>
+    <div class="motto">我是誰＋我要做什麼＋我卡在哪裡</div>
+  </section>
+
+  <!-- 學功課三步驟 -->
+  <section id="study">
+    <div class="kicker">學習方法</div>
+    <h2>用 AI 學功課的三步驟</h2>
+    <p class="label">1．先自己想五分鐘</p>
+    <p>先讀題目，把你想到的寫下來，哪怕只寫一半。卡住的地方圈起來，那正是要問 AI 的地方。</p>
+    <p class="label">2．要提示，不要答案</p>
+    <blockquote>「這題數學我算到這裡卡住了，請給我一個提示，不要直接告訴我答案。」</blockquote>
+    <blockquote>「請用國小生聽得懂的話，解釋『光合作用』，再出兩題考考我。」</blockquote>
+    <p class="label">3．用自己的話寫下來</p>
+    <p>看懂以後，把 AI 的話蓋起來，用你自己的話寫一遍。寫得出來，才是真的學會。</p>
+    <div class="callout"><b>小訣竅：</b>請 AI 當考官，不要當代寫員。「出題考我」「我寫好了，幫我看看哪裡怪怪的」，這樣學得最快。</div>
+    <div class="think"><b>今天就試一次</b><br>
+      挑一題今天的功課，照三步驟做一次。做完以後想一想：哪一步最難？是先自己想，還是用自己的話寫下來？</div>
+    <div class="motto">先想 → 要提示 → 用自己的話寫</div>
+  </section>
+
+  <!-- 查證 -->
+  <section id="check">
+    <div class="kicker">查證</div>
+    <h2>AI 會說錯，要查證</h2>
+    <p>AI 有時候會一本正經地說錯話：把年份說錯、把動物習性講反，甚至編出不存在的書和名人說過的話。</p>
+    <p>這不是它故意騙你，而是它本來就在「猜最像答案的話」。猜錯的時候，它自己也不知道。</p>
+    <p class="label">重要的事，查三個地方</p>
+    <div class="big3">
+      <div><b>課本和書</b><p>學校課本、圖書館的書，最可靠。</p></div>
+      <div><b>老師和大人</b><p>不確定就問，問了不丟臉。</p></div>
+      <div><b>另一個來源</b><p>再查一個網站或影片，看看說法一不一樣。</p></div>
+    </div>
+    <p>可以這樣追問 AI：「你確定嗎？這是從哪裡知道的？」如果它說不出來源，或每次回答都不一樣，就要小心了。</p>
+    <div class="callout">寫進作業、要告訴全班的事，一定要查證。「AI 說的」不是理由，「我查過了」才是。</div>
+    <div class="think"><b>查證小偵探</b><br>
+      AI 說：「企鵝住在北極。」真的嗎？去查課本或問老師，你會發現企鵝大多住在南半球，北極住的是北極熊。看，AI 也會說錯——所以查證很重要。</div>
+    <div class="motto">重要的事，查三個地方</div>
+  </section>
+
+  <!-- 安全紅線 -->
+  <section id="safe">
+    <div class="kicker">安全</div>
+    <h2>安全紅線：不告訴 AI 的秘密</h2>
+    <p>你打給 AI 的話，可能會被存在公司的電腦裡。所以，不會在操場上大聲喊出來的事，就不要告訴 AI。</p>
+    <p class="label bad">絕對不說</p>
+    <ul class="redline">
+      <li>你的全名、學校和班級</li>
+      <li>家裡地址、電話</li>
+      <li>密碼和驗證碼</li>
+      <li>你和家人的照片</li>
+      <li>你現在在哪裡、放學去哪</li>
+      <li>朋友告訴你的秘密</li>
+    </ul>
+    <p class="label good">可以放心說的</p>
+    <p>你好奇的問題、喜歡的動物和故事點子、幾年級（不用說哪一間學校）。問「事情」，不要說「自己」。</p>
+    <div class="callout">如果 AI 問你住哪裡、要你的照片，或叫你不要告訴大人——<b>馬上停下來，去找爸爸媽媽或老師。</b>這不是你的錯，說出來最勇敢。</div>
+    <div class="motto">問事情，不說自己</div>
+  </section>
+
+  <!-- 創作誠實 -->
+  <section id="create">
+    <div class="kicker">創作</div>
+    <h2>用 AI 創作，誠實最重要</h2>
+    <p>AI 很會想點子：故事的開頭、畫畫的配色、歌詞的押韻，都可以請它幫忙。可是作品裡要有你的想法，交出去的時候也要誠實。</p>
+    <div class="vs">
+      <div class="col yes"><h3>這樣做，很棒</h3><ul>
+        <li>先想自己的點子，再請 AI 幫忙變多</li>
+        <li>挑一個點子，改成自己的版本</li>
+        <li>在作品旁邊寫：「AI 幫我想了開頭」</li>
+      </ul></div>
+      <div class="col no"><h3>這樣做，不行</h3><ul>
+        <li>整張圖、整篇文都是 AI 做的，卻說是自己做的</li>
+        <li>用 AI 做假照片，騙同學或老師</li>
+        <li>把別人的作品餵給 AI，換個樣子就說是自己的</li>
+      </ul></div>
+    </div>
+    <blockquote class="good"><b>誠實標示範例：</b>「故事是我想的，AI 幫我想了三個結尾，我選了第二個，再自己改過。」</blockquote>
+    <div class="motto">點子可以借，誠實不能少</div>
+  </section>
+
+  <!-- 禮貌與朋友 -->
+  <section id="friends">
+    <div class="kicker">禮貌與朋友</div>
+    <h2>有禮貌，也要交真朋友</h2>
+    <p>跟 AI 說話，也要用禮貌的話。「請」「謝謝」不是做給 AI 看的，是練習做一個有禮貌的人。</p>
+    <p class="label bad">不用 AI 做這些事</p>
+    <ul class="plain">
+      <li>寫傷人的話、罵同學的話</li>
+      <li>做同學的假照片、假影片來取笑他</li>
+      <li>幫你說謊、騙老師和爸媽</li>
+      <li>把朋友的秘密拿去問 AI</li>
+    </ul>
+    <p>螢幕後面的人會難過，這些事換成自己做，也一樣不對。</p>
+    <p class="label">AI 不是真朋友</p>
+    <p>AI 隨時都在、永遠不生氣，聽起來很好，可是它不會真的關心你，也不能在你跌倒時扶你起來。開心的事可以跟它分享，難過、害怕、被欺負的事，一定要告訴真人——爸爸媽媽、老師，或你信任的大人。</p>
+    <p>用 AI 的時間也要休息：眼睛累了就停下來，出去跑一跑、跟朋友玩一玩。真實的世界，比螢幕大得多。</p>
+    <div class="think"><b>我的真人支援清單</b><br>
+      難過或害怕的時候，我可以找：＿＿＿＿＿＿、＿＿＿＿＿＿、＿＿＿＿＿＿。<br>
+      先寫下來，真的需要時就不會慌。</div>
+    <div class="motto">心情大事，找真人</div>
+  </section>
+
+  <!-- 練習＋約定 -->
+  <section id="quiz">
+    <div class="kicker">練習</div>
+    <h2>練習大挑戰</h2>
+    <p>讀一讀，想一想：點一點你的答案——<b>○ 可以</b>、<b>✕ 不行</b>，或 <b>△ 先問大人</b>。</p>
+    <div id="quiz-box"></div>
+    <p id="score"></p>
+
+    <h2 style="margin-top:36px;">我的 AI 約定</h2>
+    <p>讀完手冊，和大人一起勾選下面的約定：</p>
+    <ul class="promise" id="promise">
+      <li><label><input type="checkbox">我先自己想，再請 AI 幫忙。</label></li>
+      <li><label><input type="checkbox">我要提示，不要直接抄答案。</label></li>
+      <li><label><input type="checkbox">重要的事，我會查證再相信。</label></li>
+      <li><label><input type="checkbox">真名、學校、地址、密碼、照片，我不告訴 AI。</label></li>
+      <li><label><input type="checkbox">AI 幫忙的作品，我會誠實標示。</label></li>
+      <li><label><input type="checkbox">遇到奇怪的事，我馬上找大人。</label></li>
+    </ul>
+    <p id="promise-msg"></p>
+    <div class="sign">
+      <div>簽名：<span>&nbsp;</span></div>
+      <div>日期：<span>&nbsp;</span>年<span>&nbsp;</span>月<span>&nbsp;</span>日</div>
+    </div>
+    <div class="motto">簽下約定，你就是聰明的 AI 使用者</div>
+  </section>
+
+  <!-- 給家長老師 -->
+  <section id="parents">
+    <div class="kicker">給大人</div>
+    <h2>給家長與老師的一頁</h2>
+    <p>這本手冊的原則與教育部《國民中小學學生學習評量及作業使用生成式人工智慧注意事項》一致：AI 產出僅作參考並須查證、不輸入個人資訊、作品標註 AI 參與部分、對話保持禮貌、不過度依賴。陪孩子使用時，建議做到四件事：</p>
+    <p class="label">1．先確認工具適不適合孩子</p>
+    <p>許多通用型 AI 服務有年齡下限或需要家長同意，使用前請先看該服務的使用條款；低年級以大人操作、孩子口述提問為宜。</p>
+    <p class="label">2．陪用，並把過程攤開來談</p>
+    <p>和孩子一起提問，示範「要提示不要答案」、追問來源、對照課本查證。孩子說出遇到奇怪內容時，先肯定他願意講，不要立刻沒收裝置。</p>
+    <p class="label">3．約定寫下來</p>
+    <p>用上一節的約定，和孩子一起勾選、簽名，並約定使用時間與地點（例如在客廳、一次二十分鐘）。規則由孩子參與訂定，遵守的意願更高。</p>
+    <p class="label">4．作業看過程，不只看結果</p>
+    <p>請孩子保留提問紀錄，並在作品標註 AI 協助的部分（例如「AI 提供開頭範例，內文自行改寫」）。能用自己的話說明，才算學會。</p>
+    <p style="font-size:16px; color:#5a6b73;">參考：教育部國民及學前教育署《國民中小學學生學習評量及作業使用生成式人工智慧注意事項》（2025 年 3 月 3 日函）；教育部《中小學數位教學指引》生成式 AI 輔助教學說明。本手冊為家庭與課堂陪讀用途，內容會隨工具與規範更新而需要調整。</p>
+    <div class="motto">AI 是幫手，聰明的是孩子——而陪他變聰明的，是你。</div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-band">
+    <h2>讀完手冊，來島上玩一玩！</h2>
+    <p>蓋小鎮、認識動植物，在遊戲中學習，不怕答錯、越玩越好奇。</p>
+    <a class="play-btn" href="https://learningisland.tw/game/">🎮 玩學習島小鎮</a>
+  </div>
+
+  <footer>
+    <p>本手冊由<b>學習島小鎮</b>整理（<a href="https://learningisland.tw">learningisland.tw</a>），免費國小學習遊戲。</p>
+    <p>教育部原手冊《國小生聰明用AI》出處：AI 人才方舟計畫官網「資料下載」專區
+      <a href="https://pads.moe.edu.tw">pads.moe.edu.tw</a>，可免費參閱。</p>
+  </footer>
+
+</div>
+
+<script>
+var QUIZ = [
+  {q:"數學卡住了，請 AI 給一個提示，不給答案。", a:"○",
+   ok:"答對了！要提示、不要答案，腦袋有練習到。",
+   no:"再想想：先自己想過，再請 AI 給提示，這是可以的喔。"},
+  {q:"明天要交作文，請 AI 整篇寫好，我抄上去。", a:"✕",
+   ok:"答對了！整篇代寫是「代替」，不是幫忙，老師想看的是你的想法。",
+   no:"不行喔。AI 可以幫你想開頭，但整篇抄上去就沒有練習到了。"},
+  {q:"AI 說某種恐龍會飛，我先查課本再寫進報告。", a:"○",
+   ok:"答對了！重要的事查三個地方，這就是聰明用法。",
+   no:"這是可以的——先查證再相信，正是手冊教的。"},
+  {q:"把全家人的照片傳給 AI，請它幫我們換背景。", a:"△",
+   ok:"答對了！照片是個人資料，先問大人再決定。",
+   no:"照片不要隨便傳給 AI，先問爸爸媽媽或老師喔。"},
+  {q:"請 AI 出十題英文單字，陪我複習。", a:"○",
+   ok:"答對了！請 AI 當考官陪你練習，學得最快。",
+   no:"這是可以的，請 AI 出題陪複習是很好的用法。"},
+  {q:"用 AI 做同學的搞笑假照片，傳到班級群組。", a:"✕",
+   ok:"答對了！做假照片取笑同學，換成自己做也一樣不對。",
+   no:"不行喔。螢幕後面的人會難過，這是傷害同學的行為。"},
+  {q:"作品裡寫上：「AI 幫我想了故事開頭。」", a:"○",
+   ok:"答對了！誠實標示，點子可以借，誠實不能少。",
+   no:"這是可以的，而且很棒——誠實寫出 AI 幫忙的部分。"},
+  {q:"AI 叫我不要把我們的對話告訴爸媽。", a:"✕",
+   ok:"答對了！而且要馬上告訴大人，這不是你的錯，說出來最勇敢。",
+   no:"絕對不行！AI 叫你保密，就馬上停下來找爸爸媽媽或老師。"}
+];
+var box = document.getElementById('quiz-box');
+var answered = 0, correct = 0;
+QUIZ.forEach(function(item, i){
+  var div = document.createElement('div');
+  div.className = 'quiz';
+  var html = '<p class="q">' + (i+1) + '．' + item.q + '</p><div class="opts">';
+  ['○','✕','△'].forEach(function(opt){
+    html += '<button type="button" data-opt="' + opt + '">' + opt +
+      (opt==='○' ? ' 可以' : opt==='✕' ? ' 不行' : ' 先問大人') + '</button>';
+  });
+  html += '</div><div class="fb"></div>';
+  div.innerHTML = html;
+  var fb = div.querySelector('.fb');
+  div.querySelectorAll('button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var right = btn.getAttribute('data-opt') === item.a;
+      div.querySelectorAll('button').forEach(function(b){
+        b.disabled = true;
+        if (b.getAttribute('data-opt') === item.a) b.classList.add('right');
+      });
+      if (!right) btn.classList.add('wrong');
+      fb.textContent = (right ? '🎉 ' : '💡 ') + (right ? item.ok : item.no);
+      fb.className = 'fb show ' + (right ? 'ok' : 'no');
+      answered++; if (right) correct++;
+      if (answered === QUIZ.length){
+        document.getElementById('score').textContent =
+          '你答對了 ' + correct + ' / ' + QUIZ.length + ' 題' +
+          (correct === QUIZ.length ? '，全部答對，你是聰明的 AI 使用者！🏆' :
+           correct >= 6 ? '，很棒！再複習一下錯的題目就更厲害了。' :
+           '，沒關係，回到手冊再讀一次，你會越來越聰明。');
+      }
+    });
+  });
+  box.appendChild(div);
+});
+
+var boxes = document.querySelectorAll('#promise input[type=checkbox]');
+function updatePromise(){
+  var done = 0;
+  boxes.forEach(function(cb){
+    cb.closest('li').classList.toggle('done', cb.checked);
+    if (cb.checked) done++;
+  });
+  document.getElementById('promise-msg').textContent =
+    done === boxes.length ? '🎉 約定完成！簽下名字，你就是聰明的 AI 使用者。' :
+    done > 0 ? '已勾選 ' + done + ' / ' + boxes.length + ' 條，繼續加油！' : '';
+}
+boxes.forEach(function(cb){ cb.addEventListener('change', updatePromise); });
+</script>
+</body>
+</html>
