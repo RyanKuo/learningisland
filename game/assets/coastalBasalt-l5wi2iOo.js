@@ -1,4 +1,4 @@
-import{ae as P,aM as F,V as M,l as D,G as y,e as z,y as G,d as V,M as A}from"./three-vendor-CatRWeZq.js";import{i as L}from"./autoQuality-RfPCt7cb.js";const W=["broken-pillar.glb","staggered-cluster.glb"];let x,j,q;const C=new WeakMap;function b(f){const r=C.get(f);if(r)return r;const i=f.clone();return i instanceof A&&i.color.set("#e3e1d8"),i.onBeforeCompile=s=>{s.fragmentShader=s.fragmentShader.replace("#include <map_fragment>",`
+import{ae as P,aM as F,V as M,l as D,G as y,e as z,y as G,d as V,M as A}from"./three-vendor-BjvdPLdc.js";import{i as L}from"./autoQuality-RfPCt7cb.js";const W=["broken-pillar.glb","staggered-cluster.glb"];let x,j,q;const C=new WeakMap;function b(f){const r=C.get(f);if(r)return r;const i=f.clone();return i instanceof A&&i.color.set("#e3e1d8"),i.onBeforeCompile=s=>{s.fragmentShader=s.fragmentShader.replace("#include <map_fragment>",`
       #include <map_fragment>
       float stoneLuma = dot(diffuseColor.rgb, vec3(0.2126, 0.7152, 0.0722));
       diffuseColor.rgb = mix(diffuseColor.rgb, stoneLuma * vec3(1.05, 1.04, 1.02), 0.77);
