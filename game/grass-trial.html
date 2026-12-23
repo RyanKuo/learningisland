@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-Hant">
+<script type="module" crossorigin src="./assets/grassTrial-BSHRqq3K.js"></script>
+<link rel="modulepreload" crossorigin href="./assets/sfx-E2MVLzWP.js">
+<link rel="modulepreload" crossorigin href="./assets/three-vendor-CatRWeZq.js">
+<link rel="modulepreload" crossorigin href="./assets/sceneClient-DWO47goM.js">
+<link rel="modulepreload" crossorigin href="./assets/autoQuality-RfPCt7cb.js">
+<link rel="modulepreload" crossorigin href="./assets/fxAndCamera-B7zRQo0y.js">
+<link rel="modulepreload" crossorigin href="./assets/palette-HdhT7Cy6.js">
+<link rel="modulepreload" crossorigin href="./assets/typewriter-0fYJTSD2.js">
+<link rel="modulepreload" crossorigin href="./assets/colorRoles-QS3ndSLJ.js">
+<link rel="modulepreload" crossorigin href="./assets/rockKit-Bzk48TJC.js">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>風島・草叢後面是什麼？</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;background:#679842;color:#174842;font:700 clamp(16px,2.4vmin,22px)/1.45 system-ui,sans-serif}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#swipe{cursor:crosshair}
+#time,#hint,#finish,#board,#mute{pointer-events:none;position:absolute;display:flex;align-items:center;gap:.55em;padding:.45em 1em;border-radius:2em;background:#fffcf0ef;box-shadow:0 3px 10px #22473733}
+#time{left:max(15px,env(safe-area-inset-left));top:max(14px,env(safe-area-inset-top));font-variant-numeric:tabular-nums}
+#mute{pointer-events:auto;left:max(15px,env(safe-area-inset-left));top:calc(max(14px,env(safe-area-inset-top)) + 3.1em);padding:.32em .7em;min-height:38px;border:none;color:#174842;font:inherit;font-size:.9em;cursor:pointer}
+#board{right:max(15px,env(safe-area-inset-right));top:max(14px,env(safe-area-inset-top));flex-direction:column;align-items:stretch;gap:.2em;padding:.45em .8em;border-radius:16px;font-size:.82em;font-variant-numeric:tabular-nums}
+#board h2{margin:0;font-size:.95em;color:#0e6558;text-align:center}
+#board ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.14em}
+#board li{display:flex;justify-content:space-between;gap:.75em;padding:.06em .35em;border-radius:8px}
+#board li.latest{background:#fff0b5;color:#10423b}
+#hint,#finish{left:50%;transform:translateX(-50%);bottom:max(6%,env(safe-area-inset-bottom));white-space:nowrap}
+#hint svg{animation:move 1.6s infinite ease-in-out}
+@keyframes move{0%,100%{transform:translateX(-6px)}50%{transform:translateX(6px)}}
+@media(prefers-reduced-motion:reduce){#hint svg{animation:none}}
+#finish{border-radius:24px;flex-direction:column;padding:.8em 1.7em;pointer-events:auto;gap:.45em}
+#finish strong{font-size:1.12em;white-space:normal;text-align:center;max-width:74vw;text-wrap:balance}
+#finish .actions{display:flex;gap:.65em;flex-wrap:wrap;justify-content:center}
+#continue{background:#d96846}
+#exit{position:absolute;right:max(15px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));pointer-events:auto;background:#fffcf0e6;color:#174842;box-shadow:0 3px 10px #22473733;padding:.4em 1em;font-size:.88em}
+#idle{position:absolute;bottom:9%;left:50%;transform:translateX(-50%);background:#fffbedf2;padding:.55em 1em;border-radius:2em;pointer-events:none;white-space:nowrap}
+#idle::before,#finish strong::before{content:"👵　"}
+button{border:none;border-radius:50px;padding:.55em 1.5em;min-height:46px;background:#087969;color:white;font:inherit;cursor:pointer}
+[hidden]{display:none!important}
+</style>
+<canvas id="coast" aria-hidden="true"></canvas>
+<canvas id="swipe" aria-label="在高草上左右滑動，清出一條路"></canvas>
+<div id="time"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="14" r="8"/><path d="M10 2h4M12 6V2m6 6 2-2m-8 4v4l3 1"/></svg><span>00:00.00</span></div>
+<button id="mute" type="button" aria-label="背景音樂開關">🔊</button>
+<aside id="board" aria-label="最快紀錄"><h2>🏆 最快紀錄</h2><ol></ol></aside>
+<div id="hint"><svg width="46" height="24" viewBox="0 0 46 24" stroke="#147768" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h40m-8-8 8 8-8 8M11 4l-8 8 8 8"/></svg>靠近草根，左右滑！</div>
+<div id="idle" role="status" hidden></div>
+<button id="exit" type="button" hidden></button>
+<div id="finish" role="status" hidden><strong></strong><div class="actions"><button id="replay" type="button">再玩一次</button><button id="continue" type="button" hidden></button></div></div>
+</html>
