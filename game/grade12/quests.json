@@ -233,6 +233,9 @@
       "requires": [
         "g1-graduation"
       ],
+      "requiresFlags": [
+        "bayOpen"
+      ],
       "npcs": [
         "阿順船長",
         "美珍",

@@ -30,6 +30,11 @@
   "steps": [
     {
       "id": "water-sprouts",
+      "before": [
+        { "id": "sprout-intro", "do": "sceneIntro" },
+        { "id": "weeding", "do": "weeding", "once": true },
+        { "id": "place-garden", "do": "placeGarden", "once": true }
+      ],
       "type": "action",
       "npc": "菜宅阿嬤",
       "avatar": "👵",

@@ -16,6 +16,10 @@
   "steps": [
     {
       "id": "harbor-place-value",
+      "before": [
+        { "id": "g2-harbor:intro", "do": "sceneIntro" },
+        { "id": "harbor-carry", "do": "actTogether", "arg": "carry" }
+      ],
       "type": "scene-tool",
       "npc": "美珍",
       "avatar": "👩",
