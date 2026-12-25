@@ -4,7 +4,7 @@
   "anchors": {
     "farm": { "from": "hut" },
     "temple": { "from": "clearing", "index": 0, "fallback": { "at": "hut", "dx": -5.5, "dz": 2.5, "minCoast": 2.4, "side": "west" } },
-    "market": { "from": "clearing", "index": 1, "fallback": { "at": "plazaOrHut", "dx": 1.5, "dz": 4.5, "minCoast": 2.4, "side": "west" } },
+    "market": { "from": "clearing", "index": 1, "offRoad": { "dx": [-1.65, 0, 1.65], "gap": 1.35 }, "fallback": { "at": "plazaOrHut", "dx": 1.5, "dz": 4.5, "minCoast": 2.4, "side": "west" } },
     "dock": { "from": "pier" },
     "bridge": { "from": "bridge" },
     "construction": { "from": "reserve", "index": 0, "fallback": { "at": "bridgeLand", "dx": 4.5, "dz": -2.5, "minCoast": 2.4, "side": "east" } },
@@ -12,6 +12,11 @@
     "reservoir": { "from": "lakeNorth", "dz": -0.6 },
     "default": { "from": "hut" }
   },
+  "reserves": [
+    { "scene": "construction", "text": "預定地：新社區\n辦好市集、蓋好橋後開工" },
+    { "scene": "orchard", "text": "預定地：大果園\n蓋好橋後就能開工" },
+    { "scene": "reservoir", "text": "預定地：水庫工作站\n碼頭和橋都完成後開工" }
+  ],
   "anchorFallback": {
     "offsets": [[0, 0], [-2.5, 1.5], [2.5, 1.5], [-2.5, -2], [2.5, -2], [-4, 0], [4, 0], [0, 3.5], [0, -3.5]],
     "streamPad": 2.2,
@@ -57,7 +62,7 @@
         "lakePad": 0.45
       },
       "bridge": {
-        "minRoad": 1.6,
+        "materialsBy": "budgeter", "minRoad": 1.6,
         "gaps": [8, 7, 6.5, 6],
         "minGap": 6,
         "roles": {
