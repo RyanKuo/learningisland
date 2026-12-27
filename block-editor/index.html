@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant">
+<script type="module" crossorigin src="./assets/index-7Gl1x9z4.js"></script>
+<link rel="modulepreload" crossorigin href="./assets/three-vendor-BuL-QU0h.js">
+<link rel="stylesheet" crossorigin href="./assets/index-BwYD0jOa.css">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>排積木</title>
+<meta name="robots" content="noindex">
+<div id="editor">
+  <aside id="blocks" aria-label="積木">
+    <header>
+      <div class="bar">
+        <select id="which" aria-label="要改哪一座島"></select>
+        <button type="button" id="undo" disabled>復原</button>
+        <button type="button" id="redo" disabled>重做</button>
+      </div>
+      <div class="bar">
+        <button type="button" id="restart" class="strong">從頭玩</button>
+        <button type="button" id="finish">看全部蓋好</button>
+        <details id="more">
+          <summary>檔案</summary>
+          <div class="menu">
+            <button type="button" id="handoff" class="strong">匯出給 AI</button>
+            <label class="pick">讀入 AI 改好的<input type="file" id="load-ai" accept=".json,.zip,application/json,application/zip"></label>
+            <button type="button" id="copy">複製資料</button>
+            <button type="button" id="save">下載檔案</button>
+            <label class="pick">讀入檔案<input type="file" id="load" accept=".json,.zip,application/json,application/zip"></label>
+            <button type="button" id="backups">先前的版本</button>
+            <button type="button" id="reset">回到原本的樣子</button>
+          </div>
+        </details>
+      </div>
+      <p id="status" role="status"></p>
+      <section id="swap" aria-label="換掉目前的草稿" hidden></section>
+    </header>
+    <div id="list"></div>
+  </aside>
+  <main id="stage">
+    <canvas></canvas>
+    <div id="goal" role="status" hidden></div>
+    <div id="panel" hidden></div>
+    <div id="wait" role="status">正在排積木…</div>
+  </main>
+</div>
+</html>
